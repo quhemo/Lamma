@@ -210,6 +210,76 @@ h2.wq{font-size:34px;margin:6px 0 2px;color:var(--lav)}
 .emx{display:flex;align-items:center;gap:8px;padding:6px 14px;border-radius:30px;background:var(--s2);border:1px solid var(--lav2);font-size:15px;animation:emu 3.2s ease-out forwards}.emx i{font-style:normal;font-size:34px;line-height:1}
 @keyframes emu{0%{opacity:0;transform:translateY(14px) scale(.7)}12%{opacity:1;transform:none}80%{opacity:1}100%{opacity:0;transform:translateY(-18px)}}</style>
 <style>.lt-ai{margin:8px 0}.lt-ai span{display:block;text-align:center;font-size:14px;color:var(--mut);margin-bottom:5px}.lt-ai div{height:8px;border-radius:99px;background:var(--s1);overflow:hidden}.lt-ai i{display:block;height:100%;width:0;background:var(--lav);border-radius:99px;animation-name:ltai;animation-timing-function:linear;animation-fill-mode:forwards}@keyframes ltai{from{width:0}to{width:100%}}</style>
+
+<style id="lamma-ui-polish">
+/* The original Lamma palette and artwork, with a livelier mobile-first experience. */
+body{background:radial-gradient(ellipse at 50% -120px,#1f523c 0%,var(--bg) 58%);min-height:100dvh}
+header{max-width:540px;align-items:center;padding-inline:17px}
+header .brand{font-family:"Lalezar","IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:400;font-size:25px;letter-spacing:-.5px}
+#back{display:inline-flex;align-items:center;padding:7px 11px;border-radius:999px;background:#173d2c;border:1px solid #315541;min-height:39px;font-size:13px}
+#back:active{transform:scale(.97)}
+#app{max-width:520px;padding:14px 16px 40px;isolation:isolate}
+#app[data-view="hub"]{padding-top:10px}
+.welcome{position:relative;overflow:hidden;border:1px solid #58745c;background:linear-gradient(130deg,#22543b 0%,#173b2b 67%);border-radius:26px;padding:20px 18px 17px;margin-bottom:15px;box-shadow:0 12px 24px #061a1159}
+.welcome::after{content:"";position:absolute;left:-32px;top:-38px;width:156px;height:156px;border:1.5px solid #9bb79c31;border-radius:50%;box-shadow:0 0 0 19px #9bb79c0b,0 0 0 40px #9bb79c09;pointer-events:none}
+.welcome-copy{position:relative;z-index:1;display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.welcome h1{font-family:"Lalezar","IBM Plex Sans Arabic",Tahoma,sans-serif;font-size:42px;font-weight:400;line-height:1.13;margin:3px 0 0;text-align:right;letter-spacing:-.4px;color:var(--ink)}
+.welcome p{text-align:right;color:#cfdfd1;font-size:14px;margin:4px 0 0;line-height:1.5}
+.welcome-num{flex:none;border:1px solid #a9c7b660;border-radius:16px;background:#0d2b1e8f;min-width:66px;padding:8px 10px;text-align:center;color:var(--lav);font-size:12px}
+.welcome-num strong{display:block;font-size:27px;line-height:1.1;color:var(--a)}
+.hero-actions{display:flex;align-items:center;gap:10px;margin:18px 0 0;position:relative;z-index:1}
+.hero-random{display:flex;align-items:center;justify-content:center;gap:8px;flex:1;min-height:49px;padding:11px 13px;background:var(--a);color:#16301f;border-radius:15px;font-weight:700;font-size:15px;box-shadow:0 3px 0 #a67f2b;transition:transform .16s,box-shadow .16s}
+.hero-random i{font-style:normal;font-size:22px;display:inline-block}.hero-random:active{transform:translateY(2px);box-shadow:0 1px 0 #a67f2b}.hero-random.shuffling i{animation:diceSpin .45s ease}
+@keyframes diceSpin{0%{transform:rotate(0) scale(1)}50%{transform:rotate(-36deg) scale(1.2)}100%{transform:rotate(0) scale(1)}}
+.hero-last{display:flex;align-items:center;gap:7px;flex:1;min-width:0;justify-content:center;min-height:49px;padding:9px 10px;border:1px solid #7c9b84;background:#0e2a1c8c;border-radius:15px;color:var(--ink);font-size:13px;font-weight:700;text-decoration:none;line-height:1.25;transition:transform .16s}
+.hero-last:hover{background:#24543b}.hero-last:active{transform:scale(.97)}.hero-last small{display:block;color:#b8cdbd;font-size:10px;font-weight:400}.hero-last .hlast-text{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hub-heading{display:flex;align-items:center;justify-content:space-between;margin:18px 1px 9px}
+.hub-heading h2{font-size:20px;color:var(--ink);margin:0;text-align:right;line-height:1.2;font-weight:700}
+.hub-heading span{font-size:12px;color:var(--mut)}
+.game-filter{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:2px 1px 5px;margin-bottom:8px}.game-filter::-webkit-scrollbar{display:none}
+.game-filter button{flex-shrink:0;white-space:nowrap;background:#17392b;border:1px solid #38614b;color:var(--mut);padding:8px 12px;min-height:40px;border-radius:99px;font-size:13px;font-weight:700;transition:background .2s,color .2s,transform .15s}
+.game-filter button[aria-pressed="true"]{background:var(--lav);color:#251a3c;border-color:var(--lav);box-shadow:0 2px 0 #8270b8}.game-filter button:active{transform:scale(.96)}
+.hg{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 11px;margin:5px 0 0}
+.hg .gc{--lift:0px;position:relative;display:flex;isolation:isolate;min-width:0;min-height:148px;padding:13px 13px 11px;border-radius:22px;border:1px solid #1836231c;box-shadow:0 4px 0 #081e15b8,0 8px 16px #071d1445;transition:transform .2s cubic-bezier(.2,.75,.1,1),box-shadow .2s;overflow:hidden}
+.hg a.gc::after{content:"";position:absolute;left:-17px;bottom:-33px;width:124px;height:124px;border-radius:50%;background:#ffffff26;border:1px solid #17352018;z-index:-1;pointer-events:none}
+.hg a.gc:hover{transform:translateY(-3px);box-shadow:0 7px 0 #081e15b0,0 11px 18px #071d1455}
+.hg a.gc:active{transform:translateY(2px) scale(.985);box-shadow:0 1px 0 #081e15b8}
+.hg .gc h2{font-size:20px;line-height:1.15;margin-top:1px;max-width:100%;position:relative;z-index:1}
+.hg .gc small{font-size:12px;opacity:1;max-width:100%;line-height:1.35;margin-top:4px;position:relative;z-index:1}
+.hg .gi{left:1px;bottom:2px;width:82px;z-index:-1;opacity:.94;transform:rotate(-5deg);transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+.hg a.gc:hover .gi,.hg a.gc:active .gi{transform:rotate(1deg) scale(1.07)}
+.card-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:1px;margin-top:auto;position:relative;z-index:2}
+.game-mode-tag{display:inline-flex;align-items:center;gap:3px;color:#16301f;border-radius:99px;padding:4px 6px;background:#ffffff60;border:1px solid #16301f22;font-size:11px;min-height:24px;font-weight:700}
+.hg .soon{min-height:148px;opacity:.65;background:transparent;color:var(--mut)!important;border:1px dashed var(--line);box-shadow:none}
+.hg .soon h2,.hg .soon small{color:var(--mut)}
+.lbm{margin-top:16px;border-radius:17px;padding:14px 15px;min-height:54px;background:linear-gradient(135deg,#1c4833,#16382a);box-shadow:0 4px 12px #081d14a0;transition:transform .17s}
+.lbm:active{transform:scale(.985)}
+/* Across setup and play screens: calmer surfaces, pressed states and clear selected controls. */
+#app:not([data-view="hub"])>h1:first-child{font-size:30px;margin-top:3px}
+#app:not([data-view="hub"])>h3{font-size:16px;letter-spacing:.02em;margin-block:22px 9px;padding-inline:3px}
+#app .pm button,#app .lv button{border-radius:17px;transition:background .18s,border-color .18s,transform .13s,box-shadow .18s;min-height:58px}
+#app .pm button.on,#app .lv button.on{box-shadow:0 3px 0 #99762d}
+#app .pm button:active,#app .lv button:active,#app .ch button:active{transform:scale(.975)}
+#app .ch button{transition:transform .15s,background .15s,border-color .15s;min-height:42px}
+#app .ch button.on{box-shadow:0 2px 0 #9f7924}
+#app .big{border-radius:16px;min-height:50px;transition:transform .16s,box-shadow .16s,filter .16s}
+#app .big:active{transform:translateY(2px);filter:brightness(1.04)}
+#app input,#app textarea,#app select{transition:border-color .16s,box-shadow .16s;background:#173c2d;border:1px solid #40634e;border-bottom:2px solid var(--lav2)}
+#app input:focus,#app textarea:focus,#app select:focus{box-shadow:0 0 0 3px #c4b2ee24;border-bottom-color:var(--lav)}
+#app .rl{border-radius:17px;background:#183e2d;box-shadow:0 3px 12px #061b124b}
+#app .rl summary{min-height:43px}
+#app .tm,#app .qk,#app .s,#app .qmb{transition:background .16s,transform .13s,border-color .16s}
+#app .s.o{box-shadow:0 0 0 1px #7bdbc042}
+#app .vd.ok{animation:lammaFeedback .38s cubic-bezier(.15,.85,.2,1)}
+@keyframes lammaFeedback{0%{transform:scale(.97);opacity:.8}100%{transform:none;opacity:1}}
+#app .big:disabled,#app button:disabled{cursor:default}
+@media(max-width:360px){.welcome{padding:16px 13px}.welcome h1{font-size:36px}.hero-actions{gap:7px}.hero-random,.hero-last{font-size:12px}.hg .gc{min-height:138px;padding:11px 9px 9px}.hg .gc h2{font-size:17px}.hg .gc small{font-size:11px}.hg .gi{width:68px}.game-mode-tag{font-size:10px;padding:3px 5px}}
+@media(prefers-reduced-motion:reduce){#app *,#app *::before,#app *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Mode selected on the home page; settings display only a read-only status. */
+.game-filter button{flex:1;min-width:0;text-align:center}
+.selected-mode{display:flex;align-items:center;gap:10px;border:1px solid #63816d;background:#173b2b;border-radius:15px;min-height:55px;padding:9px 12px;margin:14px 0;color:var(--ink)}
+.selected-mode>span{font-size:25px}.selected-mode b{display:block;font-size:15px}.selected-mode small{display:block;color:var(--mut);font-size:12px}
+</style>
 </head>
 <body>
 <header><a class="brand" href="#">لمّة</a><a id="back" href="#" hidden>← كل الألعاب</a></header>
@@ -217,7 +287,7 @@ h2.wq{font-size:34px;margin:6px 0 2px;color:var(--lav)}
 <div id="sp" role="img" aria-label="لمّة"><div class="gl" aria-hidden="true"></div><i class="bd t" aria-hidden="true"></i><i class="bd b" aria-hidden="true"></i><div class="fl" aria-hidden="true"><b style="top:13%;left:8%;background:#f1c44f;--r:-12deg;--d:.4s">؟</b><b style="top:9%;right:9%;background:#ef8f86;--r:10deg;--d:.55s">١٠</b><b style="top:25%;left:4%;background:#7fd0a0;--r:-6deg;--d:.7s">أ</b><b style="top:24%;right:5%;background:#c4b2ee;--r:8deg;--d:.85s">🏆</b><b style="top:69%;left:5%;background:#8fd0e6;--r:7deg;--d:1s">٥٠٠</b><b style="top:71%;right:6%;background:#f2a65a;--r:-9deg;--d:1.15s">ب</b><b style="top:81%;left:27%;background:#b9e07a;--r:12deg;--d:1.3s">٣</b><b style="top:80%;right:26%;background:#f3efe3;--r:-8deg;--d:1.45s">✨</b></div><div class="lg"><div class="ck"><b class="rg"></b><b class="rg r2"></b><span class="cf" aria-hidden="true"><i style="--x:95px;--y:0px;--c:#f1c44f"></i><i style="--x:107px;--y:61px;--c:#c4b2ee"></i><i style="--x:76px;--y:131px;--c:#7fd0a0"></i><i style="--x:0px;--y:95px;--c:#f2a65a"></i><i style="--x:-61px;--y:107px;--c:#ef8f86"></i><i style="--x:-131px;--y:75px;--c:#8fd0e6"></i><i style="--x:-95px;--y:0px;--c:#b9e07a"></i><i style="--x:-107px;--y:-61px;--c:#f1c44f"></i><i style="--x:-76px;--y:-131px;--c:#c4b2ee"></i><i style="--x:0px;--y:-95px;--c:#7fd0a0"></i><i style="--x:62px;--y:-107px;--c:#f2a65a"></i><i style="--x:131px;--y:-76px;--c:#ef8f86"></i></span><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="21" cy="22" r="12" fill="#c4b2ee"/><circle cx="79" cy="22" r="12" fill="#c4b2ee"/><path d="M30 88 22 98M70 88 78 98" stroke="#f3efe3" stroke-width="6" stroke-linecap="round"/><circle cx="50" cy="54" r="38" fill="#e0b457" stroke="#f3efe3" stroke-width="6"/><path d="M50 22v6M50 80v6M18 54h6M76 54h6" stroke="#16301f" stroke-width="4" stroke-linecap="round"/><g class="hh"><path d="M50 54V37" stroke="#16301f" stroke-width="6" stroke-linecap="round"/></g><g class="hm"><path d="M50 54V28" stroke="#16301f" stroke-width="4.5" stroke-linecap="round"/></g><circle cx="50" cy="54" r="4.5" fill="#16301f"/></svg></div><div class="wm">لمّة</div></div><div class="tg">ألعاب الجلسات</div><div class="dt" aria-hidden="true"><i style="--c:#f1c44f;--i:0"></i><i style="--c:#c4b2ee;--i:1"></i><i style="--c:#7fd0a0;--i:2"></i><i style="--c:#f2a65a;--i:3"></i><i style="--c:#ef8f86;--i:4"></i><i style="--c:#8fd0e6;--i:5"></i><i style="--c:#b9e07a;--i:6"></i></div></div><noscript><style>#sp{display:none}</style></noscript>
 <script>
 // يرجّع الصفحة لأعلى لما تتغير الشاشة (مو لما يتحدّث نفس العرض)
-let _sk="";function scr(k){if(k!==_sk){_sk=k;window.scrollTo(0,0)}}
+let _sk="";let _screenMotion=null;function scr(k){if(k!==_sk){_sk=k;window.scrollTo(0,0);const e=document.getElementById('app');if(e&&e.animate&&(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches)){if(_screenMotion)_screenMotion.cancel();_screenMotion=e.animate([{opacity:.72,transform:'translateY(6px)'},{opacity:1,transform:'translateY(0)'}],{duration:170,easing:'ease-out'});}}}
 // عدّلوا القوائم من هنا: النقاط = رقم الترتيب (الأول نقطة، العاشر ١٠ نقاط). c: g دول ومدن، s ثقافة وعلوم، p رياضة وترفيه. f:1 لقوائم الكورة (تختفي عند اختيار بنات)
 const T=[
 {c:'g',u:'sa',q:"أكبر ٤ مدن سعودية بعدد السكان",a:["الرياض","جدة","مكة المكرمة","المدينة المنورة"]},
@@ -346,8 +416,55 @@ const T=[
 // بنك أسئلة إضافي 2026-12-25
 {"c":"p","u":"cl","q":"الأندية أبطال كأس أوروبا ودوري الأبطال بالترتيب من نهائي ١٩٩٢ إلى نهائي ١٩٩٦","a":["برشلونة","مارسيليا","ميلان","أياكس","يوفنتوس"]},
 {"c":"p","u":"wc","q":"الدول المضيفة لكأس العالم للرجال بالترتيب من ١٩٥٠ إلى ١٩٧٠","a":["البرازيل","سويسرا","السويد","تشيلي","إنجلترا","المكسيك"]},
-{"c":"s","u":"na","q":"رتّب وحدات الطول المترية السبع من مليمتر إلى كيلومتر من الأصغر إلى الأكبر","a":["مليمتر","سنتيمتر","ديسيمتر","متر","ديكامتر","هكتومتر","كيلومتر"]}
-
+{"c":"s","u":"na","q":"رتّب وحدات الطول المترية السبع من مليمتر إلى كيلومتر من الأصغر إلى الأكبر","a":["مليمتر","سنتيمتر","ديسيمتر","متر","ديكامتر","هكتومتر","كيلومتر"]},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في العالم حسب عدد السكان في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["الهند","الصين","الولايات المتحدة (أمريكا)","إندونيسيا","باكستان","نيجيريا","البرازيل","بنغلاديش","روسيا","المكسيك"],"src":"https://data.worldbank.org/indicator/SP.POP.TOTL"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في العالم حسب المساحة السطحية في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["روسيا","كندا","الولايات المتحدة (أمريكا)","الصين","البرازيل","أستراليا","الهند","الأرجنتين","كازاخستان","الجزائر"],"src":"https://data.worldbank.org/indicator/AG.SRF.TOTL.K2"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في العالم حسب الناتج المحلي الإجمالي الاسمي بالدولار في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["الولايات المتحدة (أمريكا)","الصين","اليابان","ألمانيا","الهند","المملكة المتحدة (بريطانيا)","فرنسا","روسيا","كندا","إيطاليا"],"src":"https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"},
+{"c":"g","u":"sa","q":"أكبر ١٠ دول في الوطن العربي حسب عدد السكان في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["مصر","السودان","الجزائر","العراق","اليمن","المغرب","السعودية","سوريا","الصومال","تونس"],"src":"https://data.worldbank.org/indicator/SP.POP.TOTL"},
+{"c":"g","u":"sa","q":"أكبر ١٠ دول في الوطن العربي حسب المساحة السطحية في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["الجزائر","السعودية","السودان","ليبيا","موريتانيا","مصر","الصومال","اليمن","المغرب","العراق"],"src":"https://data.worldbank.org/indicator/AG.SRF.TOTL.K2"},
+{"c":"g","u":"sa","q":"أكبر ١٠ دول في الوطن العربي حسب الناتج المحلي الإجمالي الاسمي بالدولار في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["السعودية","الإمارات","مصر","العراق","قطر","الجزائر","الكويت","المغرب","عُمان","الأردن"],"src":"https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في أفريقيا حسب عدد السكان في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["نيجيريا","إثيوبيا","مصر","الكونغو الديمقراطية","تنزانيا","جنوب أفريقيا","كينيا","السودان","أوغندا","الجزائر"],"src":"https://data.worldbank.org/indicator/SP.POP.TOTL"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في أفريقيا حسب المساحة السطحية في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["الجزائر","الكونغو الديمقراطية","السودان","ليبيا","تشاد","النيجر","أنغولا","مالي","جنوب أفريقيا","إثيوبيا"],"src":"https://data.worldbank.org/indicator/AG.SRF.TOTL.K2"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في أفريقيا حسب الناتج المحلي الإجمالي الاسمي بالدولار في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["نيجيريا","مصر","جنوب أفريقيا","الجزائر","المغرب","أنغولا","إثيوبيا","كينيا","تنزانيا","غانا"],"src":"https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في الاتحاد الأوروبي حسب عدد السكان في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["ألمانيا","فرنسا","إيطاليا","إسبانيا","بولندا","رومانيا","هولندا","بلجيكا","البرتغال","التشيك"],"src":"https://data.worldbank.org/indicator/SP.POP.TOTL"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في الاتحاد الأوروبي حسب المساحة السطحية في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["فرنسا","السويد","إسبانيا","ألمانيا","فنلندا","بولندا","إيطاليا","رومانيا","اليونان","بلغاريا"],"src":"https://data.worldbank.org/indicator/AG.SRF.TOTL.K2"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في الاتحاد الأوروبي حسب الناتج المحلي الإجمالي الاسمي بالدولار في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["ألمانيا","فرنسا","إيطاليا","إسبانيا","هولندا","بولندا","بلجيكا","السويد","أيرلندا","النمسا"],"src":"https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في آسيا (دون روسيا) حسب عدد السكان في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["الهند","الصين","إندونيسيا","باكستان","بنغلاديش","اليابان","الفلبين","فيتنام","إيران","تركيا"],"src":"https://data.worldbank.org/indicator/SP.POP.TOTL"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في آسيا (دون روسيا) حسب المساحة السطحية في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["الصين","الهند","كازاخستان","السعودية","إندونيسيا","إيران","منغوليا","باكستان","تركيا","ميانمار (بورما)"],"src":"https://data.worldbank.org/indicator/AG.SRF.TOTL.K2"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في آسيا (دون روسيا) حسب الناتج المحلي الإجمالي الاسمي بالدولار في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["الصين","اليابان","الهند","كوريا الجنوبية","إندونيسيا","السعودية","تركيا","إسرائيل","سنغافورة","الإمارات"],"src":"https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في أمريكا الجنوبية حسب عدد السكان في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["البرازيل","كولومبيا","الأرجنتين","بيرو","فنزويلا","تشيلي","الإكوادور","بوليفيا","باراغواي","أورغواي"],"src":"https://data.worldbank.org/indicator/SP.POP.TOTL"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في أمريكا الجنوبية حسب المساحة السطحية في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["البرازيل","الأرجنتين","بيرو","كولومبيا","بوليفيا","فنزويلا","تشيلي","باراغواي","الإكوادور","غيانا"],"src":"https://data.worldbank.org/indicator/AG.SRF.TOTL.K2"},
+{"c":"g","u":"wd","q":"أكبر ١٠ دول في أمريكا الجنوبية حسب الناتج المحلي الإجمالي الاسمي بالدولار في ٢٠٢٢ (بيانات البنك الدولي المتاحة)","a":["البرازيل","الأرجنتين","كولومبيا","تشيلي","بيرو","الإكوادور","فنزويلا","أورغواي","بوليفيا","باراغواي"],"src":"https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"},
+{"c":"g","u":"sa","q":"أكثر عشر مناطق إدارية سعودية سكاناً بتعداد ٢٠٢٢","a":["الرياض","مكة المكرمة","المنطقة الشرقية (الشرقية)","المدينة المنورة","عسير","جازان","القصيم","تبوك","حائل","الجوف"],"src":"https://www.moh.gov.sa/en/ministry/statistics/book/documents/statistical-yearbook-2023.pdf#page=32"},
+{"c":"d","u":"qr","q":"أطول عشر سور في القرآن من حيث عدد الآيات","a":["البقرة","الشعراء","الأعراف","آل عمران","الصافات","النساء","الأنعام","طه","التوبة","النحل"],"src":"https://quran.com/surahs"},
+{"c":"d","u":"qr","q":"سور المصحف من رقم ١١ إلى ٢٠ بالترتيب","a":["هود","يوسف","الرعد","إبراهيم","الحجر","النحل","الإسراء","الكهف","مريم","طه"],"src":"https://quran.com/surahs"},
+{"c":"d","u":"qr","q":"سور المصحف من رقم ٢١ إلى ٣٠ بالترتيب","a":["الأنبياء","الحج","المؤمنون","النور","الفرقان","الشعراء","النمل","القصص","العنكبوت","الروم"],"src":"https://quran.com/surahs"},
+{"c":"d","u":"qr","q":"سور المصحف من رقم ٣١ إلى ٤٠ بالترتيب","a":["لقمان","السجدة","الأحزاب","سبأ","فاطر","يس","الصافات","ص","الزمر","غافر"],"src":"https://quran.com/surahs"},
+{"c":"d","u":"qr","q":"سور المصحف من رقم ٤١ إلى ٥٠ بالترتيب","a":["فصلت","الشورى","الزخرف","الدخان","الجاثية","الأحقاف","محمد","الفتح","الحجرات","ق"],"src":"https://quran.com/surahs"},
+{"c":"d","u":"qr","q":"سور المصحف من رقم ٦١ إلى ٧٠ بالترتيب","a":["الصف","الجمعة","المنافقون","التغابن","الطلاق","التحريم","الملك","القلم","الحاقة","المعارج"],"src":"https://quran.com/surahs"},
+{"c":"s","u":"na","q":"العناصر من العدد الذري ١١ إلى ٢٠ تصاعدياً","a":["الصوديوم (Na)","المغنيسيوم (Mg)","الألومنيوم (Al)","السيليكون (Si)","الفوسفور (P)","الكبريت (S)","الكلور (Cl)","الأرجون (Ar)","البوتاسيوم (K)","الكالسيوم (Ca)"],"src":"https://iupac.org/what-we-do/periodic-table-of-elements/"},
+{"c":"s","u":"na","q":"العناصر من العدد الذري ٢١ إلى ٣٠ تصاعدياً","a":["السكانديوم (Sc)","التيتانيوم (Ti)","الفاناديوم (V)","الكروم (Cr)","المنغنيز (Mn)","الحديد (Fe)","الكوبالت (Co)","النيكل (Ni)","النحاس (Cu)","الزنك (Zn)"],"src":"https://iupac.org/what-we-do/periodic-table-of-elements/"},
+{"c":"s","u":"na","q":"العناصر من العدد الذري ٣١ إلى ٤٠ تصاعدياً","a":["الغاليوم (Ga)","الجرمانيوم (Ge)","الزرنيخ (As)","السيلينيوم (Se)","البروم (Br)","الكريبتون (Kr)","الروبيديوم (Rb)","السترونتيوم (Sr)","الإيتريوم (Y)","الزركونيوم (Zr)"],"src":"https://iupac.org/what-we-do/periodic-table-of-elements/"},
+{"c":"s","u":"sp","q":"أول عشرة أشخاص مشوا على سطح القمر حسب ترتيب خروجهم","a":["نيل أرمسترونغ","باز ألدرين","بيت كونراد","آلان بين","آلان شيبرد","إدغار ميتشل","ديفيد سكوت","جيمس إروين","جون يونغ","تشارلز ديوك"],"src":"https://science.nasa.gov/moon/moon-walkers/"},
+{"c":"s","u":"sp","q":"أكبر عشرة أجرام في النظام الشمسي حسب القطر (بما فيها الشمس والأقمار)","a":["الشمس","المشتري","زحل","أورانوس","نبتون","الأرض","الزهرة","المريخ","غانيميد (Ganymede)","تيتان (Titan)"],"src":"https://nssdc.gsfc.nasa.gov/planetary/factsheet/galileanfact_table.html"},
+{"c":"p","u":"cl","q":"أكثر عشرة أندية تتويجاً بكأس أوروبا ودوري الأبطال حتى ٢٠٢٦ (التعادل يحسم بعدد النهائيات)","a":["ريال مدريد","ميلان","بايرن ميونخ","ليفربول","برشلونة","أياكس","إنتر ميلان (إنتر)","مانشستر يونايتد","يوفنتوس","بنفيكا"],"src":"https://www.uefa.com/news/0275-1541637ad1db-88aeeefefefd-1000--all-time-honours-board/"},
+{"c":"p","u":"cl","q":"أول عشرة أندية مختلفة فازت بكأس أوروبا حسب سنة التتويج الأول","a":["ريال مدريد","بنفيكا","ميلان","إنتر ميلان (إنتر)","سيلتيك","مانشستر يونايتد","فينورد","أياكس","بايرن ميونخ","ليفربول"],"src":"https://www.uefa.com/uefachampionsleague/history/winners/"},
+{"c":"p","u":"cl","q":"عشرة أندية فازت بكأس أوروبا قبل ١٩٩٢ ودوري الأبطال بعدها، الأقدم في أول تتويج","a":["ريال مدريد","ميلان","إنتر ميلان (إنتر)","مانشستر يونايتد","أياكس","بايرن ميونخ","ليفربول","يوفنتوس","بورتو","برشلونة"],"src":"https://www.uefa.com/news/0275-1541637ad1db-88aeeefefefd-1000--all-time-honours-board/"},
+{"c":"p","u":"cl","q":"الدول العشر التي حققت أنديتها كأس أوروبا حتى ٢٠٢٦ حسب ترتيب قائمة يويفا للألقاب","a":["إسبانيا","إنجلترا","إيطاليا","ألمانيا","هولندا","البرتغال","فرنسا","رومانيا","اسكتلندا","يوغوسلافيا (صربيا)"],"src":"https://www.uefa.com/news/0275-1541637ad1db-88aeeefefefd-1000--all-time-honours-board/"},
+{"c":"p","u":"wc","q":"أول عشر دول استضافت كأس العالم للرجال بالترتيب من ١٩٣٠ إلى ١٩٧٤","a":["أوروغواي","إيطاليا","فرنسا","البرازيل","سويسرا","السويد","تشيلي","إنجلترا","المكسيك","ألمانيا الغربية (ألمانيا)"],"src":"https://www.archives.fifa.com/fifa_world_cup"},
+{"c":"p","u":"wc","q":"عشر استضافات جديدة لكأس العالم من ١٩٥٨ إلى ٢٠١٠ بالترتيب (استضافة ٢٠٠٢ مشتركة)","a":["السويد","تشيلي","إنجلترا","المكسيك","ألمانيا الغربية (ألمانيا)","الأرجنتين","إسبانيا","الولايات المتحدة (أمريكا)","كوريا الجنوبية واليابان (كوريا الجنوبية) (اليابان)","جنوب أفريقيا"],"src":"https://www.archives.fifa.com/fifa_world_cup"},
+{"c":"p","u":"sa","q":"أول عشرة أندية في الترتيب النهائي لدوري روشن موسم ٢٠٢٣/٢٠٢٤","a":["الهلال","النصر","الأهلي","التعاون","الاتحاد","الاتفاق","الفتح","الشباب","الفيحاء","ضمك"],"src":"https://www.sportsmole.co.uk/football/saudi-pro-league/2023-24/table.html"},
+{"c":"p","u":"sa","q":"أول عشرة أندية في الترتيب النهائي لدوري روشن موسم ٢٠٢٤/٢٠٢٥","a":["الاتحاد","الهلال","النصر","القادسية","الأهلي","الشباب","الاتفاق","التعاون","الخلود","الفتح"],"src":"https://www.sportsmole.co.uk/football/Saudi-Pro-League/2024-25/table.html"},
+{"c":"p","u":"pl","q":"أول عشرة أندية في ترتيب الدوري الإنجليزي موسم ٢٠٢٣/٢٠٢٤","a":["مانشستر سيتي","أرسنال","ليفربول","أستون فيلا","توتنهام","تشيلسي","نيوكاسل","مانشستر يونايتد","وست هام","كريستال بالاس"],"src":"https://www.premierleague.com/en/news/3939457"},
+{"c":"p","u":"pl","q":"أول عشرة أندية في ترتيب الدوري الإنجليزي موسم ٢٠٢٤/٢٠٢٥","a":["ليفربول","أرسنال","مانشستر سيتي","تشيلسي","نيوكاسل","أستون فيلا","نوتنغهام فورست","برايتون","بورنموث","برينتفورد"],"src":"https://www.premierleague.com/en/news/4309770"},
+{"c":"p","u":"ot","q":"أول عشرة أندية في ترتيب الدوري الإسباني موسم ٢٠٢٣/٢٠٢٤","a":["ريال مدريد","برشلونة","جيرونا","أتلتيكو مدريد","أتلتيك بلباو","ريال سوسيداد","ريال بيتيس","فياريال","فالنسيا","ألافيس"],"src":"https://editorial.uefa.com/resources/0290-1bba67b46b87-fb69e389a4d7-1000/first_division_clubs_2024-25.pdf#page=54"},
+{"c":"p","u":"ot","q":"أول عشرة أندية في الترتيب الرسمي للدوري الإيطالي موسم ٢٠٢٣/٢٠٢٤","a":["إنتر ميلان (إنتر)","ميلان","يوفنتوس","أتالانتا","بولونيا","روما","لاتسيو","فيورنتينا","تورينو","نابولي"],"src":"https://img.legaseriea.it/vimages/665da015/258%20-%20classifica%20Serie%20A%20TIM%202023-2024.pdf"},
+{"c":"p","u":"ps","q":"أجهزة وإصدارات بلايستيشن العشرة من ١٩٩٤ إلى ٢٠١٣ مرتبة حسب أول إطلاق (بما فيها المحمولة والسليم)","a":["بلايستيشن الأصلي (PS1)","بلايستيشن ٢ (PS2)","بلايستيشن ون سليم (PS one)","بلايستيشن ٢ سليم (PS2 Slim)","بلايستيشن بورتابل (PSP)","بلايستيشن ٣ (PS3)","بلايستيشن ٣ سليم (PS3 Slim)","بلايستيشن فيتا (PS Vita)","بلايستيشن ٣ سوبر سليم (PS3 Super Slim)","بلايستيشن ٤ (PS4)"],"src":"https://www.playstation.com/en-us/playstation-history/"},
+{"c":"p","u":"nx","q":"أكثر عشر ألعاب نينتندو سويتش مبيعاً حسب التقرير الرسمي في ٣٠ سبتمبر ٢٠٢٦","a":["ماريو كارت 8 ديلوكس (Mario Kart 8 Deluxe)","أنيمال كروسينغ نيو هورايزونز (Animal Crossing New Horizons)","سوبر سماش بروز ألتميت (Super Smash Bros Ultimate)","زيلدا بريث أوف ذا وايلد (Breath of the Wild)","سوبر ماريو أوديسي (Super Mario Odyssey)","بوكيمون سكارلت وفايلت (Pokemon Scarlet) (Pokemon Violet)","بوكيمون سورد وشيلد (Pokemon Sword) (Pokemon Shield)","زيلدا تيرز أوف ذا كينغدوم (Tears of the Kingdom)","سوبر ماريو بارتي (Super Mario Party)","نيو سوبر ماريو بروز يو ديلوكس (New Super Mario Bros U Deluxe)"],"src":"https://www.nintendo.co.jp/ir/en/finance/software/switch.html"},
+{"c":"p","u":"gm","q":"ألعاب العام الفائزة في The Game Awards من ٢٠١٤ إلى ٢٠٢٣ بالترتيب","a":["دراغون إيج إنكويزيشن (Dragon Age Inquisition)","ذا ويتشر 3 (The Witcher 3)","أوفر واتش (Overwatch)","زيلدا بريث أوف ذا وايلد (Breath of the Wild)","غود أوف وور (God of War)","سيكيرو (Sekiro)","ذا لاست أوف أس 2 (The Last of Us Part II)","إت تيكس تو (It Takes Two)","إلدن رينغ (Elden Ring)","بالدرز غيت 3 (Baldurs Gate 3)"],"src":"https://thegameawards.com/rewind"},
+{"c":"k","u":"en","q":"أول عشرة أفلام طويلة لبيكسار حسب تاريخ إصدارها","a":["توي ستوري (Toy Story)","حياة حشرة (A Bugs Life)","توي ستوري 2 (Toy Story 2)","شركة المرعبين المحدودة (Monsters Inc)","البحث عن نيمو (Finding Nemo)","الخارقون (The Incredibles)","سيارات (Cars)","راتاتوي (Ratatouille)","وول إي (WALL-E)","أب (Up)"],"src":"https://www.pixar.com/feature-films/"},
+{"c":"k","u":"en","q":"أفلام بيكسار الطويلة من الفيلم ١١ إلى ٢٠ بالترتيب","a":["توي ستوري 3 (Toy Story 3)","سيارات 2 (Cars 2)","الشجاعة (Brave)","جامعة المرعبين (Monsters University)","قلباً وقالباً (Inside Out)","الديناصور الطيب (The Good Dinosaur)","البحث عن دوري (Finding Dory)","سيارات 3 (Cars 3)","كوكو (Coco)","الخارقون 2 (Incredibles 2)"],"src":"https://www.pixar.com/feature-films/"},
+{"c":"b","u":"en","q":"أول عشرة أفلام طويلة لاستوديو والت ديزني للرسوم المتحركة بالترتيب","a":["بياض الثلج والأقزام السبعة (Snow White)","بينوكيو (Pinocchio)","فانتازيا (Fantasia)","دامبو (Dumbo)","بامبي (Bambi)","سالودوس أميغوس (Saludos Amigos)","الفرسان الثلاثة (The Three Caballeros)","ميك ماين ميوزيك (Make Mine Music)","فن وفانسي فري (Fun and Fancy Free)","ميلودي تايم (Melody Time)"],"src":"https://www.disneyanimation.com/films/"}
 ];
 const SUBS={
 g:[['sa','🇸🇦 السعودية والعرب'],['wd','🌍 العالم']],
@@ -357,6 +474,8 @@ p:[['cl','🏆 دوري أبطال أوروبا'],['wc','🌍 كأس العال�
 b:[['bt','💄 جمال وعناية'],['fs','👗 موضة'],['en','✨ ترفيه']],
 k:[['ks','🇸🇦 السعودية'],['en','🎬 ترفيه وأفلام']]
 };
+const T10_LEGACY_ACTIVE=new Set([1, 3, 7, 15, 16, 18, 29, 50, 52, 54, 116]);
+const T10_ARCHIVED=new Set(T.filter((t,i)=>i<124&&!T10_LEGACY_ACTIVE.has(i)||t.a.length!==10));
 T.forEach(t=>{t.a=t.a.flatMap(x=>x.split(' أو ').map(y=>y.trim()))});
 const $=s=>document.querySelector(s),app=$('#app'),COL=['#e0b457','#c4b2ee','#4fc27f','#f3efe2','#d9826a'];
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -393,7 +512,7 @@ let u=p.filter(t=>!m[t.q]);if(u.length<need){try{localStorage.removeItem(SK)}cat
 return shuf(u).concat(shuf(p.filter(t=>!u.includes(t))))}
 let S={play:'group',lvl:2,who:'m',sub:'all',rounds:5,dbl:1,trap:1,tools:1,mode:'turn',teams:2,host:'judge',time:45,cat:'all',pl:'',names:['',''],err:''};
 let st={run:false};
-const pool=(c,u='all')=>T.filter(t=>(S.who=='m'||!t.f)&&(S.who=='f'||!t.w)&&(c=='all'||t.c==c)&&(u=='all'||t.u==u));
+const pool=(c,u='all')=>T.filter(t=>!T10_ARCHIVED.has(t)&&t.a.length===10&&new Set(t.a.map(norm)).size===10&&(S.who=='m'||!t.f)&&(S.who=='f'||!t.w)&&(c=='all'||t.c==c)&&(u=='all'||t.u==u));
 const out=k=>S.mode=='turn'&&st.x[k]>=3;
 const allOpen=()=>st.topics[st.i].a.every((_,j)=>st.open[j]);
 const over=()=>allOpen()||(S.mode=='turn'&&st.x.every(v=>v>=3));
@@ -438,7 +557,8 @@ const AIKN={},aiCat=c=>AIKN[c]??(AIKN[c]=.8+Math.random()*.4);
 const aiNm=l=>AIN+' ('+['','سهل','متوسط','صعب'][l]+')';
 const aiLevels=(cur,fn)=>`<div class="lv">${[[1,'🙂','سهل','يغلط كثير، مناسب للمبتدئين'],[2,'😎','متوسط','معرفة جيدة وبعض الأخطاء'],[3,'🤓','صعب','معرفة عالية وأخطاء قليلة']].map(([v,ic,n,d])=>`<button class="${cur==v?'on':''}" onclick="${fn(v)}" aria-pressed="${cur==v}"><i>${ic}</i>${n}<em>${'●'.repeat(v)+'○'.repeat(3-v)}</em><small>${d}</small></button>`).join('')}</div>`;
 const aiEndTxt=(a,b)=>a==b?'🤝 تعادل مع الذكاء الاصطناعي':a>b?'🏆 فزت على الذكاء الاصطناعي!':'🤖 فاز الذكاء الاصطناعي هذه المرة';
-const aiBox=(g,o)=>`<h3>وضع اللعب</h3><div class="pm"><button class="${o.play!='ai'?'on':''}" onclick="aiSetG('${g}','play','group')">👥 اللعب الجماعي<small>بين الفرق</small></button><button class="${o.play=='ai'?'on':''}" onclick="aiSetG('${g}','play','ai')">🤖 ضد الذكاء الاصطناعي<small>أنت ضد خصم آلي</small></button>${OLG[g]?`<button onclick="olOpen('${g}')">🌐 أونلاين<small>كل واحد بجواله</small></button>`:''}</div>${o.play=='ai'?`<h3>مستوى الذكاء الاصطناعي</h3>${aiLevels(o.lvl,v=>`aiSetG('${g}','lvl',${v})`)}<p>يُختار المستوى قبل بدء الجولة فقط، ولا يتغيّر أثناء اللعب.</p>`:''}`;
+const selectedModeBadge=play=>`<div class="selected-mode" role="status"><span>${play==='ai'?'🤖':'👥'}</span><div><b>${play==='ai'?'ضد الذكاء الاصطناعي':'اللعب الجماعي'}</b><small>تم اختياره من الصفحة الرئيسية</small></div></div>`;
+const aiBox=(g,o)=>`${selectedModeBadge(o.play)}${o.play=='ai'?`<h3>مستوى الذكاء الاصطناعي</h3>${aiLevels(o.lvl,v=>`aiSetG('${g}','lvl',${v})`)}<p>يُختار المستوى قبل بدء الجولة فقط، ولا يتغيّر أثناء اللعب.</p>`:''}`;
 const modeBox=(cur,fn)=>`<h3>طريقة الإجابة</h3><div class="pm"><button class="${cur!='turn'?'on':''}" onclick="${fn}('mode','fast')">⚡ الأسرع<small>أي فريق يجاوب أول</small></button><button class="${cur=='turn'?'on':''}" onclick="${fn}('mode','turn')">🔄 بالدور<small>كل سؤال لفريق</small></button></div>${cur=='turn'?'<p>السؤال الأول للفريق الأول، والثاني للفريق الثاني، وهكذا بالتناوب.</p>':''}`;
 function aiSetG(g,k,v){const o={qa:Q,au:AUS,nr:NRS,wh:WS,lt:LTS}[g];({qa:qaGrab,au:auGrab,nr:nrGrab,wh:wGrab,lt:ltGrab})[g]();o[k]=k=='lvl'?+v:v;if(g=='qa')qaSetup();else if(g=='au')auSetup(auSaved);else if(g=='wh')wSetup(wSaved);else if(g=='lt')ltSetup(ltSaved);else nrSetup(nrSaved)}
 let aiTm=0;
@@ -464,7 +584,7 @@ function home(){scr('t10-setup');st.run=false;
 const ch=(k,o)=>`<div class="ch">${o.map(([v,l,d])=>`<button class="${S[k]===v?'on':''}" ${d?'disabled':''} onclick="set('${k}','${v}')">${l}</button>`).join('')}</div>`;
 const e=S.err;S.err='';
 app.innerHTML=`<h1>توب ١٠ 🔟</h1>${rulesBox('top10')}${e?`<p class="er">${e}</p>`:''}
-<h3>وضع اللعب</h3><div class="pm"><button class="${S.play!='ai'?'on':''}" onclick="set('play','group')">👥 اللعب الجماعي<small>بين اللاعبين أو الفرق</small></button><button class="${S.play=='ai'?'on':''}" onclick="set('play','ai')">🤖 ضد الذكاء الاصطناعي<small>تلعب أنت ضد خصم آلي</small></button><button onclick="olOpen('t10')">🌐 أونلاين<small>كل واحد بجواله</small></button></div>${S.play=='ai'?aiForm(ch):`<h3>مين بيلعب؟</h3>${ch('who',[['m','شباب'],['f','بنات']])}<p>${S.who=='m'?'قوائم عامة ومنها قوائم الكورة':'بدون قوائم الكورة، وفيه قوائم خاصة بالبنات 💄'}</p>
+${selectedModeBadge(S.play)}${S.play=='ai'?aiForm(ch):`<h3>مين بيلعب؟</h3>${ch('who',[['m','شباب'],['f','بنات']])}<p>${S.who=='m'?'قوائم عامة ومنها قوائم الكورة':'بدون قوائم الكورة، وفيه قوائم خاصة بالبنات 💄'}</p>
 <h3>عدد الجولات</h3>${ch('rounds',[[3,'٣'],[5,'٥'],[7,'٧'],[10,'١٠'],[0,'بلا حد']])}
 <h3>طريقة اللعب</h3>${ch('mode',[['turn','بالدور'],['race','سباق، الكل مع بعض']])}
 <h3>الفرق</h3>${ch('teams',[[0,'كل واحد لحاله'],[2,'فريقين'],[3,'٣ فرق'],[4,'٤ فرق']])}
@@ -604,7 +724,7 @@ function olPresenceStart(r){
 function olAttach(c,r){OL.on=1;OL.code=c;OL.ref=r;OL.sig='';st={run:false};if(OL.host)olPresenceStart(r);r.on('value',s=>olOnRoom(s.val()));r.child('em').on('child_added',s=>emShow(s.val()));
 if(OL.host)r.child('acts').on('child_added',s=>{const a=s.val();s.ref.remove();if(a){if(OL.g=='qa'){const q=String(a.v).split('|');olQExec(a.p,a.a,q[0],q[1],q[2])}else if(OL.g=='au')olAuExec(a.p,a.a,a.v);else if(OL.g=='nr')olNrExec(a.p,a.a,a.v);else if(OL.g=='wh')olWExec(a.p,a.a,a.v);else if(OL.g=='lt')olLtExec(a.p,a.a,a.v);else olExec(a.p,a.a,a.v)}})}
 function olLeave(q){olPresenceStop();if(OL.ref){try{OL.ref.off();OL.ref.child('acts').off();OL.ref.child('em').off();if(OL.host)OL.ref.remove();else if(OL.room&&OL.room.ph!='play')OL.ref.child('pl/'+olUid()).remove()}catch(e){}}
-OL.on=0;OL.host=0;OL.ref=null;OL.room=null;st={run:false};if(!q)OL.g=='qa'?qaSetup():OL.g=='au'?auSetup(null):OL.g=='nr'?nrSetup(null):OL.g=='wh'?wSetup(null):OL.g=='lt'?ltSetup(null):home()}
+OL.on=0;OL.host=0;OL.ref=null;OL.room=null;st={run:false};if(!q){if(location.hash)location.hash='';else hub()}}
 addEventListener('hashchange',()=>{if(OL.on)olLeave(true)});
 function olOnRoom(v){if(!OL.on)return;
 if(!v){olLeave(true);app.innerHTML='<h1>الغرفة انقفلت</h1><p>المضيف طلع من اللعبة.</p><button class="big" onclick="olLeave()">رجوع</button>';return}
@@ -1748,7 +1868,7 @@ const auBonusBox=()=>`<div class="au-box">🎁 بونص <b>+${num(AUG?AUG.cfg.bo
 function auOpen(){let s=null;try{s=JSON.parse(localStorage.getItem(AUK))}catch(e){}auSetup(s&&s.phase&&s.phase!='end'&&AUB[s.qi]&&Array.isArray(s.names)&&Array.isArray(s.sc)&&s.cfg?s:null)}
 function auGrab(){const n=document.querySelectorAll('.an');if(n.length)AUS.names=[...n].map(i=>i.value);const b=$('#ab');if(b)AUS.bonus=Math.max(0,+b.value||0)}
 function auSet(k,v){auGrab();AUS[k]=(k=='cat'||k=='start')?v:+v;auSetup(auSaved)}
-function auSetup(s){scr('au-setup');clearInterval(AUT);auSaved=s;
+function auSetup(s){if(s&&s.cfg&&((s.cfg.play==='ai')!==(AUS.play==='ai')))s=null;scr('au-setup');clearInterval(AUT);auSaved=s;
 const c=(k,v,l)=>`<button class="${AUS[k]==v?'on':''}" onclick="auSet('${k}','${v}')">${l}</button>`;
 app.innerHTML=`<h1>المزاد</h1><p>زايدوا على عدد الإجابات، ومن يرسو عليه المزاد لازم يجيب العدد كامل.</p>${rulesBox('au')}
 ${s?`<button class="big" onclick="auResume()">متابعة اللعبة السابقة (الجولة ${num(s.r)})</button>`:''}
@@ -2091,7 +2211,7 @@ const nrBar=t=>`<div class="sb">${NG.names.map((n,i)=>`<div class="tm ${t===i?'o
 function nrOpen(){let s=null;try{s=JSON.parse(localStorage.getItem(NRK))}catch(e){}nrSetup(s&&s.phase&&s.phase!='end'&&Array.isArray(s.qs)&&s.i<s.qs.length&&s.qs.every(i=>NRQ[i])&&Array.isArray(s.names)&&Array.isArray(s.sc)?s:null)}
 function nrGrab(){const n=document.querySelectorAll('.nn');if(n.length)n.forEach((el,i)=>NRS.names[i]=el.value)}
 function nrSet(k,v){nrGrab();NRS[k]=+v;nrSetup(nrSaved)}
-function nrSetup(s){scr('nr-setup');nrSaved=s;
+function nrSetup(s){if(s&&!!s.ai!==(NRS.play==='ai'))s=null;scr('nr-setup');nrSaved=s;
 const c=(k,v,l)=>`<button class="${NRS[k]==v?'on':''}" onclick="nrSet('${k}','${v}')">${l}</button>`;
 app.innerHTML=`<h1>أقرب رقم 🎯</h1><p>سؤال جوابه رقم، وكل فريق يكتب تقديره بسرية. الأقرب يفوز.</p>${rulesBox('nr')}
 ${s?`<button class="big" onclick="nrResume()">متابعة اللعبة السابقة (السؤال ${num(s.i+1)})</button>`:''}
@@ -2451,7 +2571,7 @@ function wOpen(){let s=null;try{s=JSON.parse(localStorage.getItem(WK))}catch(e){
 wSetup(s&&s.phase&&s.phase!='end'&&Array.isArray(s.qs)&&s.i<s.qs.length&&s.qs.every(i=>WQ[i])&&Array.isArray(s.names)&&Array.isArray(s.sc)&&s.h>=1&&s.h<=5?s:null)}
 function wGrab(){const n=document.querySelectorAll('.nn');if(n.length)n.forEach((el,i)=>WS.names[i]=el.value)}
 function wSet(k,v){wGrab();WS[k]=(k=='cat'||k=='mode')?v:+v;wSetup(wSaved)}
-function wSetup(s){scr('wh-setup');wSaved=s;wRun=false;clearTimeout(wAiTm);const ai=WS.play=='ai';
+function wSetup(s){if(s&&!!s.ai!==(WS.play==='ai'))s=null;scr('wh-setup');wSaved=s;wRun=false;clearTimeout(wAiTm);const ai=WS.play=='ai';
 const c=(k,v,l)=>`<button class="${WS[k]==v?'on':''}" onclick="wSet('${k}','${v}')">${l}</button>`;
 const cnt=WS.cat=='all'?WQ.length:WQ.filter(q=>q[0]==WS.cat).length;
 app.innerHTML=`<h1>من أنا؟ 🕵️</h1><p>تلميحات تظهر واحد واحد، وكل ما عرفتوا أبكر نقاطكم أكثر.</p>${rulesBox('wh')}
@@ -2865,7 +2985,7 @@ function ltOpen(){let s=null;try{s=JSON.parse(localStorage.getItem(LTK))}catch(e
 ltSetup(s&&s.ph&&s.ph!='end'&&Array.isArray(s.qs)&&s.i<s.qs.length&&s.qs.every(i=>LTQ[i])&&Array.isArray(s.names)&&Array.isArray(s.sc)&&Array.isArray(s.ord)&&Array.isArray(s.sel)&&Array.isArray(s.hs)?s:null)}
 function ltGrab(){const n=document.querySelectorAll('.nn');if(n.length)n.forEach((el,i)=>LTS.names[i]=el.value)}
 function ltSet(k,v){ltGrab();LTS[k]=(k=='cat'||k=='mode')?v:+v;ltSetup(ltSaved)}
-function ltSetup(s){scr('lt-setup');ltSaved=s;ltRun=false;clearTimeout(ltAiTm);const ai=LTS.play=='ai';
+function ltSetup(s){if(s&&!!s.ai!==(LTS.play==='ai'))s=null;scr('lt-setup');ltSaved=s;ltRun=false;clearTimeout(ltAiTm);const ai=LTS.play=='ai';
 const c=(k,v,l)=>`<button class="${LTS[k]==v?'on':''}" onclick="ltSet('${k}','${v}')">${l}</button>`;
 const cnt=LTS.cat=='all'?LTQ.length:LTQ.filter(q=>q[0]==LTS.cat).length;
 app.innerHTML=`<h1>الحروف المبعثرة 🔤</h1><p>رتّبوا الأحرف واكتشفوا الكلمة. كل ما جاوبتوا أسرع، نقاطكم أكثر.</p>${rulesBox('lt')}
@@ -3018,10 +3138,37 @@ const GAMES=[
 {id:'wh',name:'من أنا؟',cls:'c6',desc:'تلميحات تظهر واحد واحد عن شخصية أو لاعب أو معلم. كل ما عرفتوا أبكر، نقاطكم أكثر.',tags:['٢ إلى ٤ فرق','٥ تلميحات','⚡ أسرع أو 🔄 بالدور','🤖 ذكاء اصطناعي','🌐 أونلاين'],open:()=>wOpen()},
 {id:'lt',name:'الحروف المبعثرة',cls:'c7',desc:'أحرف مخلوطة لاسم لاعب أو نادٍ أو مدينة أو دولة. رتّبوها واكتشفوا الكلمة، وكل محاولة أو تلميح ينقّص النقاط.',tags:['٢ إلى ٤ فرق','ترتيب أحرف','⚡ أسرع أو 🔄 بالدور','🤖 ذكاء اصطناعي','🌐 أونلاين'],open:()=>ltOpen()}
 ];
-const SUB={top10:'قوائم مرتبة',qa:'لوحة تصنيفات',au:'مزايدة',nr:'أرقام',bs:'٣ لاعبين فأكثر',wh:'تلميحات',lt:'ترتيب أحرف'},ONL={wh:1,lt:1};
-function hub(){scr('hub');st.run=false;$('#back').hidden=true;
-app.innerHTML=`<div class="hero sm"><h1 class="logo">لمّة</h1><div class="band"></div><p class="tag">ألعاب جماعية للجلسات والاستراحات</p></div><div class="hg">${GAMES.map(g=>`<a class="gc ${g.cls}" href="#${g.id}" title="${g.desc}"><h2>${g.name}</h2><small>${SUB[g.id]||''}</small><div class="gi">${ART[g.id]||''}</div>${ONL[g.id]?'<span class="onl" title="أونلاين">🌐</span>':''}</a>`).join('')}<div class="gc c1 soon"><h2>ألعاب جديدة</h2><small>قريباً</small><div class="gi">${ART.soon}</div></div></div><a class="lbm" href="#lb"><b>🏆 لوحة النتائج</b><small>أكثر الفائزين أونلاين</small></a>`}
-function route(){const g=GAMES.find(x=>x.id==location.hash.slice(1));if(g){$('#back').hidden=false;st.run=false;g.open()}else if(location.hash=='#lb'){$('#back').hidden=false;st.run=false;lbOpen()}else hub()}
+const SUB={top10:'عشر إجابات مرتبة',qa:'لوحة تصنيفات',au:'مزايدة بين الفرق',nr:'خمّنوا أقرب رقم',bs:'مين خارج السالفة؟',wh:'خمّن الشخصية',lt:'رتّب الأحرف'},ONL={top10:1,qa:1,au:1,nr:1,wh:1,lt:1};
+const AI_GAMES={top10:1,qa:1,au:1,nr:1,wh:1,lt:1};
+let hubFilter='local',hubBusy=false;try{const savedMode=localStorage.getItem('lamma-entry-mode');if(['local','online','ai'].includes(savedMode))hubFilter=savedMode}catch(e){}
+const HUB_FILTERS=[['local','👥 جماعي'],['online','🌐 أونلاين'],['ai','🤖 ضد الذكاء']];
+const HUB_LAST='lamma-last-game-v2';
+function hubGetLast(){try{return GAMES.find(g=>g.id===localStorage.getItem(HUB_LAST))}catch(e){return null}}
+function hubSetLast(id){try{localStorage.setItem(HUB_LAST,id)}catch(e){}}
+function hubGames(){return GAMES.filter(g=>hubFilter==='local'||(hubFilter==='online'&&ONL[g.id])||(hubFilter==='ai'&&AI_GAMES[g.id]))}
+function hubSetFilter(k){if(!HUB_FILTERS.some(x=>x[0]===k)||hubBusy)return;hubFilter=k;try{localStorage.setItem('lamma-entry-mode',k)}catch(e){}hubDrawCards();const b=document.querySelector('[data-filter="'+k+'"]');if(b)b.focus({preventScroll:true})}
+function hubCard(g,i){const mode=hubFilter==='online'?'أونلاين':hubFilter==='ai'?'ضد الذكاء':'جماعي';return `<a class="gc ${g.cls}" href="#${g.id}" title="${g.desc}" data-game="${g.id}"><h2>${g.name}</h2><small>${SUB[g.id]||''}</small><div class="gi" aria-hidden="true">${ART[g.id]||''}</div><div class="card-bottom"><span class="game-mode-tag">${hubFilter==='online'?'🌐':hubFilter==='ai'?'🤖':'👥'} ${mode}</span></div></a>`}
+function hubDrawCards(){const games=hubGames(),grid=$('#hub-grid'),count=$('#hub-count');if(!grid||!count)return;
+ count.textContent=num(games.length)+(games.length===1?' لعبة':' ألعاب');
+ const last=hubGetLast(),fast=$('#hub-last');if(fast){let available=last&&games.some(g=>g.id===last.id)?last:null;fast.href='#'+(available?available.id:'top10');fast.innerHTML=available?`<span aria-hidden="true">↻</span><span class="hlast-text"><small>آخر لعبة فتحتها</small>${available.name}</span>`:'<span aria-hidden="true">🔟</span><span class="hlast-text"><small>تحدي القوائم</small>ابدأ توب ١٠</span>';}
+ grid.innerHTML=games.map(hubCard).join('')+(hubFilter==='local'?'<div class="gc soon"><h2>ألعاب جديدة</h2><small>قريباً ✨</small><div class="gi">'+ART.soon+'</div></div>':'');
+ document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===hubFilter)));
+ if(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches)Array.from(grid.children).forEach((el,i)=>{if(el.animate)el.animate([{opacity:.5,transform:'translateY(7px) scale(.985)'},{opacity:1,transform:'translateY(0) scale(1)'}],{duration:210,delay:Math.min(i*27,160),easing:'ease-out',fill:'backwards'})});
+}
+function hubRandom(){if(hubBusy)return;const games=hubGames(),prev=hubGetLast(),choices=games.length>1&&prev?games.filter(g=>g.id!==prev.id):games;if(!choices.length)return;const pick=choices[Math.floor(Math.random()*choices.length)],b=$('#hub-random');hubBusy=true;if(b){b.classList.add('shuffling');b.disabled=true;b.innerHTML='<i aria-hidden="true">🎲</i><span>لحظة نختار...</span>'}
+ const reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;setTimeout(()=>{hubBusy=false;if(!location.hash||location.hash==='#')location.hash=pick.id},reduced?0:420)}
+function hub(){scr('hub');st.run=false;$('#back').hidden=true;app.dataset.view='hub';hubBusy=false;const last=hubGetLast();
+ app.innerHTML=`<section class="welcome"><div class="welcome-copy"><div><h1>جاهزين للّمة؟</h1><p>اختاروا وضع اللعب، ثم لعبتكم.</p></div><div class="welcome-num"><strong>٧</strong>ألعاب</div></div><div class="hero-actions"><button id="hub-random" class="hero-random" onclick="hubRandom()"><i aria-hidden="true">🎲</i><span>اختار لي لعبة</span></button>${last?`<a id="hub-last" class="hero-last" href="#${last.id}"><span aria-hidden="true">↻</span><span class="hlast-text"><small>آخر لعبة فتحتها</small>${last.name}</span></a>`:'<a id="hub-last" class="hero-last" href="#top10"><span aria-hidden="true">🔟</span><span class="hlast-text"><small>تحدي القوائم</small>ابدأ توب ١٠</span></a>'}</div></section><div class="hub-heading"><h2>اختاروا اللعبة</h2><span id="hub-count" aria-live="polite"></span></div><div class="game-filter" role="group" aria-label="اختيار وضع اللعب">${HUB_FILTERS.map(([id,name])=>`<button type="button" data-filter="${id}" aria-pressed="${hubFilter===id}" onclick="hubSetFilter('${id}')">${name}</button>`).join('')}</div><div id="hub-grid" class="hg"></div><a class="lbm" href="#lb"><b>🏆 لوحة النتائج</b><small>أكثر الفائزين أونلاين</small></a>`;hubDrawCards()}
+function route(){const g=GAMES.find(x=>x.id==location.hash.slice(1));if(g){
+ if(!hubGames().some(x=>x.id===g.id)){location.hash='';return}
+ app.dataset.view=g.id;hubSetLast(g.id);$('#back').hidden=false;st.run=false;
+ if(hubFilter==='online'){olOpen(g.id==='top10'?'t10':g.id);return}
+ const play=hubFilter==='ai'?'ai':'group';
+ if(g.id==='top10'){S.play=play;if(play==='ai'){if(!S.bak)S.bak={mode:S.mode,teams:S.teams,host:S.host};Object.assign(S,{mode:'turn',teams:2,host:'plays'})}else if(S.bak){Object.assign(S,S.bak);S.bak=null}}
+ else{const o={qa:Q,au:AUS,nr:NRS,wh:WS,lt:LTS}[g.id];if(o)o.play=play}
+ g.open()
+ }else if(location.hash=='#lb'){app.dataset.view='lb';$('#back').hidden=false;st.run=false;lbOpen()}else hub()}
+
 addEventListener('hashchange',route);
 if(location.hash)history.replaceState(null,'',location.pathname+location.search);
 route();
@@ -3030,7 +3177,7 @@ route();
 (function(){const sp=document.getElementById('sp');if(!sp)return;document.body.classList.add('sp');
 let end=0,go0=0;const go=()=>{if(end)return;end=1;sp.classList.add('out');document.body.classList.remove('sp');setTimeout(()=>sp.remove(),800)};
 const rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-const start=()=>{if(go0)return;go0=1;sp.classList.add('run');setTimeout(go,rm?1400:3600)};
+const start=()=>{if(go0)return;go0=1;sp.classList.add('run');setTimeout(go,rm?350:1900)};
 try{document.fonts.load('1em Lalezar').then(start,start)}catch(e){start()}setTimeout(start,900);
 sp.addEventListener('click',go)})();
 </script>

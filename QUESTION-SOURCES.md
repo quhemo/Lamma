@@ -9,3 +9,12 @@ This attribution notice is maintained separately from the game interface.
 - Wrong-answer buzzer: [buzzer2.wav by hypocore](https://freesound.org/people/hypocore/sounds/164089/), CC0, shortened and level-adjusted. Nine quick-chat recordings were supplied by the game's owner.
 
 Only content covered by a stated source license is subject to that source license; no additional license is implied for other content.
+
+### Verified daily bank additions (27 December 2026)
+- [Nobel Prize data](https://api.nobelprize.org/2.1/laureates) — Nobel Prize Outreach / the Nobel Prize linked-data dataset, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [data specification](https://data.nobelprize.org/specification/). The Arabic questions and clues adapt independently matched names, award facts and biographical metadata; no source paragraphs are reproduced.
+- [UNESCO DataHub, World Heritage List (whc001)](https://data.unesco.org/explore/dataset/whc001/) — UNESCO, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Arabic quiz wording is adapted from matched site identifiers and country facts; this adapted question data remains under the same license.
+- GBIF Secretariat (2023), [GBIF Backbone Taxonomy](https://doi.org/10.48580/d477p), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), accessed 27 December 2026. Exact accepted taxon names were cross-checked before Arabic word-game entries were introduced.
+- [Project Gutenberg catalog metadata](https://www.gutenberg.org/ebooks/offline_catalogs.html), public-domain metadata per [catalog data policy](https://www.gutenberg.org/policy/robot_access.html); titles and author identities only, no ebook text.
+- [OpenFootball World Cup JSON](https://github.com/openfootball/worldcup.json), public-domain factual match records, independently compared against FIFA published results. Other official factual references (FIFA, Premier League, Saudi Pro League, Formula 1, WWE, World Athletics, Academy Awards, official game store, NASA and other named sources) are linked per question. Questions were independently worded in Arabic; no protected source prose, copyrighted audiovisual assets or lyrics were copied.
+
+- Original arithmetic and logic puzzles contain independently calculated answers; no third-party question text is reused for these original puzzles.

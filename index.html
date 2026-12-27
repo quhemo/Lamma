@@ -174,8 +174,8 @@ body.sp{overflow:hidden}
 <style>.big:disabled{opacity:.45}.pm button{min-width:0}.vd{margin:10px 0;padding:12px 14px;border-radius:14px;text-align:center;font-size:19px;font-weight:700;background:var(--s2);color:var(--ink)}.vd.ok{background:#1d6b47;color:#fff}.vd.bad{background:#7a2e22;color:#ffd9d2}.gs input:disabled{opacity:.55}
 .gc.c7{background:#b9e07a}
 .lt-big{font-size:72px;text-align:center;line-height:1.2;margin:6px 0}
-.lt-ans{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:12px 0}.lt-w{display:flex;gap:5px}
-.lt-s{width:38px;height:46px;border-radius:9px 9px 4px 4px;background:var(--s1);border:0;border-bottom:3px solid var(--lav2);color:var(--ink);font-size:25px;font-weight:700;padding:0}.lt-s.f{background:var(--s2);border-bottom-color:var(--a)}.lt-s.ok{background:var(--ok);color:#fff;border-bottom-color:#16301f}.lt-s.new{animation:ltd .28s ease-out}.lt-s:disabled{opacity:1}
+.lt-ans{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:12px 0}.lt-w{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;min-width:0;max-width:100%}
+ .lt-s{width:38px;flex:0 0 38px;max-width:100%;height:46px;border-radius:9px 9px 4px 4px;background:var(--s1);border:0;border-bottom:3px solid var(--lav2);color:var(--ink);font-size:25px;font-weight:700;padding:0}.lt-s.f{background:var(--s2);border-bottom-color:var(--a)}.lt-s.ok{background:var(--ok);color:#fff;border-bottom-color:#16301f}.lt-s.new{animation:ltd .28s ease-out}.lt-s:disabled{opacity:1}
 .lt-tl{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:14px 0}
 .lt-t{width:52px;height:60px;border-radius:13px;background:var(--a);color:#16301f;font-size:30px;font-weight:700;padding:0;box-shadow:0 5px 0 #a67f2b;transition:transform .12s}.lt-t:active{transform:translateY(3px) scale(.95);box-shadow:0 2px 0 #a67f2b}.lt-t.used{opacity:.22;box-shadow:none;transform:scale(.88)}
 @keyframes ltd{from{opacity:0;transform:translateY(-14px) scale(1.25)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){.lt-s.new{animation:none}}
@@ -367,6 +367,24 @@ const lev=(a,b)=>{if(Math.abs(a.length-b.length)>2)return 9;let p=[...Array(b.le
 const skl=w=>w.replace(/[اويى]/g,'');
 const fzw=(a,b)=>{if(a===b)return true;if(/\d/.test(a+b))return false;const x=skl(a);if(x.length>=3&&x===skl(b))return true;const n=Math.max(a.length,b.length);return n>=5&&lev(a,b)<=(n>=9?2:1)};
 const fz=(g,x)=>{if(!g||!x||/\d/.test(g+x))return false;if(fzw(g,x))return true;const gw=g.split(' ').filter(Boolean),xw=x.split(' ').filter(Boolean);return gw.some(w=>w.length>=4)&&gw.every(w=>w.length<4?xw.includes(w):xw.some(y=>fzw(w,y)))};
+// Match one unambiguous answer across local and online play, including aliases.
+function t10Aliases(v){
+ const full=norm(String(v)),plain=norm(String(v).replace(/\([^)]*\)/g,' '));
+ const aliases=Array.from(String(v).matchAll(/\(([^)]+)\)/g),m=>norm(m[1]));
+ return [...new Set([full,plain,...aliases].filter(Boolean))];
+}
+function t10Match(value,answers,opened){
+ const g=norm(String(value||''));
+ if(!g)return {kind:'empty'};
+ const A=answers.map(t10Aliases);
+ const indices=fn=>A.map((a,i)=>a.some(fn)?i:-1).filter(i=>i>=0);
+ let c=indices(x=>x===g);
+ if(!c.length&&g.length>=4)c=indices(x=>(' '+x+' ').includes(' '+g+' ')||(' '+g+' ').includes(' '+x+' '));
+ if(!c.length)c=indices(x=>fz(g,x));
+ if(!c.length)return {kind:'wrong'};
+ if(c.length>1)return {kind:'ambiguous'};
+ return opened[c[0]]?{kind:'repeat'}:{kind:'hit',j:c[0]};
+}
 const SK='top10seen';
 const seenGet=()=>{try{const v=JSON.parse(localStorage.getItem(SK)||'{}');return v&&typeof v=='object'&&!Array.isArray(v)?v:{}}catch(e){return{}}};
 const seenAdd=q=>{try{const m=seenGet();m[q]=1;localStorage.setItem(SK,JSON.stringify(m))}catch(e){}};
@@ -502,9 +520,12 @@ const j=c[Math.floor(Math.random()*c.length)],x=st.topics[st.i].a[j].replace(/^�
 st.hints[st.turn]={j:j,txt:'💡 تلميح: الإجابة رقم '+num(j+1)+' تبدأ بحرف «'+x[0]+'» وعدد كلماتها '+num(st.topics[st.i].a[j].trim().split(/\s+/).length)};st.msg=''}
 st.tl[st.turn][w]=1;round()}
 function wrong(){if(S.mode!='turn'||st.rev||over()||out(st.turn))return;st.x[st.turn]++;pass();round()}
-function guess(){const g=norm($('#gu').value);if(!g||over()||st.rev)return;
-const A=st.topics[st.i].a.map(norm);let j=A.findIndex((x,i)=>!st.open[i]&&x===g);if(j<0)j=A.findIndex((x,i)=>!st.open[i]&&g.length>=4&&(x.includes(g)||(' '+g+' ').includes(' '+x+' ')));if(j<0)j=A.findIndex((x,i)=>!st.open[i]&&fz(g,x));
-if(j>-1){st.msg='✓ صح!';hit(j)}else{st.msg='✗ مو موجودة';S.mode=='turn'?wrong():round()}}
+function guess(){const e=$('#gu');if(!e||over()||st.rev)return;
+const r=t10Match(e.value,st.topics[st.i].a,st.open);
+if(r.kind==='empty')return;
+if(r.kind==='hit'){st.msg='✓ صح!';return hit(r.j)}
+if(r.kind==='ambiguous'||r.kind==='repeat'){st.msg=r.kind==='ambiguous'?'حدد الإجابة بشكل أدق (مثلاً الاسم والرقم)':'هذي الإجابة انفتحت قبل';return round()}
+st.msg='✗ مو موجودة';S.mode=='turn'?wrong():round()}
 function skip(){st.i++;reset();round()}
 function next(){
 if(!st.rev&&!allOpen()){st.rev=true;return round()}
@@ -545,7 +566,8 @@ OL.ref.child('em').push({n:String(nm||'لاعب').slice(0,20),e:e,t:n}).then(r=>
 function emShow(v){if(!v||!EMO.includes(v.e)||Math.abs(Date.now()-(v.t||0))>9000)return;const f=$('#emf');if(!f)return;
 const d=document.createElement('div');d.className='emx';d.innerHTML=`<i>${v.e}</i><span>${esc(String(v.n||''))}</span>`;f.appendChild(d);setTimeout(()=>d.remove(),3300);while(f.children.length>4)f.firstChild.remove()}
 setInterval(()=>{emInit();const on=!!(OL.on&&OL.ref),b=$('#emb');if(b){b.style.display=on?'block':'none';if(!on)$('#emp').style.display='none'}},400);
-const olVd=m=>m?`<div class="vd ${m.includes('✓')?'ok':/✗|⏱/.test(m)?'bad':''}">${m}</div>`:'';
+const olSafeMsg=m=>esc(String(m??'').replace(/&(amp|lt|gt|quot);/g,(_,e)=>({amp:'&',lt:'<',gt:'>',quot:'"'}[e])));
+const olVd=m=>m?`<div class="vd ${String(m).includes('✓')?'ok':/✗|⏱/.test(m)?'bad':''}">${olSafeMsg(m)}</div>`:'';
 const olWaitIn=t=>`<div class="gs"><input disabled placeholder="${t}"><button class="n" disabled>تأكيد</button></div>`;
 function olErr(m){OL.err=m;olOpen()}
 function olOpen(g){if(g)OL.g=g;OL.cfg=OLC[OL.g];scr('ol-entry');OL.on=0;let nm='';try{nm=localStorage.getItem('ol_name')||''}catch(e){}
@@ -559,7 +581,7 @@ async function olCreate(){const n=olNm();if(!n)return olErr('اكتب اسمك �
 try{if(!await olAuth())return olErr(AUTHMSG);for(let k=0;k<8;k++){const c=String(1000+Math.floor(Math.random()*9000)),r=OL.db.ref('rooms/'+c);
 if((await r.once('value')).exists())continue;const u=olUid();
 await r.set({host:u,hostOn:true,ph:'lobby',g:OL.g,max:OLM[OL.g],cfg:OL.cfg,pl:{[u]:{n,i:0}},ts:firebase.database.ServerValue.TIMESTAMP});
-r.child('hostOn').onDisconnect().set(false);OL.host=1;OL.me=0;return olAttach(c,r)}
+OL.host=1;OL.me=0;return olAttach(c,r)}
 olErr('جرّب مرة ثانية')}catch(e){olErr('تعذر الاتصال، تأكد من الإنترنت وقواعد قاعدة البيانات')}}
 async function olJoin(){const n=olNm(),c=($('#ol-c').value||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\D/g,'');
 if(!n)return olErr('اكتب اسمك أول');if(c.length!=4)return olErr('اكتب كود الغرفة (٤ أرقام)');if(!olReady())return olErr('إعدادات Firebase ناقصة أو ما فيه اتصال');
@@ -567,9 +589,21 @@ try{if(!await olAuth())return olErr(AUTHMSG);const r=OL.db.ref('rooms/'+c),u=olU
 if(!v)return olErr('ما لقينا الغرفة، تأكد من الكود');OL.g=v.g||'t10';if(v.ph=='play'&&!(v.pl&&v.pl[u]))return olErr('اللعبة بدأت');
 const t=await r.child('pl').transaction(cur=>{cur=cur||{};if(cur[u])return cur;let k=0;while(Object.values(cur).some(x=>x.i==k))k++;if(Object.keys(cur).length>=(v.max||MAXP))return;cur[u]={n,i:k};return cur});
 if(!t.committed)return olErr('الغرفة ممتلية');OL.host=0;OL.me=t.snapshot.val()[u].i;olAttach(c,r)}catch(e){olErr('تعذر الاتصال بالإنترنت')}}
-function olAttach(c,r){OL.on=1;OL.code=c;OL.ref=r;OL.sig='';st={run:false};r.on('value',s=>olOnRoom(s.val()));r.child('em').on('child_added',s=>emShow(s.val()));
+function olPresenceStop(){const p=OL.presence;if(!p)return;OL.presence=null;p.conn.off('value',p.cb);if(p.online)p.flag.onDisconnect().cancel().catch(()=>{})}
+function olPresenceStart(r){
+ olPresenceStop();
+ const p={conn:OL.db.ref('.info/connected'),flag:r.child('hostOn'),online:false,epoch:0};
+ OL.presence=p;
+ p.cb=async snap=>{const k=++p.epoch;p.online=snap.val()===true;if(!p.online)return;
+  try{await p.flag.onDisconnect().set(false);
+   if(OL.presence===p&&p.online&&p.epoch===k&&OL.on&&OL.host&&OL.ref===r)await p.flag.set(true);
+  }catch(e){/* connection will retry on the next Firebase connected event */}
+ };
+ p.conn.on('value',p.cb);
+}
+function olAttach(c,r){OL.on=1;OL.code=c;OL.ref=r;OL.sig='';st={run:false};if(OL.host)olPresenceStart(r);r.on('value',s=>olOnRoom(s.val()));r.child('em').on('child_added',s=>emShow(s.val()));
 if(OL.host)r.child('acts').on('child_added',s=>{const a=s.val();s.ref.remove();if(a){if(OL.g=='qa'){const q=String(a.v).split('|');olQExec(a.p,a.a,q[0],q[1],q[2])}else if(OL.g=='au')olAuExec(a.p,a.a,a.v);else if(OL.g=='nr')olNrExec(a.p,a.a,a.v);else if(OL.g=='wh')olWExec(a.p,a.a,a.v);else if(OL.g=='lt')olLtExec(a.p,a.a,a.v);else olExec(a.p,a.a,a.v)}})}
-function olLeave(q){if(OL.ref){try{OL.ref.off();OL.ref.child('acts').off();OL.ref.child('em').off();if(OL.host)OL.ref.remove();else if(OL.room&&OL.room.ph!='play')OL.ref.child('pl/'+olUid()).remove()}catch(e){}}
+function olLeave(q){olPresenceStop();if(OL.ref){try{OL.ref.off();OL.ref.child('acts').off();OL.ref.child('em').off();if(OL.host)OL.ref.remove();else if(OL.room&&OL.room.ph!='play')OL.ref.child('pl/'+olUid()).remove()}catch(e){}}
 OL.on=0;OL.host=0;OL.ref=null;OL.room=null;st={run:false};if(!q)OL.g=='qa'?qaSetup():OL.g=='au'?auSetup(null):OL.g=='nr'?nrSetup(null):OL.g=='wh'?wSetup(null):OL.g=='lt'?ltSetup(null):home()}
 addEventListener('hashchange',()=>{if(OL.on)olLeave(true)});
 function olOnRoom(v){if(!OL.on)return;
@@ -600,13 +634,13 @@ function olSync(){OL.ref.update({ph:'play',mid:OL.mid||0,st:JSON.stringify(OL.g=
 function olAct(a,v){if(OL.host)olExec(OL.me,a,v||'');else OL.ref.child('acts').push({p:OL.me,a:a,v:v||''})}
 function olSend(){const e=$('#gu');if(e&&e.value.trim()){const v=e.value;e.value='';olAct('g',v)}}
 function olExec(p,a,v){if(!st.run||p!=st.turn||st.rev||over()||out(p))return;const nm=esc(st.names[p]);
-if(a=='c'){const j=+v;if(!st.pick||!st.pick.c.includes(j)||st.open[j])return;st.pick=0;st.msg=nm+': ✓ صح!';return hit(j)}
-if(a=='x'){if(!st.pick)return;st.pick=0;st.msg='';return round()}
-if(st.pick)return;
-if(a=='g'){const g=norm(v||'');if(!g)return;const A=st.topics[st.i].a.map(norm);let j=A.findIndex((x,i)=>!st.open[i]&&x===g);
-if(j<0){let c=A.map((x,i)=>i).filter(i=>!st.open[i]&&g.length>=4&&(A[i].includes(g)||(' '+g+' ').includes(' '+A[i]+' ')));if(!c.length)c=A.map((x,i)=>i).filter(i=>!st.open[i]&&fz(g,A[i]));
-if(c.length>1){st.pick={c};st.msg=nm+': تقصد أي واحد؟';return round()}j=c.length?c[0]:-1}
-if(j>-1){st.msg=nm+': ✓ صح!';hit(j)}else{st.msg=nm+': ✗ مو موجودة';wrong()}}
+// Do not reveal candidate answers for an ambiguous guess.
+if(a==='c'||a==='x'){if(st.pick){st.pick=0;return round()}return}
+if(a==='g'){st.pick=0;const r=t10Match(v,st.topics[st.i].a,st.open);
+if(r.kind==='empty')return;
+if(r.kind==='hit'){st.msg=nm+': ✓ صح!';return hit(r.j)}
+if(r.kind==='ambiguous'||r.kind==='repeat'){st.msg=nm+': '+(r.kind==='ambiguous'?'حدد الإجابة بشكل أدق':'هذي الإجابة انفتحت قبل');return round()}
+st.msg=nm+': ✗ مو موجودة';wrong()}
 else if(a=='w'){st.msg=nm+': ✗ ما عرف';wrong()}
 else if(a=='k'&&st.cfg.tools&&!st.tl[p][v]){const t=st.topics[st.i];
 if(v=='t'){if(st.trp<0||st.open[st.trp])return;st.trs[p]=1}
@@ -623,7 +657,7 @@ app.innerHTML=`${OL.ban}<div class="sb">${st.names.map((m,k)=>`<div class="tm ${
 const em=op?(isT?`💣 فخ −${num(j+1)}`:isD?`🔥 دبل +${num(2*(j+1))}`:`${num(j+1)} نقطة`):(st.rev&&isT?'💣 فخ':st.rev&&isD?'🔥 دبل':st.trs[me]&&isT?'⚠️ فخ':`${num(j+1)} نقطة`);
 const cl=op?`o ${isT?'tr':isD?'d':''}`:`${st.rev?'r':''} ${st.trs[me]&&isT?'t':''} ${h&&h.j===j?'h':''}`;
 return `<li><button class="s ${cl}"><i>${num(j+1)}</i><span>${op||st.rev?x:'؟؟؟'}</span><em>${em}</em></button></li>`}).join('')}</ol>
-${h&&!st.open[h.j]&&!st.rev?`<p class="msg">${h.txt}</p>`:''}
+${h&&!st.open[h.j]&&!st.rev?`<p class="msg">${olSafeMsg(h.txt)}</p>`:''}
 ${cf.tools&&mine?`<div class="tl"><button ${st.tl[me].h?'disabled':''} onclick="olAct('k','h')">💡 تلميح</button>${cf.trap?`<button ${st.tl[me].t?'disabled':''} onclick="olAct('k','t')">🔍 كشف الفخ</button>`:''}</div><p>كل وسيلة مرة وحدة بكل جولة</p>`:''}
 ${mine&&st.pick?olPickUI(t):mine?`<div class="gs"><input id="gu" placeholder="اكتب التخمين" onkeydown="if(event.key=='Enter')olSend()"><button class="n" onclick="olSend()">تأكيد</button></div>`:fin?'':olWaitIn(out(me)?'طلعت من هذي الجولة':'دور '+esc(st.names[st.turn])+'… انتظر دورك')}
 ${olVd(st.msg)}
@@ -1539,7 +1573,8 @@ ${tie?'<button class="big" onclick="qaTie()">⚡ سؤال فاصل</button>':''}
 setInterval(()=>{if(!G||G.phase!='q'||!G.cur||G.cur.rev)return;const e=$('#qt');if(!e)return;const c=G.cur;if(c.t>0)c.t--;e.textContent=c.t>0?'⏱ '+num(c.t):'⏱ خلص الوقت';e.classList.toggle('z',c.t<=0);if(c.t<=0&&OL.on&&OL.host&&OL.g=='qa')olQTimeout()},1000);
 // ===== سؤال وجواب أونلاين (فريقين، كل فريق جوال) =====
 const olWd=s=>norm(s).split(' ').filter(w=>w.length>=3&&!['عليه','السلام','رضي','الله','عنه'].includes(w));
-function qaOk(t,c){const a=norm(t||'');if(!a)return false;return c.split(/\s*(?: أو |\/|\|)\s*/).some(x=>{const n=norm(x);if(a===n||fz(a,n))return true;const w=olWd(a),cw=olWd(n);return w.length>0&&cw.length>0&&(w.every(y=>cw.includes(y))||cw.every(y=>w.includes(y)))})}
+function qaYear(s){const a=norm(String(s||'')).replace(/[\u06f0-\u06f9]/g,d=>String(d.charCodeAt(0)-1776));const m=a.match(/^(\d{1,4})\s*(م|ميلادي(?:ا)?|اد|ad|ce|ه|هـ|هجري(?:ا)?|ah)?\.?$/i);if(!m)return null;const era=!m[2]?'':/^(ه|هـ|هجري|هجريا|ah)$/i.test(m[2])?'h':'m';return {n:m[1],era}}
+function qaOk(t,c){const a=norm(String(t||''));if(!a)return false;return String(c||'').split(/\s*(?: أو |\/|\|)\s*/).some(x=>{const n=norm(x);if(a===n)return true;const ay=qaYear(a),ny=qaYear(n);if(ay&&ny)return ay.n===ny.n&&(!ay.era||!ny.era||ay.era===ny.era);if(fz(a,n))return true;const w=olWd(a),cw=olWd(n);return w.length>0&&cw.length>0&&(w.every(y=>cw.includes(y))||cw.every(y=>w.includes(y)))})}
 function olQaCfg(){const cats=OL.cfg.cats||[],full=cats.length>=6,om=QM.find(m=>m.id==OL.qopen),cnt=m=>m.g.reduce((n,g)=>n+g.l.filter(x=>cats.includes(x[0])).length,0);
 return `<h3>اختار ٦ تصنيفات <span class="msg">${num(cats.length)}/٦</span></h3>${cats.length?`<div class="ch">${cats.map(id=>{const x=QC.find(y=>y[0]==id);return `<button class="on" onclick="olQTog('${id}')">${x[1]} ${x[2]} ✕</button>`}).join('')}</div>`:''}
 <div class="qm">${QM.map(m=>`<button class="qmb ${OL.qopen==m.id?'on':''}" onclick="olQMain('${m.id}')"><b>${m.e}</b><span>${m.n}</span>${cnt(m)?`<small>${num(cnt(m))}</small>`:''}</button>`).join('')}</div>
@@ -1567,7 +1602,7 @@ function olQTimeout(){const c=G&&G.cur;if(!c||c.rev)return;
 if(c.tb||c.passed){c.rev=1;c.note='⏱ خلص الوقت';qaQ()}else{c.note='⏱ خلص وقت '+esc(G.names[c.who])+'، الفرصة لـ '+esc(G.names[1-c.who]);qaPass()}}
 function olQView(){const me=OL.me,c=G.cur;if(G.phase=='end')return olQEnd();
 if(!c){scr('ol-qb'+G.done);const mine=G.turn==me&&!G.ask;
-app.innerHTML=`${OL.ban}${qaBar()}${G.msg?`<p class="msg">${G.msg}</p>`:''}
+app.innerHTML=`${OL.ban}${qaBar()}${G.msg?`<p class="msg">${olSafeMsg(G.msg)}</p>`:''}
 <p>${mine?'<b>دورك تختار خانة</b>':'دور <b>'+esc(G.names[G.turn])+'</b> يختار خانة'} · باقي ${num(36-G.done)} سؤال</p>
 <div class="qg">${G.cats.map((cc,ci)=>{const m=QC.find(x=>x[0]==cc);return `<div class="qk"><div class="qh"><b>${m[1]}</b>${m[2]}</div><div class="qp">${[0,1,2].map(l=>[0,1].map(s=>{const u=G.used[ci+'-'+l+'-'+s];return `<button class="qc ${u?'u':''}" ${u||!mine?'disabled':''} onclick="olQAct('p',${ci},${l},${s})">${u?'':num(QPTS[l])}</button>`}).join('')).join('')}</div></div>`}).join('')}</div>
 ${G.ask?`<p class="er">تنهون المباراة الحين؟</p>${OL.host?`<div class="bar"><button class="x" onclick="qaEnd()">نعم، أنهوها</button><button class="n" onclick="G.ask=0;qaBoard()">لا، كملوا</button></div>`:''}`:OL.host?`<div class="bar"><button class="x" onclick="G.ask=1;qaBoard()">إنهاء المباراة</button></div>`:''}`;return}
@@ -2504,7 +2539,7 @@ ${tn>=0?`<div class="vd ok">${tn==me?'🔄 دورك! السؤال عليك':'�
 <div class="wld">${WPTS.map((p,k)=>`<span class="${k==g.h-1?'on':k<g.h-1?'past':''}">${num(p)}</span>`).join('')}</div>
 <div class="wtm"><span id="wtm" class="${g.tl<=10?'er':''}">${g.tl>0?'⏱ '+num(g.tl):'⏱ انتهى الوقت'}</span></div>
 ${wHints(g,q)}
-${g.note?`<div class="vd bad">${g.note}</div>`:''}
+${g.note?`<div class="vd bad">${olSafeMsg(g.note)}</div>`:''}
 ${tn>=0&&tn!=me?`<div class="au-box">تابع التلميحات، وإذا ما عرفها صاحب الدور ينتقل السؤال للي بعده</div>`:g.blk[me]?`<div class="wt blk"><b>${esc(g.names[me])}</b><span>✗ أخطأت، انتظر التلميح التالي</span></div>`:`<div class="gs"><input id="wgi" maxlength="60" autocomplete="off" placeholder="اكتب اسم الشخصية أو الإجابة" onkeydown="if(event.key=='Enter')olWSend()"><button class="n" onclick="olWSend()">تأكيد</button></div>`}
 ${OL.host?`<div class="bar">${g.h<5?`<button class="n" onclick="wHint()">التلميح التالي ←</button>`:''}<button class="x" onclick="wReveal()">كشف الإجابة</button><button class="x" onclick="wSkip()">⏭ تخطي</button></div>`:''}`;
 const e=$('#wgi');if(e){e.value=val;if(foc)e.focus()}return}
@@ -2961,7 +2996,7 @@ ${tn>=0?`<div class="vd ok">${notTurn?'🔄 السؤال على '+esc(g.names[tn
 <div class="wpts"><small>نقاطك لو جاوبت الآن · محاولاتك المتبقية ${num(Math.max(0,LTMAX-g.atts[me]))}</small><b>${num(av)}</b></div>
 ${ltHintsShown(g,q)}
 <div class="lt-ans">${ltSlots(g,q[1],false,LTL.sel,'olLtDel')}</div>
-${LTL.note||g.note?`<div class="vd ${(LTL.note||g.note).startsWith('💡')?'':'bad'}">${LTL.note||g.note}</div>`:''}
+${LTL.note||g.note?`<div class="vd ${(LTL.note||g.note).startsWith('💡')?'':'bad'}">${olSafeMsg(LTL.note||g.note)}</div>`:''}
 ${notTurn?`<div class="au-box">تابع المحاولة من الشاشة، والدور على ${esc(g.names[tn])}</div>`:locked?`<div class="au-box">طلعت من هذا السؤال (٣ محاولات). انتظر البقية…</div>`:`<div class="lt-tl">${LTL.ord.map(id=>`<button class="lt-t ${LTL.sel.includes(id)?'used':''}" ${LTL.sel.includes(id)?'disabled':''} onclick="olLtPick(${id})">${L[id]}</button>`).join('')}</div>
 <div class="lt-ac"><button ${LTL.sel.length?'':'disabled'} onclick="olLtUndo()">↶ تراجع</button><button onclick="olLtShuf()">🔀 إعادة ترتيب</button><button ${LTL.sel.length?'':'disabled'} onclick="olLtClear()">🗑 مسح</button></div>
 <div class="gs"><input id="lti" placeholder="أو اكتب الإجابة" autocomplete="off" onkeydown="if(event.key=='Enter')olLtFill()"><button class="n" onclick="olLtFill()">تعبئة</button></div>

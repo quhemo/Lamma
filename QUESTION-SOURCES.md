@@ -18,3 +18,7 @@ Only content covered by a stated source license is subject to that source licens
 - [OpenFootball World Cup JSON](https://github.com/openfootball/worldcup.json), public-domain factual match records, independently compared against FIFA published results. Other official factual references (FIFA, Premier League, Saudi Pro League, Formula 1, WWE, World Athletics, Academy Awards, official game store, NASA and other named sources) are linked per question. Questions were independently worded in Arabic; no protected source prose, copyrighted audiovisual assets or lyrics were copied.
 
 - Original arithmetic and logic puzzles contain independently calculated answers; no third-party question text is reused for these original puzzles.
+
+### Player career expansion (28 December 2026)
+- 531 unique player-career clues, including 481 additional dated senior-club paths extracted from [Wikidata](https://www.wikidata.org/) (CC0). Each entry includes its source URL; expanded entries retain selected club identifiers, start dates and recorded appearances. Dates were limited to 25 December 2026 or earlier for the new entries. Selected clubs are not necessarily the full career; ambiguous or duplicate paths were filtered. These entries were checked against the underlying structured records but not separately confirmed against an independent second source for each player.
+- Football record questions retain their individual source links. Original goal commentary remains disabled.

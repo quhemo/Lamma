@@ -504,7 +504,122 @@ header .brand{font-family:"Lalezar","IBM Plex Sans Arabic",Tahoma,sans-serif;fon
 #lm-suggest-dialog{border:1px solid #688e74;border-radius:22px;padding:0;background:var(--s1);color:var(--ink);width:min(530px,calc(100% - 24px));max-width:530px;max-height:calc(100dvh - 24px);box-sizing:border-box;box-shadow:0 18px 70px #06180f9e;overflow:auto;direction:rtl;overscroll-behavior:contain}
 #lm-suggest-dialog::backdrop{background:#07160fbb;backdrop-filter:blur(4px)}.lm-suggest-head{display:flex;align-items:center;gap:10px;padding:13px 15px 8px;background:var(--s1)}.lm-suggest-head h2{margin:0;font-size:19px;color:var(--lav);text-align:right;line-height:1.2}.lm-suggest-head p{margin:4px 0 0;font-size:12px;color:var(--mut);text-align:right}.lm-suggest-close{flex:none;margin-inline-start:auto;width:39px;height:39px;border-radius:50%;background:var(--s2);border:1px solid #7c9b84;color:var(--ink);font-size:24px;line-height:1}.lm-suggest-body{padding:0 10px 12px}.lm-suggest-frame{display:block;width:100%;height:min(570px,calc(100dvh - 155px));min-height:250px;border:0;border-radius:12px;background:#fff}.lm-suggest-fallback{display:block;color:var(--mut);text-align:center;font-size:12px;padding:10px 4px 1px;text-decoration:underline}.lm-suggest-fallback:hover{color:var(--a)}
 @media(max-height:470px){.lm-suggest-frame{min-height:150px;height:calc(100dvh - 145px)}}
-</style></head>
+</style><style id="lm-arcade-polish">
+/* Lamma / arcade edition — presentation only. No changes to game data, Firebase or scoring. */
+:root{
+  --arcade-bg:#0c251c;--arcade-panel:#13382b;--arcade-line:#385d47;
+  --arcade-gold:#f5cf72;--arcade-cream:#f7f1e7;--arcade-lilac:#d8c6ff;
+}
+html{background:var(--arcade-bg)}
+body{background:radial-gradient(ellipse at 50% -140px,#315b41 0%,#173b2c 42%,#0c251c 78%);background-attachment:fixed}
+header{padding-block:14px 5px;max-width:540px;gap:10px}
+header .brand{font-size:30px;color:var(--arcade-lilac);display:flex;align-items:center;gap:9px}
+header .brand::before{content:"";display:inline-block;width:20px;height:20px;border-radius:6px;transform:rotate(-9deg);background:conic-gradient(#f5cf72 0 25%,#82cda3 0 50%,#ef8f86 0 75%,#c4b2ee 0);box-shadow:0 2px 0 #061d13}
+#lm-sfx-toggle{min-width:44px;height:44px;border-radius:14px;background:#153c2c;border-color:#5e826a}
+#app[data-view="hub"]{max-width:540px;padding:7px 14px 24px}
+#app[data-view="hub"] .welcome{
+  isolation:isolate;border:none;border-radius:24px;padding:15px 14px 13px;
+  background:radial-gradient(ellipse at 6% 8%,#426a4b 0,transparent 45%),linear-gradient(120deg,#1e543d,#12372a 65%,#204432);
+  border:1px solid #62886a80;box-shadow:0 9px 0 #081d1580,0 14px 35px #051a1155;
+}
+#app[data-view="hub"] .welcome::after{width:168px;height:168px;top:-67px;left:-32px;border-color:#e4cd8050;box-shadow:0 0 0 17px #f4db9d0c,0 0 0 35px #f4db9d08;z-index:-1}
+.welcome-copy{align-items:center;gap:10px}
+.hero-eyebrow{font-size:11px;font-weight:800;color:#d2e5c8;display:flex;align-items:center;gap:6px;margin-bottom:4px}
+.hero-eyebrow::before{content:"";height:7px;width:7px;display:block;border-radius:50%;background:#f5cf72;box-shadow:0 0 0 3px #f5cf7222}
+.welcome h1{font-size:clamp(30px,8vw,42px);line-height:1.03;color:#fff8e8;margin:0;letter-spacing:0}
+.welcome p{font-size:14px;color:#d4e4d4;line-height:1.4;margin:4px 0 0}
+.welcome-num{width:65px;min-width:65px;padding:8px 5px;border-radius:17px;background:#0d2d20aa;box-shadow:inset 0 1px #ffffff1a;border:1px solid #a9c7b644;color:#e2d3fa;font-size:11px}
+.welcome-num strong{font-size:29px;color:var(--arcade-gold);line-height:1.05}
+.hero-actions{margin-top:13px;gap:8px}
+.hero-random,.hero-last{min-height:49px;border-radius:15px;font-size:14px;gap:7px}
+.hero-random{background:linear-gradient(155deg,#ffe099,#efb950);box-shadow:0 3px 0 #99702b,0 7px 15px #081d1440;color:#20301c}
+.hero-last{border:1px solid #8aba9266;background:#0d2f228c;color:#fff5dd}
+.hero-last small{font-size:11px;color:#c3dace}
+.hero-suggest{border-radius:15px;min-height:49px;padding:8px 10px;gap:9px;position:relative;z-index:1;margin-top:10px;background:linear-gradient(90deg,#d8c6ff17,#c4b2ee0c);border-color:#d1baff54;color:#f4eaff}
+.hero-suggest-icon{font-size:20px;filter:drop-shadow(0 2px 1px #082519);background:#d5bbfa24}
+.hero-suggest b{font-size:14px;color:#f1e5ff}
+.hero-suggest small{font-size:12px;color:#c7ddc8}
+.hero-suggest-arrow{color:#eacfff}
+.hub-heading{margin:20px 0 8px;align-items:center}
+.hub-heading h2{font-size:22px;line-height:1.25;font-weight:800;color:#fff4de}
+.hub-heading .hub-title{gap:8px;align-items:center}
+.hub-heading .hub-title span{font-size:12px;background:#244632;border:1px solid #537a5a66;color:#d7e6d3;padding:4px 8px;border-radius:99px;white-space:nowrap}
+.hub-heading .rank-link{min-height:44px;padding:8px 12px;border-radius:13px;background:#214731;border-color:#79936170;font-size:13px;color:#f8d88d}
+.game-filter{margin:0;padding:4px;gap:5px;background:#0d281d;border:1px solid #315a4275;border-radius:17px;overflow:visible;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.game-filter button{padding:7px 3px;min-height:45px;font-size:14px;border:1px solid transparent;border-radius:12px;background:transparent;color:#cee3d2;white-space:nowrap}
+.game-filter button[aria-pressed=true]{background:#d9c6fa;border-color:#f0ddff;box-shadow:0 2px 0 #8169a8;color:#302144}
+.hub-mode-note{color:#c6d8ca;font-size:12.5px;line-height:1.55;margin:7px 3px 9px;min-height:20px}
+.hg{gap:10px 9px;margin:0}
+.hg .gc,.hg .soon{height:115px;min-height:115px;border-radius:18px;padding:10px 11px 9px;isolation:isolate;box-shadow:0 4px 0 #061e15a8,0 7px 13px #061a1140}
+.hg a.gc{background-image:linear-gradient(155deg,#ffffff50 0%,#ffffff0d 42%,#1833200d 100%);border:1px solid #fff7;color:#102c22}
+.hg a.gc::before{content:"";position:absolute;inset:3px;z-index:-1;border:1px solid #fff4;border-radius:15px;pointer-events:none}
+.hg a.gc::after{width:99px;height:99px;bottom:-32px;left:-24px;background:#ffffff35;border:0;box-shadow:0 0 0 8px #ffffff12}
+.hg .gc h2{font-size:19px;line-height:1.23;letter-spacing:0;font-weight:800;color:#173527;margin:0}
+.hg .gc small{font-size:12px;color:#234032;opacity:1;font-weight:600;line-height:1.3;max-width:100%;margin-top:3px}
+.hg .gc .gi{width:72px;height:64px;left:7px;bottom:3px;z-index:0;filter:drop-shadow(0 3px 0 #16302212)}
+.hg .gc .game-mode-tag{font-size:11px;font-weight:800;background:#fffc;padding:4px 7px;border:1px solid #ffffffb3;color:#1a382a;min-height:23px;max-width:calc(100% - 64px);box-shadow:0 1px 3px #17352714}
+.hg .gc .card-bottom{margin-top:auto}
+.hg .soon{text-align:right;background:#173a2b;border:1px dashed #779f7d66;box-shadow:none;opacity:1;color:#b0ceb5}
+.hg .soon h2,.hg .soon small{color:#bdd7c2}
+.hg a.gc:active,.hero-random:active,.hero-last:active,.hero-suggest:active{transform:translateY(2px) scale(.975);box-shadow:0 1px 0 #0b2719}
+.game-filter button:focus-visible,.hero-random:focus-visible,.hero-last:focus-visible,.hero-suggest:focus-visible,#lm-sfx-toggle:focus-visible,.lbm:focus-visible{outline:3px solid #fff5c9;outline-offset:2px}
+.hub-heading a:focus-visible,.hg a.gc:focus-visible{outline:3px solid #fff5c9;outline-offset:2px}
+.lbm{min-height:49px;border-radius:15px;margin-top:14px;border-color:#456f50;background:#163d2b;font-size:14px}
+.lbm b{color:#f4d897}.lbm small{font-size:12px;color:#c7dbca}
+/* Score surfaces: keep the real numbers, improve hierarchy and readable feedback. */
+#app .sb .tm,#app .dh-team,#app .sh-race-team{border-radius:17px;background:linear-gradient(145deg,#244e37,#153427);box-shadow:inset 0 1px 0 #ffffff12,0 3px 0 #09221988}
+#app .sb .tm.on,#app .dh-team.choosing{box-shadow:0 0 0 1px #e8cb692a,0 4px 16px #061a1155;background:linear-gradient(155deg,#315f41,#1e4533)}
+#app .sb .tm b,#app .dh-score{font-size:clamp(23px,6vw,32px);font-weight:800;color:#ffe097}
+#app .win{border-radius:27px;border-color:#edcf89;background:radial-gradient(ellipse at 50% 0%,#eac46636,transparent 65%),linear-gradient(140deg,#2d5a3c,#152f21);box-shadow:0 6px 0 #071d13,0 12px 28px #061b1280}
+.rank-head{border-radius:24px;background:radial-gradient(ellipse at 0 0,#6082595e,transparent 60%),linear-gradient(140deg,#2b593b,#153426);border-color:#c5d1a55a;padding:17px}
+.rank-podium article{border-radius:19px;border-color:#8aa97a9c;box-shadow:0 5px 0 #0b291b}
+.rank-podium article:first-child{background:linear-gradient(145deg,#ffe7a8,#e0ae4c);box-shadow:0 6px 0 #8c682d;color:#213421}
+.rank-podium article:nth-child(2){background:linear-gradient(145deg,#456f58,#274b39)}
+.rank-podium article:nth-child(3){background:linear-gradient(145deg,#695b3c,#3a4732)}
+.rank-controls button{min-height:44px;border-radius:13px}
+.rank-row{border-radius:15px;min-height:60px;background:#173e2c}
+.rank-row strong{color:#ffdb82}
+.rank-note,.rank-row small{font-size:13px}
+#sp{background:radial-gradient(ellipse at 50% 45%,#355e44 0,#153b2b 42%,#0a2118 83%)}
+#sp .intro-orbit{border:1px solid #e8cf8365;box-shadow:0 0 0 20px #aecea11a,0 0 0 41px #aecea10a,0 0 70px #f8d78616}
+#sp .intro-logo strong{color:#f0e5ff;text-shadow:0 5px 0 #947bbe,0 10px 22px #091e15}
+#sp .intro-start{border:1px solid #ffe3a1;background:linear-gradient(150deg,#ffe2a0,#efba53);border-radius:16px;box-shadow:0 4px 0 #996e2a}
+#sp .intro-piece{border:1px solid #fff8;box-shadow:0 5px 0 #081d15a8,0 11px 18px #061a1140,inset 0 1px #fff8}
+@media(max-width:360px){
+ #app[data-view=hub]{padding-inline:10px}
+ .welcome h1{font-size:29px}
+ .hero-random,.hero-last{font-size:12px}
+ .game-filter button{font-size:12px}
+ .hg .gc,.hg .soon{height:112px;min-height:112px;padding:9px}
+ .hg .gc h2{font-size:17px}.hg .gc small{font-size:11px}
+ .hg .gc .gi{width:57px;height:52px;left:5px}
+ .hg .gc .game-mode-tag{font-size:10px;padding:3px 5px;max-width:calc(100% - 50px)}
+ .hub-heading .rank-link{font-size:12px;padding-inline:9px}
+ .hub-heading h2{font-size:20px}
+}
+@media(min-width:700px){
+ #app[data-view=hub],header{max-width:760px}
+ #app[data-view=hub] .welcome{padding:20px}
+ .welcome h1{font-size:45px}
+ .hg{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+ .hg .gc,.hg .soon{height:136px;min-height:136px;padding:13px}
+ .hg .gc .gi{width:88px;height:74px}
+ .hg .gc h2{font-size:22px}.hg .gc small{font-size:13px}
+ .hg .gc .game-mode-tag{max-width:calc(100% - 82px);font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ #app[data-view=hub] *,#sp *,#app .win,#app .rank-podium *{animation:none!important;transition:none!important;scroll-behavior:auto}
+ .hg a.gc:active,.hero-random:active,.hero-last:active,.hero-suggest:active{transform:none}
+}
+/* Contrast correction caught during the full browser game. */
+#app .big.x,#app .big.cta.x{color:#f7efdf;border:1px solid #8eb496;background:#1c4934;box-shadow:0 3px 0 #0a261b}
+#app .big.x:hover,#app .big.cta.x:hover{background:#285b41}
+#app .win::before{content:none}
+#app .win{font-size:clamp(22px,5.8vw,28px);font-weight:800;min-height:125px;text-shadow:0 2px #132c1f}
+@media(min-width:700px){header:has(#back:not([hidden])){max-width:540px}}
+
+</style>
+</head>
 <body>
 <header><a class="brand" href="#">لمّة</a><div class="lm-header-actions"><button type="button" id="lm-sfx-toggle" onclick="lmSfxToggle()" aria-label="كتم مؤثرات اللعبة" aria-pressed="true" title="كتم الصوت">🔊</button><a id="back" href="#" hidden>← كل الألعاب</a></div></header>
 <div id="app"></div>
@@ -5616,7 +5731,7 @@ function hubGames(){return GAMES.filter(g=>hubFilter==='local'||(hubFilter==='on
 function hubSetFilter(k){if(!HUB_FILTERS.some(x=>x[0]===k)||hubBusy)return;hubFilter=k;try{localStorage.setItem('lamma-entry-mode',k)}catch(e){}hubDrawCards();const b=document.querySelector('[data-filter="'+k+'"]');if(b)b.focus({preventScroll:true})}
 function hubCard(g,i){const mode=hubFilter==='online'?'أونلاين':hubFilter==='ai'?'ضد الذكاء':'جماعي';return `<a class="gc ${g.cls}" href="#${g.id}" title="${g.desc}" data-game="${g.id}"><h2>${g.name}</h2><small>${SUB[g.id]||''}</small><div class="gi" aria-hidden="true">${ART[g.id]||''}</div><div class="card-bottom"><span class="game-mode-tag">${hubFilter==='online'?'🌐':hubFilter==='ai'?'🤖':'👥'} ${mode}</span></div></a>`}
 function hubDrawCards(){const games=hubGames(),grid=$('#hub-grid'),count=$('#hub-count');if(!grid||!count)return;
- count.textContent=num(games.length)+(games.length===1?' لعبة':' ألعاب');
+ count.textContent=num(games.length)+(games.length===1?' لعبة':' ألعاب');const note=$('#hub-mode-note');if(note)note.textContent=({local:'العبوا سوا من نفس الجهاز.',online:'تحدّوا أصحابكم من أي مكان بكود الغرفة.',ai:'اختبر نفسك ضد الذكاء الاصطناعي.'})[hubFilter]||'';
  const last=hubGetLast(),fast=$('#hub-last');if(fast){let available=last&&games.some(g=>g.id===last.id)?last:null;fast.href='#'+(available?available.id:'top10');fast.innerHTML=available?`<span aria-hidden="true">↻</span><span class="hlast-text"><small>آخر لعبة فتحتها</small>${available.name}</span>`:'<span aria-hidden="true">🔟</span><span class="hlast-text"><small>تحدي القوائم</small>ابدأ توب ١٠</span>';}
  grid.innerHTML=games.map(hubCard).join('')+(hubFilter==='local'&&games.length%2?'<div class="gc soon"><h2>ألعاب جديدة</h2><small>قريباً ✨</small><div class="gi">'+ART.soon+'</div></div>':'');
  document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===hubFilter)));
@@ -5625,7 +5740,7 @@ function hubDrawCards(){const games=hubGames(),grid=$('#hub-grid'),count=$('#hub
 function hubRandom(){if(hubBusy)return;const games=hubGames(),prev=hubGetLast(),choices=games.length>1&&prev?games.filter(g=>g.id!==prev.id):games;if(!choices.length)return;const pick=choices[Math.floor(Math.random()*choices.length)],b=$('#hub-random');hubBusy=true;if(b){b.classList.add('shuffling');b.disabled=true;b.innerHTML='<i aria-hidden="true">🎲</i><span>لحظة نختار...</span>'}
  const reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;setTimeout(()=>{hubBusy=false;if(!location.hash||location.hash==='#')location.hash=pick.id},reduced?0:420)}
 function hub(){scr('hub');st.run=false;$('#back').hidden=true;app.dataset.view='hub';hubBusy=false;const last=hubGetLast();
- app.innerHTML=`<section class="welcome"><div class="welcome-copy"><div><h1>جاهزين للّمة؟</h1><p>اختاروا وضع اللعب، ثم لعبتكم.</p></div><div class="welcome-num"><strong>${num(GAMES.length)}</strong>ألعاب</div></div><div class="hero-actions"><button id="hub-random" class="hero-random" onclick="hubRandom()"><i aria-hidden="true">🎲</i><span>اختار لي لعبة</span></button>${last?`<a id="hub-last" class="hero-last" href="#${last.id}"><span aria-hidden="true">↻</span><span class="hlast-text"><small>آخر لعبة فتحتها</small>${last.name}</span></a>`:'<a id="hub-last" class="hero-last" href="#top10"><span aria-hidden="true">🔟</span><span class="hlast-text"><small>تحدي القوائم</small>ابدأ توب ١٠</span></a>'}</div><button type="button" id="hub-suggest" class="hero-suggest" onclick="lmSuggestOpen()"><span class="hero-suggest-icon" aria-hidden="true">💡</span><span><b>اقترح لعبة في بالك</b><small>فكرتك ممكن تصير لعبتنا الجاية!</small></span><span class="hero-suggest-arrow" aria-hidden="true">‹</span></button></section><div class="hub-heading"><div class="hub-title"><h2>اختاروا اللعبة</h2><span id="hub-count" aria-live="polite"></span></div><a class="rank-link" href="#lb">🏆 النتائج</a></div><div class="game-filter" role="group" aria-label="اختيار وضع اللعب">${HUB_FILTERS.map(([id,name])=>`<button type="button" data-filter="${id}" aria-pressed="${hubFilter===id}" onclick="hubSetFilter('${id}')">${name}</button>`).join('')}</div><div id="hub-grid" class="hg"></div><a class="lbm" href="#lb"><b>🏆 لوحة النتائج</b><small>أكثر الفائزين أونلاين</small></a>`;hubDrawCards()}
+ app.innerHTML=`<section class="welcome"><div class="welcome-copy"><div><div class="hero-eyebrow">ألعاب الجلسات</div><h1>جاهزين للّمة؟</h1><p>لمّة الربع تبدأ من هنا.</p></div><div class="welcome-num"><strong>${num(GAMES.length)}</strong>ألعاب</div></div><div class="hero-actions"><button id="hub-random" class="hero-random" onclick="hubRandom()"><i aria-hidden="true">🎲</i><span>اختار لي لعبة</span></button>${last?`<a id="hub-last" class="hero-last" href="#${last.id}"><span aria-hidden="true">↻</span><span class="hlast-text"><small>آخر لعبة فتحتها</small>${last.name}</span></a>`:'<a id="hub-last" class="hero-last" href="#top10"><span aria-hidden="true">🔟</span><span class="hlast-text"><small>تحدي القوائم</small>ابدأ توب ١٠</span></a>'}</div><button type="button" id="hub-suggest" class="hero-suggest" onclick="lmSuggestOpen()"><span class="hero-suggest-icon" aria-hidden="true">💡</span><span><b>اقترح لعبة في بالك</b><small>فكرتك ممكن تصير لعبتنا الجاية!</small></span><span class="hero-suggest-arrow" aria-hidden="true">‹</span></button></section><div class="hub-heading"><div class="hub-title"><h2>اختاروا اللعبة</h2><span id="hub-count" aria-live="polite"></span></div><a class="rank-link" href="#lb">🏆 النتائج</a></div><div class="game-filter" role="group" aria-label="اختيار وضع اللعب">${HUB_FILTERS.map(([id,name])=>`<button type="button" data-filter="${id}" aria-pressed="${hubFilter===id}" onclick="hubSetFilter('${id}')">${name}</button>`).join('')}</div><p class="hub-mode-note" id="hub-mode-note" aria-live="polite"></p><div id="hub-grid" class="hg"></div><a class="lbm" href="#lb"><b>🏆 لوحة النتائج</b><small>أكثر الفائزين أونلاين</small></a>`;hubDrawCards()}
 function route(){const g=GAMES.find(x=>x.id==location.hash.slice(1));if(g){
  if(!hubGames().some(x=>x.id===g.id)){location.hash='';return}
  app.dataset.view=g.id;hubSetLast(g.id);$('#back').hidden=false;st.run=false;

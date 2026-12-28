@@ -1,0 +1,3 @@
+GSAP 3.15.1 — https://github.com/greensock/GSAP, GSAP Standard License https://gsap.com/standard-license/ (free including commercial projects; redistribution subject to license).
+Lottie-web 5.13.0 — https://github.com/airbnb/lottie-web (MIT, see LOTTIE-LICENSE.txt); original Lamma vector animations dice, trophy, tie, lobby created for this project.
+Rive canvas-lite 2.61.0 — https://github.com/rive-app/rive-wasm (MIT, see RIVE-LICENSE.txt). companion.riv: official repository's look.riv example, js/examples/_frameworks/parcel_example_canvas/look.riv; interactive runtime animation mood selected via actual match events. Original custom Rive design export requires authentic Rive account login; this uses the existing example as a reviewed, licensed asset, not a custom mascot.

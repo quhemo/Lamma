@@ -22,3 +22,7 @@ Only content covered by a stated source license is subject to that source licens
 ### Player career expansion (28 December 2026)
 - 531 unique player-career clues, including 481 additional dated senior-club paths extracted from [Wikidata](https://www.wikidata.org/) (CC0). Each entry includes its source URL; expanded entries retain selected club identifiers, start dates and recorded appearances. Dates were limited to 25 December 2026 or earlier for the new entries. Selected clubs are not necessarily the full career; ambiguous or duplicate paths were filtered. These entries were checked against the underlying structured records but not separately confirmed against an independent second source for each player.
 - Football record questions retain their individual source links. Original goal commentary remains disabled.
+
+### Daily bank expansion (28 December 2026)
+- 1,196 accepted new questions, clue sets or words across all nine games, at least 100 each. Exact per-item factual source, source terms and verification date: [batch source manifest](question-batches/2026-12-28-sources.json); see [validation report](question-batches/2026-12-28-report.md).
+- Wikidata structured data (CC0), World Bank indicators (see [data terms](https://data.worldbank.org/summary-terms-of-use)), Nobel Prize linked-data (CC BY 4.0), official sports/science/cultural references and original Arabic factual wording. Curated word lists are original. This is source-data validation, not a claim of a second-source audit of every entry.

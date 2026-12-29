@@ -1,0 +1,41 @@
+/* اعكسها: نفس لوحة لمّة التراثية وبطاقاتها الورقية. */
+.lm-lt-variants { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
+.lm-lt-variants button { min-width:0; padding-inline:.3rem; line-height:1.4; overflow-wrap:anywhere; }
+.lm-lt-variant-note { margin-top:.5rem; font-size:.9em; line-height:1.6; }
+.lm-lt-variant-badge {
+  flex-shrink:0; border:1px solid #f2d18b88; border-radius:999px;
+  background:#193f2f; color:#f5d68f; font-weight:700; padding:.25rem .55rem;
+  font-size:.76rem; white-space:nowrap;
+}
+.wb:has(.lm-lt-variant-badge) {flex-wrap:wrap;gap:.35rem;}
+.lm-lt-reverse-clue {
+  margin: .8rem 0; border:1px solid #b1d99988; border-radius:18px;
+  background:linear-gradient(145deg,#294934,#16372a); padding:12px;
+}
+.lm-lt-reverse-meta { display:flex; align-items:center; justify-content:space-between; font-weight:700; color:#f5d58c; margin-bottom:8px; }
+.lm-lt-reverse-icon { color:#f4dfae; font-size:1.3rem; line-height:1; }
+.lm-lt-clue-frame {
+  position:relative; border:1px solid #957f4799; border-radius:12px;
+  min-height:82px; padding:14px 10px;
+  background:repeating-linear-gradient(0deg,transparent 0 6px,#a0bb8420 6px 7px),linear-gradient(145deg,#e2ecca,#b8d09b);
+  box-shadow:inset 0 0 0 4px #d2e1b5,inset 0 0 0 6px #a5b985;
+  display:grid; place-items:center; overflow:hidden;
+}
+.lm-lt-clue-frame b { color:#193729; font-family:inherit; font-size:clamp(1.6rem,7vw,3.1rem); font-weight:700; line-height:1.45; text-align:center; overflow-wrap:anywhere; white-space:normal; max-width:100%; unicode-bidi:isolate; }
+.lm-lt-reverse-clue.is-mirror .lm-lt-clue-frame b { transform:scaleX(-1); }
+.lm-lt-clue-frame { box-shadow:inset 0 0 0 4px #d2e1b5,inset 0 0 0 6px #a5b985,0 5px 0 #6f8a55; }
+.lm-lt-clue-frame::before,.lm-lt-clue-frame::after { content:""; position:absolute; top:0; bottom:0; width:13px; background:var(--lm-belt) center/26px 13px; }
+.lm-lt-clue-frame::before { right:0; } .lm-lt-clue-frame::after { left:0; }
+.lm-lt-clue-frame b { padding-inline:14px; }
+.lm-lt-clue-frame b span { display:inline-block; }
+.is-mirror .lm-lt-clue-frame { background:linear-gradient(115deg,transparent 38%,#ffffff70 46%,transparent 54%),linear-gradient(145deg,#dcecf0,#a9c9d0); box-shadow:inset 0 0 0 4px #e6f3f5,inset 0 0 0 6px #7fa5ad,0 5px 0 #4f727a; }
+#app .lt-s.is-home { background:#2f8a5c; border-color:#c6e88c; }
+#app .lt-s.is-shown { background:#f6d58d; color:#4a2608; border-color:#8a4b14; }
+@media (prefers-reduced-motion:no-preference) {
+  .lm-lt-reverse-clue.is-fresh .lm-lt-clue-frame b span { animation:lm-lt-turn .5s cubic-bezier(.3,1.3,.5,1) calc(.08s + var(--n)*.09s) both; }
+  .lm-lt-reverse-clue.is-fresh .lm-lt-reverse-icon { animation:lm-lt-swap .6s ease-in-out both; }
+}
+/* Starts edge-on, so the plain word is never visible, not even for one frame. */
+@keyframes lm-lt-turn { from { transform:scaleX(0) translateY(-6px); } }
+@keyframes lm-lt-swap { from { transform:rotate(-180deg); } }
+.lm-lt-reverse-clue p { margin:10px 0 0; color:#e1ebd6; font-size:.9em; line-height:1.6; text-align:center; }

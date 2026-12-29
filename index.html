@@ -872,6 +872,9 @@ html[data-lm-hidden=true] #sp .intro-piece{animation-play-state:paused}
 <link id="lm-tartib-css" rel="stylesheet" href="assets/lamma-tartib.css">
 <link id="lm-moment-css" rel="stylesheet" href="assets/lamma-moment.css">
 <link id="lm-party-css" rel="stylesheet" href="assets/lamma-party.css">
+<link rel="stylesheet" href="assets/lamma-four.css">
+<link rel="stylesheet" href="assets/lamma-four-reverse.css">
+<link rel="stylesheet" href="assets/lamma-home.css">
 </head>
 <body>
 <header><a class="brand" href="#">لمّة</a><div class="lm-header-actions"><button type="button" id="lm-sfx-toggle" onclick="lmSfxToggle()" aria-label="كتم مؤثرات اللعبة" aria-pressed="true" title="كتم الصوت">🔊</button><a id="back" href="#" hidden>← كل الألعاب</a></div></header>
@@ -883,11 +886,17 @@ html[data-lm-hidden=true] #sp .intro-piece{animation-play-state:paused}
 <script src="assets/lamma-daqqiq.js"></script>
 <script src="assets/lamma-laffaq-bank.js"></script>
 <script src="assets/lamma-laffaq.js"></script>
+<script src="assets/lamma-four-proverbs.js"></script>
+<script src="assets/lamma-four-reveal.js"></script>
+<script src="assets/lamma-four-feud.js"></script>
+<script src="assets/lamma-four-view.js"></script>
+<script src="assets/lamma-four.js"></script>
+<script src="assets/lamma-four-reverse-bank.js"></script>
 <dialog id="lm-suggest-dialog" aria-labelledby="lm-suggest-title" aria-describedby="lm-suggest-note"><div class="lm-suggest-head"><span aria-hidden="true" style="font-size:25px">💡</span><div><h2 id="lm-suggest-title">اقترح لعبة في بالك</h2><p id="lm-suggest-note">اقتراحك خاص، يصل لصاحب لمّة فقط.</p></div><button type="button" class="lm-suggest-close" aria-label="إغلاق الاقتراح" onclick="lmSuggestClose()">×</button></div><div class="lm-suggest-body"><iframe id="lm-suggest-frame" class="lm-suggest-frame" title="نموذج اقتراح لعبة لمّة" referrerpolicy="strict-origin-when-cross-origin"></iframe><a class="lm-suggest-fallback" href="https://docs.google.com/forms/d/e/1FAIpQLSdvhpkJP-fq-rYct1HwLqdzpBqmYkaccAaWdYeny6TJhpOmYA/viewform" target="_blank" rel="noopener noreferrer">واجهت مشكلة؟ افتح النموذج مباشرةً</a></div></dialog>
 <div id="sp" role="dialog" aria-modal="true" aria-label="أهلاً بك في لمّة"><div class="intro-orbit" aria-hidden="true"></div><div class="intro-desk"><div aria-hidden="true" class="intro-piece p1">١٠</div><div aria-hidden="true" class="intro-piece p2">؟</div><div aria-hidden="true" class="intro-piece p3">أ</div><div aria-hidden="true" class="intro-piece p4"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#183623"/><circle cx="18" cy="18" r="10" fill="#c4b2ee"/><circle cx="18" cy="18" r="4" fill="#e0b457"/></svg></div><div aria-hidden="true" class="intro-piece p5">🏆</div><div aria-hidden="true" class="intro-piece p6"><svg viewBox="0 0 36 36"><path d="M18 2 32 10v16l-14 8L4 26V10Z" fill="#163623"/><path d="M10 18h16" stroke="#f4e5b8" stroke-width="4" stroke-linecap="round"/></svg></div><div class="intro-logo"><div class="intro-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div><strong>لمّة</strong><span>ألعاب الجلسات</span></div></div><div class="intro-bottom"><p>اجمعوا الربع… وخلّوا التحدي يبدأ!</p><button type="button" class="intro-start">يلا نلعب</button><div class="intro-loading" aria-hidden="true"><i></i></div></div></div><noscript><style>#sp{display:none}</style></noscript>
 <script>
 // يرجّع الصفحة لأعلى لما تتغير الشاشة (مو لما يتحدّث نفس العرض)
-let _sk="";let _screenMotion=null;function scr(k){const stageEl=document.getElementById('app');if(stageEl?.dataset)stageEl.dataset.screen=k;if(k!==_sk){_sk=k;window.scrollTo(0,0);const e=document.getElementById('app');if(e&&e.animate&&(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches)){if(_screenMotion)_screenMotion.cancel();_screenMotion=e.animate([{opacity:.72,transform:'translateY(6px)'},{opacity:1,transform:'translateY(0)'}],{duration:170,easing:'ease-out'});}}}
+let _sk="";let _screenMotion=null;function scr(k){const stageEl=document.getElementById('app');if(stageEl?.dataset)stageEl.dataset.screen=k;if(k!==_sk){_sk=k;window.scrollTo(0,0);const e=document.getElementById('app');if(typeof requestAnimationFrame==='function')requestAnimationFrame(()=>{if(_sk===k){window.scrollTo({top:0,left:0,behavior:'instant'});requestAnimationFrame(()=>{if(_sk===k)window.scrollTo({top:0,left:0,behavior:'instant'})})}});if(e&&e.animate&&(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches)){if(_screenMotion)_screenMotion.cancel();_screenMotion=e.animate([{opacity:.72,transform:'translateY(6px)'},{opacity:1,transform:'translateY(0)'}],{duration:170,easing:'ease-out'});}}}
 // عدّلوا القوائم من هنا: النقاط = رقم الترتيب (الأول نقطة، العاشر ١٠ نقاط). c: g دول ومدن، s ثقافة وعلوم، p رياضة وترفيه. f:1 لقوائم الكورة (تختفي عند اختيار بنات)
 const T=[
 {c:'g',u:'sa',q:"أكبر ٤ مدن سعودية بعدد السكان",a:["الرياض","جدة","مكة المكرمة","المدينة المنورة"]},
@@ -1415,7 +1424,7 @@ setInterval(()=>{if(OL.on&&!OL.host){if(st.run&&!st.rev&&!over()&&st.t>0){st.t--
 // ===== توب ١٠ أونلاين (Firebase) =====
 // ١) أنشئوا مشروع Firebase وفعّلوا Realtime Database، ٢) الصقوا إعدادات المشروع هنا:
 const FB_CFG={apiKey:"AIzaSyDDU3miFwv7wwl1ObDLF9oZLa3uN_Poe8w",authDomain:"lamma-162ef.firebaseapp.com",databaseURL:"https://lamma-162ef-default-rtdb.europe-west1.firebasedatabase.app",projectId:"lamma-162ef",storageBucket:"lamma-162ef.firebasestorage.app",messagingSenderId:"364977873421",appId:"1:364977873421:web:7503613251f9651e702b44"};
-const MAXP=4,OLG={qa:1,au:1,nr:1,wh:1,lt:1},OLM={t10:MAXP,qa:2,au:2,nr:4,wh:4,lt:4,shadow:2,darb:2,tartib:4,daqqiq:4},OLN={t10:'توب ١٠',qa:'سؤال وجواب',au:'المزاد',nr:'أقرب رقم',wh:'من أنا؟',lt:'الحروف المبعثرة',shadow:'من اللاعب؟',darb:'وصّلها',tartib:'رتّبها',daqqiq:'دقّق'},OLC={t10:{rounds:5,time:45,who:'m',cat:'all',dbl:1,trap:1,tools:1},qa:{cats:[]},au:{cat:'all',rounds:5,timer:60,start:'r',bonus:200,blind:0},nr:{n:8},wh:{n:8,cat:'all',time:20,mode:'fast'},lt:{n:8,cat:'all',mode:'fast'},shadow:{rounds:6,variant:'mixed'},darb:{rounds:3,progressive:1},tartib:{rounds:5,time:45,topic:'all'},daqqiq:{rounds:5,look:8,time:30}},OL={on:0,host:0,me:0,g:'t10',cfg:OLC.t10,err:'',ban:''};
+const MAXP=4,OLG={qa:1,au:1,nr:1,wh:1,lt:1},OLM={t10:MAXP,qa:2,au:2,nr:4,wh:4,lt:4,shadow:2,darb:2,tartib:4,daqqiq:4,kamilha:4,ikshifha:4,qaloo:2},OLN={t10:'توب ١٠',qa:'سؤال وجواب',au:'المزاد',nr:'أقرب رقم',wh:'من أنا؟',lt:'الحروف المبعثرة',shadow:'من اللاعب؟',darb:'وصّلها',tartib:'رتّبها',daqqiq:'دقّق',kamilha:'كملها',ikshifha:'اكشفها',qaloo:'وش قالوا؟'},OLC={t10:{rounds:5,time:45,who:'m',cat:'all',dbl:1,trap:1,tools:1},qa:{cats:[]},au:{cat:'all',rounds:5,timer:60,start:'r',bonus:200,blind:0},nr:{n:8},wh:{n:8,cat:'all',time:20,mode:'fast'},lt:{n:8,cat:'all',mode:'fast',variant:'scramble'},shadow:{rounds:6,variant:'mixed'},darb:{rounds:3,progressive:1},tartib:{rounds:5,time:45,topic:'all'},daqqiq:{rounds:5,look:8,time:30},kamilha:{rounds:5,cat:'all'},ikshifha:{rounds:5,cat:'all'},qaloo:{rounds:5}},OL={on:0,host:0,me:0,g:'t10',cfg:OLC.t10,err:'',ban:''};
 const olReady=()=>{try{if(!window.firebase||!FB_CFG.databaseURL)return false;if(!OL.db){firebase.initializeApp(FB_CFG);OL.db=firebase.database()}return true}catch(e){return false}};
 const olUid=()=>{if(OL.au)return OL.au;try{let u=localStorage.getItem('ol_uid');if(!u){u=Math.random().toString(36).slice(2,10);localStorage.setItem('ol_uid',u)}return u}catch(e){return OL.u||(OL.u=Math.random().toString(36).slice(2,10))}};
 const olNm=()=>{const v=($('#ol-n').value||'').trim().slice(0,20);try{if(v)localStorage.setItem('ol_name',v)}catch(e){}return v};
@@ -1669,7 +1678,7 @@ function olT10Cfg(){const c=OL.cfg,f=c.who=='f';return `<h3>عدد الجولا�
 function olLobby(){scr('ol-lobby');const c=OL.cfg,ps=Object.values((OL.room&&OL.room.pl)||{}).sort((a,b)=>a.i-b.i),h=OL.host,qa=OL.g=='qa',mx=(OL.room&&OL.room.max)||MAXP,nc=(c.cats||[]).length,ok=qa?ps.length==2&&nc==6:OL.g=='au'?ps.length==2:ps.length>=2;
 app.innerHTML=`${OL.ban}<h1>🌐 ${OLN[OL.g]} أونلاين</h1><p>كود الغرفة، أعطه أصحابك</p><div class="win" style="direction:ltr;letter-spacing:10px;margin:8px 0">${OL.code}</div>
 <h3>اللاعبين (${num(ps.length)}/${num(mx)})</h3><ol>${ps.map(p=>`<li><div class="s"><i>${num(p.i+1)}</i><span>${esc(p.n)}</span>${p.i==0?'<em>المضيف</em>':''}</div></li>`).join('')}</ol>
-${h?(qa?olQaCfg():OL.g=='au'?olAuCfg():OL.g=='nr'?olNrCfg():OL.g=='wh'?olWCfg():OL.g=='lt'?olLtCfg():ng2Is(OL.g)?ng2Cfg(OL.g):olT10Cfg()):`<p class="msg">بانتظار المضيف يبدأ اللعبة…</p>${qa?`<div class="ch">${(c.cats||[]).map(id=>{const x=QC.find(y=>y[0]==id);return `<button class="on">${x[1]} ${x[2]}</button>`}).join('')}</div>`:OL.g=='au'?`<p>${num(c.rounds)} جولات · ${c.cat=='all'?'كل التصنيفات':AUC[c.cat]} · ${Number(c.blind)===1?'مزاد مخفي':'مزاد مكشوف'}</p>`:OL.g=='nr'?`<p>${num(c.n)} أسئلة</p>`:ng2Is(OL.g)?`<p>${OL.g==='shadow'?esc(shVariantTitle(c.variant||'shadow'))+' · ':OL.g==='tartib'?tbNetBrief(c):OL.g==='daqqiq'?dqNetBrief(c):''}${num(c.rounds)} جولات</p>`:OL.g=='lt'?`<p>${num(c.n)} أسئلة · ${c.mode=='turn'?'🔄 بالدور':'⚡ الأسرع'}</p>`:OL.g=='wh'?`<p>${num(c.n)} أسئلة · ${num(c.time)} ثانية لكل تلميح · ${c.mode=='turn'?'🔄 بالدور':'⚡ الأسرع'}</p>`:`<p>${num(c.rounds)} جولات · ${num(c.time)} ثانية للدور</p>`}`}
+${h?(qa?olQaCfg():OL.g=='au'?olAuCfg():OL.g=='nr'?olNrCfg():OL.g=='wh'?olWCfg():OL.g=='lt'?olLtCfg():ng2Is(OL.g)?ng2Cfg(OL.g):olT10Cfg()):`<p class="msg">بانتظار المضيف يبدأ اللعبة…</p>${qa?`<div class="ch">${(c.cats||[]).map(id=>{const x=QC.find(y=>y[0]==id);return `<button class="on">${x[1]} ${x[2]}</button>`}).join('')}</div>`:OL.g=='au'?`<p>${num(c.rounds)} جولات · ${c.cat=='all'?'كل التصنيفات':AUC[c.cat]} · ${Number(c.blind)===1?'مزاد مخفي':'مزاد مكشوف'}</p>`:OL.g=='nr'?`<p>${num(c.n)} أسئلة</p>`:ng2Is(OL.g)?`<p>${OL.g==='shadow'?esc(shVariantTitle(c.variant||'shadow'))+' · ':OL.g==='tartib'?tbNetBrief(c):OL.g==='daqqiq'?dqNetBrief(c):''}${num(c.rounds)} جولات</p>`:OL.g=='lt'?`<p>${esc(ltVariantLabel(c.variant))} · ${num(c.n)} أسئلة · ${c.mode=='turn'?'🔄 بالدور':'⚡ الأسرع'}</p>`:OL.g=='wh'?`<p>${num(c.n)} أسئلة · ${num(c.time)} ثانية لكل تلميح · ${c.mode=='turn'?'🔄 بالدور':'⚡ الأسرع'}</p>`:`<p>${num(c.rounds)} جولات · ${num(c.time)} ثانية للدور</p>`}`}
 ${h?`<button class="big" ${ok?'':'disabled'} onclick="olGo()">${ok?'ابدأوا':ps.length<2?'بانتظار لاعب ثاني…':'اختار ٦ تصنيفات'}</button>`:''}
 <button class="big x" onclick="olLeave()">خروج</button>`}
 function olGo(){const g=OL.g;if(OL.cfg.rounds!=null)OL.cfg.rounds=limitRounds(OL.cfg.rounds);if(OL.cfg.n!=null)OL.cfg.n=limitRounds(OL.cfg.n);OL.mid=Date.now();g=='qa'?olQaGo():g=='au'?olAuGo():g=='nr'?olNrGo():g=='wh'?olWGo():g=='lt'?olLtGo():ng2Is(g)?ng2Go(g):olT10Go()}
@@ -5458,8 +5467,13 @@ LTQ.push(
 ["co","نيوزيلندا","دولة في أوقيانوسيا","عاصمتها ويلينغتون"],
 ["co","فيجي","دولة في أوقيانوسيا","عاصمتها سوفا"]
 );
+/* اعكسها words live in their own file, are appended after the original bank (its indices never move) and stay out of الحروف المبعثرة. */
+const LT_CORE=LTQ.length,LT_CORE_CATS=Object.keys(LTC);LTQ.push(...LT_REVERSE_BANK.list);
+const ltCats=variant=>ltVariant(variant)==='scramble'?LT_CORE_CATS:[...LT_CORE_CATS,...Object.keys(LT_REVERSE_BANK.cats)];
+Object.assign(LTC,LT_REVERSE_BANK.cats);
 const LTA=[500,400,300],LTH=[999,200,100],LTMAX=3,LTK='ltG',LTSK='ltseen',LTHN={f:['🎯','المجال'],i:['💡','معلومة'],l:['🔤','أول حرف']};
-RULES.lt=[['الفكرة','تظهر أحرف مبعثرة لكلمة من التصنيف المختار (لاعب، نادي، مدينة، دولة، شخصية). رتّبوها واكتشفوا الكلمة.'],
+RULES.lt=[['الفكرة','تظهر أحرف مبعثرة أو كلمة معكوسة من التصنيف المختار (لاعب، نادي، مدينة، دولة، شخصية). رتّبوها واكتشفوا الكلمة.'],
+['نوع التحدّي',['<b>الحروف المبعثرة:</b> نفس اللعبة الأصلية.','<b>اعكسها:</b> تظهر الكلمة أو العبارة بالترتيب العكسي (مثل «باتك» بدلاً من «كتاب»)، ثم تحدّي المرآة في بعض الجولات المتقدمة.','<b>مختلطة:</b> جولة اعكسها وجولة حروف مبعثرة بالتناوب.','الإجابة تُكتب أو تُرتّب بصورتها الأصلية، ونظام النقاط نفسه في كل الأنواع.']],
 ['النقاط',['المحاولة الأولى <b>٥٠٠</b> نقطة، الثانية <b>٤٠٠</b>، الثالثة <b>٣٠٠</b>.','استخدام تلميح واحد يخلّي أقصى نقاط <b>٢٠٠</b>، وتلميحين <b>١٠٠</b>.','النقاط تنخفض بالمحاولات والتلميحات فقط، مو بالوقت.','إذا خلصت المحاولات الثلاث تنكشف الكلمة بدون نقاط.']],
 ['طريقة الإجابة',['اضغطوا على الأحرف بالترتيب لتكوين الكلمة، أو اكتبوها بالخانة.','كل حرف يُستخدم بعدد مرات ظهوره فقط.','«تراجع» يحذف آخر حرف، و«إعادة ترتيب» يخلط الأحرف المتبقية.','في اللعب الجماعي: بعد «إرسال الإجابة» يعتمدها المالك أو يرفضها، وتظهر له نتيجة الفحص الآلي كمساعدة.']],
 ['التلميحات',['المالك يكشف <b>المجال</b> أو <b>معلومة</b> أو <b>أول حرف</b>، وبحد أقصى تلميحين بالسؤال.']],
@@ -5467,10 +5481,40 @@ RULES.lt=[['الفكرة','تظهر أحرف مبعثرة لكلمة من الت
 ['ضد الذكاء الاصطناعي',['اختار «ضد الذكاء الاصطناعي» ومستوى الخصم قبل البدء. السباق يبدأ لما تضغط «عرض الأحرف».','الذكاء الاصطناعي يحاول يحل الكلمة بنفس الوقت، وشريط يوضح كم قرب يخلص. إذا سبقك ياخذ نقاط السؤال.','إجابتك تتصحح تلقائياً ولك ٣ محاولات، وتستخدم التلميحات بنفسك (حد أقصى ٢) وهي تنقّص نقاطك.','<b>السهل</b> بطيء ويغلط أحياناً، و<b>الصعب</b> سريع وقلّ ما يغلط.']],
 ['أونلاين',['كل لاعب بجواله (٢ إلى ٤ لاعبين)، والأحرف نفسها تظهر للكل. كل واحد يرتبها على جواله لحاله.','أول واحد يرسل الكلمة صح ياخذ النقاط: ٥٠٠ بمحاولته الأولى، ٤٠٠ للثانية، ٣٠٠ للثالثة، ولكل لاعب ٣ محاولات.','أي لاعب يقدر يطلب تلميح (حد أقصى ٢ بالسؤال) وينقّص نقاط الكل.','المضيف يعرض الأحرف ويكشف الإجابة وينتقل للسؤال التالي، والفائزون يظهرون بلوحة النتائج.']],
 ['الفوز','الأعلى نقاط بعد آخر سؤال.']];
-let LTS={play:'group',lvl:2,names:NRN.slice(),teams:2,mode:'fast',n:8,cat:'all'},LTG=null,ltSaved=null,ltLast=-1,ltRun=false,ltAiTm=0,ltAiKey='',LTL={key:'',sel:[],ord:[]};
+let LTS={play:'group',lvl:2,names:NRN.slice(),teams:2,mode:'fast',n:8,cat:'all',variant:'scramble'},LTG=null,ltSaved=null,ltLast=-1,ltRun=false,ltAiTm=0,ltAiKey='',LTL={key:'',sel:[],ord:[]};
 const ltZc=c=>({'أ':'ا','إ':'ا','آ':'ا','ٱ':'ا','ى':'ي','ة':'ه'}[c]||c);
 const ltClean=s=>String(s||'').replace(/[\u064B-\u0652\u0640\s]/g,'');
 const ltLetters=a=>[...ltClean(a)];
+// LM4 reverse variant — existing rules, bank, and score engine
+const LT_VARIANTS=[['scramble','الحروف المبعثرة'],['reverse','اعكسها'],['mixed','مختلطة']];
+const ltVariant=v=>v==='reverse'||v==='mixed'?v:'scramble';
+const ltVariantLabel=v=>LT_VARIANTS.find(([id])=>id===ltVariant(v))[1];
+const ltReverseRound=g=>ltVariant(g.variant)==='reverse'||(ltVariant(g.variant)==='mixed'&&g.i%2===0);
+const ltReverseIndex=g=>ltVariant(g.variant)==='mixed'?Math.floor(g.i/2):g.i;
+const ltMirrorRound=g=>ltReverseRound(g)&&ltReverseIndex(g)>=2&&ltReverseIndex(g)%2===0;
+const ltPhrase=a=>String(a||'').normalize('NFC').replace(/[\u064B-\u0652\u0640]/g,'').trim().replace(/\s+/g,' ');
+const ltReverseText=a=>[...ltPhrase(a)].reverse().join('');
+function ltVariantPool(cat,variant){
+ const seen=new Set();
+ return LTQ.map((_,i)=>i).filter(i=>{
+  const q=LTQ[i];if(cat!=='all'&&q[0]!==cat)return false;
+  if(ltVariant(variant)==='scramble')return i<LT_CORE;
+  const normalized=ltLetters(q[1]).map(ltZc).join('');
+  if(normalized.length<3||normalized===[...normalized].reverse().join('')||seen.has(normalized))return false;
+  seen.add(normalized);return true;
+ });
+}
+function ltRoundTitle(g){return ltReverseRound(g)?(ltMirrorRound(g)?'اعكسها · المرآة':'اعكسها'):'الحروف المبعثرة'}
+const ltRoundBadge=g=>ltVariant(g.variant)!=='scramble'?'<span class="lm-lt-variant-badge">'+ltRoundTitle(g)+'</span>':'';
+function ltReverseClue(g,q){
+ if(!ltReverseRound(g))return '';
+ const mirror=ltMirrorRound(g),reversed=ltReverseText(q[1]),visible=mirror?ltPhrase(q[1]):reversed;
+ return `<section class="lm-lt-reverse-clue${mirror?' is-mirror':''}" aria-labelledby="lm-lt-clue-title">
+ <div class="lm-lt-reverse-meta"><span id="lm-lt-clue-title">${mirror?'تحدّي المرآة':'اقرأها بالعكس'}</span><span class="lm-lt-reverse-icon" aria-hidden="true">⇄</span></div>
+ <div class="lm-lt-clue-frame" role="img" aria-label="الكلمة المعكوسة: ${esc(reversed)}"><b dir="rtl" aria-hidden="true">${visible.split(' ').map((w,k)=>`<span style="--n:${k}">${esc(w)}</span>`).join(' ')}</b></div>
+ <p>${mirror?'تخيّل أنك تقرأها أمام المرآة، ثم كوّن الإجابة الأصلية.':'الكلمة معكوسة من آخر حرف لأول حرف. اكتبها بترتيبها الصحيح.'}</p></section>`;
+}
+const ltRevealButton=g=>ltReverseRound(g)?'عرض الكلمة المعكوسة':'عرض الأحرف';
 const ltSave=()=>{if(OL.on)return;try{localStorage.setItem(LTK,JSON.stringify(LTG))}catch(e){}};
 const ltSeen=()=>{try{const v=JSON.parse(localStorage.getItem(LTSK)||'[]');return Array.isArray(v)?v:[]}catch(e){return[]}};
 const ltBar=(t,me=-1)=>`<div class="sb">${LTG.names.map((n,i)=>`<div class="tm ${t===i?'on':''}" style="--c:${COL[i]}"><span>${esc(n)}${i===me?' (أنت)':''}</span><b>${num(LTG.sc[i])}</b></div>`).join('')}</div>`;
@@ -5487,28 +5531,30 @@ const a=r<W[0]?1:r<W[0]+W[1]?2:3,ok=Math.random()<[.55,.78,.93][L-1];return{ok,a
 function ltOpen(){let s=null;try{s=JSON.parse(localStorage.getItem(LTK))}catch(e){}
 ltSetup(s&&s.ph&&s.ph!='end'&&Array.isArray(s.qs)&&s.i<s.qs.length&&s.qs.every(i=>LTQ[i])&&Array.isArray(s.names)&&Array.isArray(s.sc)&&Array.isArray(s.ord)&&Array.isArray(s.sel)&&Array.isArray(s.hs)?s:null)}
 function ltGrab(){const n=document.querySelectorAll('.nn');if(n.length)n.forEach((el,i)=>LTS.names[i]=el.value)}
-function ltSet(k,v){ltGrab();LTS[k]=(k=='cat'||k=='mode')?v:+v;ltSetup(ltSaved)}
+function ltSet(k,v){ltGrab();LTS[k]=(k=='cat'||k=='mode'||k=='variant')?v:+v;if(!ltCats(LTS.variant).includes(LTS.cat))LTS.cat='all';ltSetup(ltSaved)}
 function ltSetup(s){if(s&&!!s.ai!==(LTS.play==='ai'))s=null;scr('lt-setup');ltSaved=s;ltRun=false;clearTimeout(ltAiTm);const ai=LTS.play=='ai';
 const c=(k,v,l)=>`<button class="${LTS[k]==v?'on':''}" onclick="ltSet('${k}','${v}')">${l}</button>`;
-const cnt=LTS.cat=='all'?LTQ.length:LTQ.filter(q=>q[0]==LTS.cat).length;
-app.innerHTML=`<h1>الحروف المبعثرة 🔤</h1><p>رتّبوا الأحرف واكتشفوا الكلمة. كل ما جاوبتوا أسرع، نقاطكم أكثر.</p>${rulesBox('lt')}
+const cnt=ltVariantPool(LTS.cat,LTS.variant).length;
+app.innerHTML=`<h1>الحروف المبعثرة 🔤</h1><p>حلّوا الحروف المبعثرة أو تحدّوا بعض في اعكسها، واقرأوا الكلمات بالمقلوب.</p>${rulesBox('lt')}
 ${s?`<button class="big" onclick="ltResume()">متابعة اللعبة السابقة (السؤال ${num(s.i+1)})</button>`:''}
 ${aiBox('lt',LTS)}
+<h3>نوع التحدّي</h3><div class="ch lm-lt-variants">${LT_VARIANTS.map(([v,l])=>c('variant',v,l)).join('')}</div>
+<p class="lm-lt-variant-note">${LTS.variant==='reverse'?'كلمات وعبارات معكوسة بالكامل، وقد يظهر تحدّي المرآة في الجولات المتقدمة.':LTS.variant==='mixed'?'جولة اعكسها وجولة حروف مبعثرة بالتناوب.':'رتّبوا الأحرف المختلطة مثل اللعبة الأصلية.'}</p>
 ${ai?'':`<h3>عدد الفرق</h3><div class="ch">${[2,3,4].map(n=>c('teams',n,num(n))).join('')}</div>`}
 ${ai?'':modeBox(LTS.mode,'ltSet')}
 <h3>${ai?'اسمك':'أسماء الفرق'}</h3>${Array.from({length:ai?1:LTS.teams},(_,i)=>`<input class="nn" maxlength="20" value="${esc(LTS.names[i]||'')}" placeholder="${ai?'أنت':NRN[i]}">`).join('')}
-<h3>التصنيف</h3><div class="ch">${c('cat','all','🎲 عشوائي')}${Object.keys(LTC).map(k=>c('cat',k,LTC[k][0]+' '+LTC[k][1])).join('')}</div>
+<h3>التصنيف</h3><div class="ch">${c('cat','all','🎲 عشوائي')}${ltCats(LTS.variant).map(k=>c('cat',k,LTC[k][0]+' '+LTC[k][1])).join('')}</div>
 <h3>عدد الأسئلة</h3><div class="ch">${[3,5,8].map(n=>c('n',n,num(n))).join('')}</div><p>${cnt<LTS.n?'المتوفر بهذا التصنيف '+num(cnt)+' أسئلة فقط':''}</p>
 <button class="big" onclick="ltStart()">ابدأ اللعب</button>`}
 function ltQInit(g){const q=LTQ[g.qs[g.i]];Object.assign(g,{ph:'ready',ord:ltScramble(q[1]),sel:[],att:0,hs:[],pend:null,note:'',res:null,who:g.ai||g.on?0:g.i%g.names.length,aiOff:0,t0:0});
-if(g.ai)g.plan=ltPlan(g.ai,ltLetters(q[1]).length);if(g.on)g.atts=g.names.map(()=>0)}
-function ltPick5(cat,n){const all=LTQ.map((_,i)=>i).filter(i=>cat=='all'||LTQ[i][0]==cat),seen=ltSeen(),k=Math.min(limitRounds(n),all.length);
+if(g.ai){g.plan=ltPlan(g.ai,ltLetters(q[1]).length);if(ltReverseRound(g)&&!ltMirrorRound(g))g.plan.t=Math.max(5,Math.round(g.plan.t*.85))}if(g.on)g.atts=g.names.map(()=>0)}
+function ltPick5(cat,n,variant){const all=ltVariantPool(cat,variant),seen=ltSeen(),k=Math.min(limitRounds(n),all.length);
 let u=all.filter(i=>!seen.includes(i));if(u.length<k){try{localStorage.setItem(LTSK,JSON.stringify(seen.filter(i=>!all.includes(i))))}catch(e){}u=all}
 const qs=shuf(u).slice(0,k);try{localStorage.setItem(LTSK,JSON.stringify([...ltSeen(),...qs]))}catch(e){}return qs}
-function ltStart(){ltGrab();LTS.n=limitRounds(LTS.n);const ai=LTS.play=='ai',qs=ltPick5(LTS.cat,LTS.n);
+function ltStart(){ltGrab();LTS.n=limitRounds(LTS.n);const ai=LTS.play=='ai',qs=ltPick5(LTS.cat,LTS.n,LTS.variant);
 let nm=ai?[(LTS.names[0]||'').trim()||'أنت',aiNm(LTS.lvl)]:NRN.slice(0,LTS.teams).map((d,i)=>(LTS.names[i]||'').trim()||d);
 if(!ai)nm=nm.map((x,i)=>nm.indexOf(x)<i?x+' '+num(i+1):x);
-LTG={names:nm,sc:nm.map(()=>0),qs,i:0,ai:ai?LTS.lvl:0,auto:ai?1:0,mode:ai?'fast':LTS.mode};ltQInit(LTG);ltLast=-1;ltAiKey='';clearTimeout(ltAiTm);ltSave();ltView()}
+LTG={names:nm,sc:nm.map(()=>0),qs,i:0,ai:ai?LTS.lvl:0,auto:ai?1:0,mode:ai?'fast':LTS.mode,variant:ltVariant(LTS.variant)};ltQInit(LTG);ltLast=-1;ltAiKey='';clearTimeout(ltAiTm);ltSave();ltView()}
 function ltResume(){LTG=ltSaved;LTG.qs=LTG.qs.slice(0,MAX_GAME_ROUNDS);if(LTG.i>=LTG.qs.length){LTG.ph='end';return ltView()}ltLast=-1;ltAiKey='';ltView()}
 function ltSlots(g,a,full,sel,dl){sel=sel||g.sel;dl=dl||'ltDel';const L=ltLetters(a);let k=0;return ltWords(a).map(n=>`<div class="lt-w">${Array.from({length:n},()=>{const j=k++,id=sel[j],has=full||id!=null,ch=full?L[j]:has?L[id]:'';return `<button class="lt-s ${has?'f':''} ${!full&&j==ltLast?'new':''} ${full?'ok':''}" ${full||g.pend||!has?'disabled':''} onclick="${dl}(${j})">${ch}</button>`}).join('')}</div>`).join('')}
 const ltAiBar=g=>{if(!g.ai||g.aiOff||!g.plan)return '';const el=Math.max(0,(Date.now()-g.t0)/1000);return `<div class="lt-ai"><span>🤖 ${esc(g.names[1])} يحاول يحلها…</span><div><i style="animation-duration:${g.plan.t}s;animation-delay:-${el.toFixed(2)}s"></i></div></div>`};
@@ -5518,15 +5564,15 @@ function ltView(){if(location.hash!='#lt'||!LTG)return;const g=LTG;ltRun=true;
 if(g.ph=='end'){clearTimeout(ltAiTm);const m=Math.max(...g.sc),w=g.sc.map((v,i)=>v==m?i:-1).filter(i=>i>=0);scr('lt-end');
 app.innerHTML=`<h1>انتهت اللعبة</h1>${ltBar(-1)}<div class="win">${g.ai?aiEndTxt(g.sc[0],g.sc[1]):w.length>1?'🤝 تعادل':'🏆 فاز '+esc(g.names[w[0]])}</div><button class="big" onclick="ltSetup(null)">لعبة جديدة</button><button class="big x" onclick="location.hash=''">كل الألعاب</button>`;return}
 const q=LTQ[g.qs[g.i]],cat=LTC[q[0]],last=g.i+1>=g.qs.length,L=ltLetters(q[1]),n=L.length,au=g.auto,
-head=`<div class="wb"><span>السؤال ${num(g.i+1)} من ${num(g.qs.length)}</span><span class="wcat">${cat[0]} ${cat[1]}</span></div>`;
+head=`<div class="wb"><span>السؤال ${num(g.i+1)} من ${num(g.qs.length)}</span><span class="wcat">${cat[0]} ${cat[1]}</span>${ltRoundBadge(g)}</div>`;
 if(g.ph=='ready'){clearTimeout(ltAiTm);scr('lt-r-'+g.i);
 app.innerHTML=`${ltBar(au?-1:g.who,au?0:-1)}${head}<h2 class="wq">جاهزين؟</h2>${!au&&g.mode=='turn'?`<div class="vd ok">🔄 السؤال على فريق ${esc(g.names[g.who])}</div>`:''}<div class="lt-big">${cat[0]}</div><p class="msg">التصنيف: <b>${cat[1]}</b></p><p>الكلمة من ${num(n)} ${n>10?'حرفاً':'أحرف'}${ltWords(q[1]).length>1?' ('+ltWords(q[1]).map(num).join(' + ')+')':''}</p>
-<button class="big" onclick="ltShow()">عرض الأحرف</button><div class="bar"><button class="x" onclick="ltSkip()">⏭ تخطي</button></div>`;return}
+<button class="big" onclick="ltShow()">${ltRevealButton(g)}</button><div class="bar"><button class="x" onclick="ltSkip()">⏭ تخطي</button></div>`;return}
 if(g.ph=='play'){scr('lt-'+g.i);const av=ltAvail(g),pend=g.pend,used=g.hs.length,full=g.sel.length==n;
 app.innerHTML=`${ltBar(au?-1:g.who,au?0:-1)}${head}
 ${au?'':g.mode=='turn'?`<div class="vd ok">🔄 دور فريق ${esc(g.names[g.who])} بهذا السؤال</div>`:`<h3>الفريق المجيب</h3><div class="ch">${g.names.map((nm,i)=>`<button class="${g.who==i?'on':''}" onclick="ltWho(${i})">${esc(nm)}</button>`).join('')}</div>`}
 <div class="wpts"><small>النقاط المتاحة الآن · المحاولة ${num(g.att+1)} من ${num(LTMAX)}</small><b>${num(av)}</b></div>
-${ltAiBar(g)}${ltHintsShown(g,q)}
+${ltAiBar(g)}${ltReverseClue(g,q)}${ltHintsShown(g,q)}
 <div class="lt-ans">${ltSlots(g,q[1],false)}</div>
 ${g.note?`<div class="vd ${g.note[0]=='✓'?'ok':'bad'}">${g.note}</div>`:''}
 <div class="lt-tl">${g.ord.map(id=>`<button class="lt-t ${g.sel.includes(id)?'used':''}" ${g.sel.includes(id)||pend?'disabled':''} onclick="ltPick(${id})">${L[id]}</button>`).join('')}</div>
@@ -5584,10 +5630,10 @@ if(h.plan.ok){const pts=LTA[h.plan.a-1];h.sc[1]+=pts;h.res={w:1,pts,att:h.plan.a
 else{h.aiOff=1;h.note='🤖 ما قدر يحلها، الكلمة لك!'}
 ltSave();ltView()},rem)}
 // ===== الحروف المبعثرة أونلاين (٢ إلى ٤ لاعبين، الكل يحل نفس الكلمة بنفس الوقت) =====
-function olLtCfg(){return `<h3>التصنيف</h3>${olCh('cat',[['all','🎲 عشوائي'],...Object.keys(LTC).map(k=>[k,LTC[k][0]+' '+LTC[k][1]])])}<h3>عدد الأسئلة</h3>${olCh('n',[[3,'٣'],[5,'٥'],[8,'٨']])}<h3>طريقة الإجابة</h3>${olCh('mode',[['fast','⚡ الأسرع'],['turn','🔄 بالدور']])}`}
+function olLtCfg(){if(!OL.cfg.variant)OL.cfg.variant='scramble';if(!ltCats(OL.cfg.variant).includes(OL.cfg.cat))OL.cfg.cat='all';return `<h3>نوع التحدّي</h3>${olCh('variant',LT_VARIANTS)}<h3>التصنيف</h3>${olCh('cat',[['all','🎲 عشوائي'],...ltCats(OL.cfg.variant).map(k=>[k,LTC[k][0]+' '+LTC[k][1]])])}<h3>عدد الأسئلة</h3>${olCh('n',[[3,'٣'],[5,'٥'],[8,'٨']])}<h3>طريقة الإجابة</h3>${olCh('mode',[['fast','⚡ الأسرع'],['turn','🔄 بالدور']])}`}
 function olLtGo(){const c=OL.cfg,ps=Object.entries(OL.room.pl).sort((a,b)=>a[1].i-b[1].i);if(ps.length<2)return;
 const np={};ps.forEach(([u,x],k)=>np[u]={n:x.n,i:k});OL.ref.child('pl').set(np);let nm=ps.map(x=>x[1].n);nm=nm.map((x,i)=>nm.indexOf(x)<i?x+' '+num(i+1):x);
-LTG={names:nm,sc:nm.map(()=>0),qs:ltPick5(c.cat,c.n),i:0,ai:0,auto:0,on:1,mode:c.mode=='turn'?'turn':'fast'};ltQInit(LTG);ltLast=-1;LTL={key:'',sel:[],ord:[]};ltView()}
+LTG={names:nm,sc:nm.map(()=>0),qs:ltPick5(c.cat,c.n,c.variant),i:0,ai:0,auto:0,on:1,mode:c.mode=='turn'?'turn':'fast',variant:ltVariant(c.variant)};ltQInit(LTG);ltLast=-1;LTL={key:'',sel:[],ord:[]};ltView()}
 const _ltv=ltView;ltView=function(){if(!OL.on)return _ltv();olSync();olLtView()};
 function olLtAct(a,v){if(OL.host)olLtExec(OL.me,a,v||'');else OL.ref.child('acts').push({p:OL.me,a:a,v:v||''})}
 function olLtExec(p,a,v){const g=LTG;if(!g||!g.on||g.ph!='play'||!g.names[p])return;if(g.mode=='turn'&&p!=g.i%g.names.length)return;const q=LTQ[g.qs[g.i]];
@@ -5608,16 +5654,16 @@ function olLtSubmit(){const g=LTG,L=ltLetters(LTQ[g.qs[g.i]][1]);if(g.ph!='play'
 function olLtView(){const g=LTG,me=OL.me,H=OL.ban,wait='<p class="msg">بانتظار المضيف…</p>';ltRun=true;
 if(g.ph=='end'){const m=Math.max(...g.sc),w=g.sc.map((v,i)=>v==m?i:-1).filter(i=>i>=0);scr('ol-lt-end');olRec(g.names,g.sc,w);
 app.innerHTML=`${H}<h1>انتهت اللعبة</h1>${ltBar(-1,me)}<div class="win">${w.length>1?'🤝 تعادل':'🏆 فاز '+esc(g.names[w[0]])}</div>${OL.host?`<button class="big" onclick="olGo()">العبوا من جديد</button>`:wait}<button class="big x" onclick="olLeave()">خروج</button>`;return}
-const q=LTQ[g.qs[g.i]],cat=LTC[q[0]],last=g.i+1>=g.qs.length,L=ltLetters(q[1]),n=L.length,head=`<div class="wb"><span>السؤال ${num(g.i+1)} من ${num(g.qs.length)}</span><span class="wcat">${cat[0]} ${cat[1]}</span></div>`;
+const q=LTQ[g.qs[g.i]],cat=LTC[q[0]],last=g.i+1>=g.qs.length,L=ltLetters(q[1]),n=L.length,head=`<div class="wb"><span>السؤال ${num(g.i+1)} من ${num(g.qs.length)}</span><span class="wcat">${cat[0]} ${cat[1]}</span>${ltRoundBadge(g)}</div>`;
 const key=g.i+'-'+g.ph;if(LTL.key!=key)LTL={key,sel:[],ord:g.ord.slice(),note:''};
 if(g.ph=='ready'){scr('ol-lt-r-'+g.i);
 app.innerHTML=`${H}${ltBar(g.mode=='turn'?g.i%g.names.length:-1,me)}${head}<h2 class="wq">جاهزين؟</h2>${g.mode=='turn'?`<div class="vd ok">${g.i%g.names.length==me?'🔄 دورك! السؤال عليك':'🔄 السؤال على '+esc(g.names[g.i%g.names.length])}</div>`:''}<div class="lt-big">${cat[0]}</div><p class="msg">التصنيف: <b>${cat[1]}</b></p><p>الكلمة من ${num(n)} ${n>10?'حرفاً':'أحرف'}${ltWords(q[1]).length>1?' ('+ltWords(q[1]).map(num).join(' + ')+')':''}</p>
-${OL.host?`<button class="big" onclick="ltShow()">عرض الأحرف</button><div class="bar"><button class="x" onclick="ltSkip()">⏭ تخطي</button></div>`:wait}`;return}
+${OL.host?`<button class="big" onclick="ltShow()">${ltRevealButton(g)}</button><div class="bar"><button class="x" onclick="ltSkip()">⏭ تخطي</button></div>`:wait}`;return}
 if(g.ph=='play'){scr('ol-lt-'+g.i);const used=g.hs.length,locked=g.atts[me]>=LTMAX,tn=g.mode=='turn'?g.i%g.names.length:-1,notTurn=tn>=0&&tn!=me,av=ltAvailP(g,me),full=LTL.sel.length==n;
 app.innerHTML=`${H}${ltBar(tn,me)}${head}
 ${tn>=0?`<div class="vd ok">${notTurn?'🔄 السؤال على '+esc(g.names[tn]):'🔄 دورك! السؤال عليك'}</div>`:''}
 <div class="wpts"><small>نقاطك لو جاوبت الآن · محاولاتك المتبقية ${num(Math.max(0,LTMAX-g.atts[me]))}</small><b>${num(av)}</b></div>
-${ltHintsShown(g,q)}
+${ltReverseClue(g,q)}${ltHintsShown(g,q)}
 <div class="lt-ans">${ltSlots(g,q[1],false,LTL.sel,'olLtDel')}</div>
 ${LTL.note||g.note?`<div class="vd ${(LTL.note||g.note).startsWith('💡')?'':'bad'}">${olSafeMsg(LTL.note||g.note)}</div>`:''}
 ${notTurn?`<div class="au-box">تابع المحاولة من الشاشة، والدور على ${esc(g.names[tn])}</div>`:locked?`<div class="au-box">طلعت من هذا السؤال (٣ محاولات). انتظر البقية…</div>`:`<div class="lt-tl">${LTL.ord.map(id=>`<button class="lt-t ${LTL.sel.includes(id)?'used':''}" ${LTL.sel.includes(id)?'disabled':''} onclick="olLtPick(${id})">${L[id]}</button>`).join('')}</div>
@@ -6190,7 +6236,7 @@ ART.darb=`<svg viewBox="0 0 150 120" aria-hidden="true"><g stroke="#16392a" stro
 
 /* New two-player game modes. Same local game engines, host-authoritative online actions.
    Room snapshots send only player indices / question IDs, not photographs or full banks. */
-const NG2_IDS=['shadow','darb','tartib','daqqiq'],NG2_LABELS=['سهل','متوسط','صعب'];
+const NG2_IDS=['shadow','darb','tartib','daqqiq',...LM4_IDS],NG2_LABELS=['سهل','متوسط','صعب'];
 let ng2AiTimer=null,ng2Level=1,ng2Remote=false;
 const ng2Is=id=>NG2_IDS.includes(id);
 const ng2State=id=>id==='shadow'?SHADOW_GAME:id==='tartib'?TB:id==='daqqiq'?DQ:DH;
@@ -6221,6 +6267,7 @@ function ng2Sync(id){
  const st0=JSON.stringify(ng2StateCopy(id,g));OL.ref.update({ph:'play',mid:OL.mid||0,st:st0}).catch(()=>{});
 }
 function ng2GuestView(id,serialized){
+ if(LM4_IDS.includes(id)){lm4NetView(id,serialized);return}
  if(id==='tartib'){tbNetView(serialized);return} // رتّبها seats 2-4 players and validates its own state
  if(id==='daqqiq'){dqNetView(serialized);return}
  try{const raw=JSON.parse(serialized),g=ng2Decode(id,raw);ng2Remote=true;app.dataset.view=id;
@@ -6229,6 +6276,7 @@ function ng2GuestView(id,serialized){
  finally{ng2Remote=false}
 }
 function ng2Cfg(id){
+ if(LM4_IDS.includes(id))return lm4Cfg(id);
  if(id==='tartib')return tbNetCfg();
  if(id==='daqqiq')return dqNetCfg();
  if(id==='shadow')return shKindGrid(shVariant(OL.cfg.variant||'mixed'),true)+'<h3>عدد الجولات</h3>'+olCh('rounds',[[4,'٤'],[6,'٦'],[8,'٨']]);
@@ -6236,6 +6284,7 @@ function ng2Cfg(id){
 }
 function ng2Go(id){
  if(!OL.host||!OL.on||OL.g!==id||!OL.room)return;
+ if(LM4_IDS.includes(id)){lm4NetGo(id);return}
  if(id==='tartib'){tbNetGo();return}
  if(id==='daqqiq'){dqNetGo();return}
  const ps=Object.entries(OL.room.pl||{}).sort((a,b)=>a[1].i-b[1].i);
@@ -6258,6 +6307,7 @@ function ng2Wire(id,a,v=''){
  if(OL.host&&!race)ng2HostAction(OL.me,a,payload);else OL.ref.child('acts').push({p:OL.me,a,v:payload}).catch(()=>{});
 }
 function ng2HostAction(p,a,data){
+ if(LM4_IDS.includes(OL.g)){lm4NetHost(p,a,data);return}
  if(OL.g==='tartib'){tbNetHost(p,a,data);return}
  if(OL.g==='daqqiq'){dqNetHost(p,a,data);return}
  if(!OL.host||!OL.on||!ng2Is(OL.g)||![0,1].includes(p))return;
@@ -6396,36 +6446,60 @@ const GAMES=[
 {id:'nr',name:'أقرب رقم',cls:'c5',desc:'سؤال جوابه رقم، وكل فريق يكتب تقديره بسرية. الأقرب للجواب الصحيح يفوز.',tags:['٢ إلى ٤ فرق','أرقام',num(NR_POOL.length)+' سؤال'],open:()=>nrOpen()},
 {id:'bs',name:'برا السالفة',cls:'c2',desc:'الكل يعرف الكلمة إلا واحد. اسألوا بعض بدون ما تذكرون الكلمة واكتشفوا مين برا السالفة.',tags:['٣ لاعبين فأكثر','سرية','نقاش'],open:()=>bsOpen()},
 {id:'wh',name:'من أنا؟',cls:'c6',desc:'تلميحات تظهر واحد واحد عن شخصية أو لاعب أو معلم. كل ما عرفتوا أبكر، نقاطكم أكثر.',tags:['٢ إلى ٤ فرق','٥ تلميحات','⚡ أسرع أو 🔄 بالدور','🤖 ذكاء اصطناعي','🌐 أونلاين'],open:()=>wOpen()},
-{id:'lt',name:'الحروف المبعثرة',cls:'c7',desc:'أحرف مخلوطة لاسم لاعب أو نادٍ أو مدينة أو دولة. رتّبوها واكتشفوا الكلمة، وكل محاولة أو تلميح ينقّص النقاط.',tags:['٢ إلى ٤ فرق','ترتيب أحرف','⚡ أسرع أو 🔄 بالدور','🤖 ذكاء اصطناعي','🌐 أونلاين'],open:()=>ltOpen()},
+{id:'lt',name:'الحروف المبعثرة',cls:'c7',desc:'الحروف المبعثرة واعكسها: رتّبوا الأحرف أو اقرأوا الكلمة المعكوسة، وكل محاولة أو تلميح ينقّص النقاط.',tags:['٢ إلى ٤ فرق','ترتيب أحرف','⚡ أسرع أو 🔄 بالدور','🤖 ذكاء اصطناعي','🌐 أونلاين'],open:()=>ltOpen()},
 {id:'shadow',name:'من اللاعب؟',cls:'c8',desc:'الظلال، المسيرة، والأرقام القياسية.',tags:['كورة','جماعي','٣ تحديات'],open:()=>shOpen()},
 {id:'darb',name:'وصّلها',cls:'c9',desc:'اختار حرفًا واجب على السؤال، اربح الخانات بالجرس ووصل طرفي اللوحة.',tags:['فريقين','جرس','أسئلة'],open:()=>dhOpen()},
 {id:'tartib',name:'رتّبها',cls:'c10',desc:'أربع بطاقات مخلوطة، رجّعوها لترتيبها الصحيح. كل بطاقة في مكانها بنقطة.',tags:['٢ إلى ٤ فرق','ترتيب','🤖 ذكاء اصطناعي','🌐 أونلاين'],open:()=>tbOpen()},
 {id:'daqqiq',name:'دقّق',cls:'c11',desc:'مشهد يطلع ثواني ويختفي، وبعده ثلاثة أسئلة عن اللي شفتوه.',tags:['٢ إلى ٤ فرق','ذاكرة','🌐 أونلاين'],open:()=>dqSetup()},
+{id:'kamilha',name:'كملها',cls:'c13',desc:'أمثال ناقصة وأمثال ملغومة، أكملها قبل خصمك.',tags:['سرعة','أمثال','أونلاين'],open:()=>lm4Setup('kamilha')},
+{id:'ikshifha',name:'اكشفها',cls:'c14',desc:'خمّن الصورة قبل كشف المربعات. الأعلام والشعارات والشخصيات.',tags:['صور','سرعة','أونلاين'],open:()=>lm4Setup('ikshifha')},
+{id:'qaloo',name:'وش قالوا؟',cls:'c15',desc:'توقع إجابات لمّة واجمع النقاط، أو اسرقها من الفريق الثاني.',tags:['فريقين','سرقة','أونلاين'],open:()=>lm4Setup('qaloo')},
 {id:'laffaq',name:'لفّقها',cls:'c12',soon:true,desc:'معلومة ناقصها كلمة. كل واحد يلفّق جواب، والكل يدوّر الحقيقة بين الكذبات.',tags:['٣ إلى ٨ لاعبين','سرية','جوال واحد'],open:()=>lfOpen()}
 ];
-const SUB={top10:'عشر إجابات مرتبة',qa:'لوحة تصنيفات',au:'مزايدة بين الفرق',nr:'خمّنوا أقرب رقم',bs:'مين خارج السالفة؟',wh:'خمّن الشخصية',lt:'رتّب الأحرف',shadow:'ظل · مسيرة · رقم قياسي',darb:'جاوب ووصّل دربك',tartib:'رجّع البطاقات لأماكنها',daqqiq:'مشهد يطلع ويختفي',laffaq:'اكتب كذبة تقنعهم'},ONL={top10:1,qa:1,au:1,nr:1,wh:1,lt:1,shadow:1,darb:1,tartib:1,daqqiq:1};
-const AI_GAMES={top10:1,qa:1,au:1,nr:1,wh:1,lt:1,shadow:1,darb:1,tartib:1};
+const SUB={top10:'عشر إجابات مرتبة',qa:'لوحة تصنيفات',au:'مزايدة بين الفرق',nr:'خمّنوا أقرب رقم',bs:'مين خارج السالفة؟',wh:'خمّن الشخصية',lt:'مبعثرة · اعكسها',shadow:'ظل · مسيرة · رقم قياسي',darb:'جاوب ووصّل دربك',tartib:'رجّع البطاقات لأماكنها',daqqiq:'مشهد يطلع ويختفي',laffaq:'اكتب كذبة تقنعهم',kamilha:'كمّل المثل',ikshifha:'خمّن الصورة قبل تنكشف',qaloo:'توقّع الإجابات وسرق النقاط'},ONL={top10:1,qa:1,au:1,nr:1,wh:1,lt:1,shadow:1,darb:1,tartib:1,daqqiq:1,kamilha:1,ikshifha:1,qaloo:1};
+const AI_GAMES={top10:1,qa:1,au:1,nr:1,wh:1,lt:1,shadow:1,darb:1,tartib:1,kamilha:1,ikshifha:1,qaloo:1};
 let hubFilter='local',hubBusy=false;try{const savedMode=localStorage.getItem('lamma-entry-mode');if(['local','online','ai'].includes(savedMode))hubFilter=savedMode}catch(e){}
 if(window.LM_COVERS)Object.assign(ART,window.LM_COVERS);
 const HUB_FILTERS=[['local','جماعي'],['online','أونلاين'],['ai','ضد الذكاء']];
-const hubLastHTML=(id,label,name)=>`<span class="hlast-art" aria-hidden="true">${ART[id]||''}</span><span class="hlast-text"><small>${label}</small>${name}</span>`;
+/* Home shelves: presentation only. The first available game of a shelf leads it; a game missing here still shows, on the last shelf. */
+const HUB_GROUPS=[
+{id:'quiz',name:'أسئلة وتحدي',tab:'أسئلة',games:['top10','qa','au','nr','darb']},
+{id:'guess',name:'خمّن واكتشف',tab:'تخمين',games:['wh','shadow','ikshifha','daqqiq']},
+{id:'words',name:'كلمات وترتيب',tab:'كلمات',games:['kamilha','lt','tartib']},
+{id:'crowd',name:'سوالف اللمّة',tab:'سوالف',games:['qaloo','bs','laffaq']}
+];
+function hubShelves(){const open=hubGames(),shown=hubFilter==='local'?[...open,...GAMES.filter(g=>g.soon)]:open,placed=new Set(HUB_GROUPS.flatMap(s=>s.games));
+ return HUB_GROUPS.map((s,i)=>({...s,items:[...s.games.map(id=>shown.find(g=>g.id===id)).filter(Boolean),...(i===HUB_GROUPS.length-1?shown.filter(g=>!placed.has(g.id)):[])]})).filter(s=>s.items.length)}
+const hubFeatureHTML=g=>`<span class="gi hb-last-art" aria-hidden="true">${ART[g.id]||''}</span><span class="hb-feature-text"><small>آخر لعبة لعبتها</small><strong>${g.name}</strong></span><span class="hb-go">العب مجددًا</span>`;
 const HUB_LAST='lamma-last-game-v2';
 function hubGetLast(){try{return GAMES.find(g=>!g.soon&&g.id===localStorage.getItem(HUB_LAST))}catch(e){return null}}
 function hubSetLast(id){try{localStorage.setItem(HUB_LAST,id)}catch(e){}}
 function hubGames(){return GAMES.filter(g=>!g.soon&&(hubFilter==='local'||(hubFilter==='online'&&ONL[g.id])||(hubFilter==='ai'&&AI_GAMES[g.id])))}
 function hubSetFilter(k){if(!HUB_FILTERS.some(x=>x[0]===k)||hubBusy)return;hubFilter=k;try{localStorage.setItem('lamma-entry-mode',k)}catch(e){}hubDrawCards();const b=document.querySelector('[data-filter="'+k+'"]');if(b)b.focus({preventScroll:true})}
-function hubCard(g,i){const mode=hubFilter==='online'?'أونلاين':hubFilter==='ai'?'ضد الذكاء':'جماعي';return `<a class="gc ${g.cls}" href="#${g.id}" title="${g.desc}" data-game="${g.id}"><h2>${g.name}</h2><small>${SUB[g.id]||''}</small><div class="gi" aria-hidden="true">${ART[g.id]||''}</div><span class="lm-vh"> ${mode}</span></a>`}
+function hubCard(g){const mode=hubFilter==='online'?'أونلاين':hubFilter==='ai'?'ضد الذكاء':'جماعي',text=`<div class="hb-text"><h3>${g.name}</h3><small>${g.soon?'قادمة قريبًا':SUB[g.id]||''}</small></div><div class="gi" aria-hidden="true">${ART[g.id]||''}</div>`;
+ return g.soon?`<div class="gc ${g.cls} lm-coming-soon" data-coming-soon="${g.id}">${text}<span class="lm-soon-tag" aria-hidden="true">🔒 قريبًا</span></div>`:`<a class="gc ${g.cls}" href="#${g.id}" title="${g.desc}" data-game="${g.id}">${text}<span class="lm-vh"> ${mode}</span></a>`}
+/* Shelf tabs scroll instead of using #links, because the hash is the game router. */
+let hubHeld='',hubSpyFrame=0;
+function hubMarkTab(id){document.querySelectorAll('[data-shelf-tab]').forEach(b=>{if(b.dataset.shelfTab===id)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')})}
+function hubJump(id){const shelf=document.getElementById('shelf-'+id);if(!shelf)return;const calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ shelf.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});shelf.querySelector('h2').focus({preventScroll:true});hubHeld=id;hubMarkTab(id)}
+/* A tapped tab stays marked until the reader scrolls by hand; the last shelf counts once the page ends. */
+function hubSpyNow(){if(app.dataset.view!=='hub'||hubHeld)return;const shelves=[...document.querySelectorAll('[data-shelf]')];if(!shelves.length)return;
+ const atEnd=scrollY>0&&innerHeight+scrollY>=document.documentElement.scrollHeight-4,seen=shelves.filter(e=>e.getBoundingClientRect().top<=innerHeight*.35);hubMarkTab((atEnd?shelves.at(-1):seen.at(-1)||shelves[0]).dataset.shelf)}
+addEventListener('scroll',()=>{if(!hubSpyFrame)hubSpyFrame=requestAnimationFrame(()=>{hubSpyFrame=0;hubSpyNow()})},{passive:true});
+for(const type of ['wheel','touchmove','keydown'])addEventListener(type,()=>{hubHeld=''},{passive:true});
 function hubDrawCards(){const games=hubGames(),grid=$('#hub-grid'),count=$('#hub-count');if(!grid||!count)return;
  count.textContent=num(games.length)+(games.length===1?' لعبة':' ألعاب');const note=$('#hub-mode-note');if(note)note.textContent=({local:'العبوا سوا من نفس الجهاز.',online:'تحدّوا أصحابكم من أي مكان بكود الغرفة.',ai:'اختبر نفسك ضد الذكاء الاصطناعي.'})[hubFilter]||'';
- const last=hubGetLast(),fast=$('#hub-last');if(fast){let available=last&&games.some(g=>g.id===last.id)?last:null;fast.href='#'+(available?available.id:'top10');fast.innerHTML=available?hubLastHTML(available.id,'آخر لعبة فتحتها',available.name):hubLastHTML('top10','تحدي القوائم','ابدأ توب ١٠');}
- grid.innerHTML=games.map(hubCard).join('')+(hubFilter==='local'?GAMES.filter(g=>g.soon).map(g=>`<div class="gc ${g.cls} lm-coming-soon" data-coming-soon="${g.id}" aria-disabled="true" aria-label="${g.name}، قادمة قريبًا"><h2>${g.name}</h2><small>قادمة قريبًا</small><div class="gi" aria-hidden="true">${ART[g.id]||''}</div><span class="lm-soon-tag" aria-hidden="true">🔒 قريبًا</span></div>`).join(''):'');
+ const last=hubGetLast(),fast=$('#hub-last');if(fast){const recent=last&&games.some(g=>g.id===last.id)?last:null;fast.hidden=!recent;if(recent){fast.href='#'+recent.id;fast.className='hb-recent';fast.innerHTML=hubFeatureHTML(recent)}else{fast.removeAttribute('href');fast.innerHTML=''}}
+ const shelves=hubShelves(),tabs=$('#hub-tabs');if(tabs)tabs.innerHTML=shelves.map((s,i)=>`<button type="button" data-shelf-tab="${s.id}"${i?'':' aria-current="true"'} onclick="hubJump('${s.id}')">${s.tab}</button>`).join('');
+ grid.innerHTML=shelves.map(s=>`<section class="hb-shelf" id="shelf-${s.id}" data-shelf="${s.id}" aria-labelledby="shelf-${s.id}-name"><h2 id="shelf-${s.id}-name" tabindex="-1">${s.name}</h2><div class="hb-grid" data-n="${s.items.length}">${s.items.map(hubCard).join('')}</div></section>`).join('');hubHeld='';
  document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===hubFilter)));
- if(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches)Array.from(grid.children).forEach((el,i)=>{if(el.animate)el.animate([{opacity:.5,transform:'translateY(7px) scale(.985)'},{opacity:1,transform:'translateY(0) scale(1)'}],{duration:210,delay:Math.min(i*27,160),easing:'ease-out',fill:'backwards'})});
+ if(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches)Array.from(grid.querySelectorAll('.gc')).forEach((el,i)=>{if(el.animate)el.animate([{opacity:.5,transform:'translateY(7px) scale(.985)'},{opacity:1,transform:'translateY(0) scale(1)'}],{duration:210,delay:Math.min(i*27,160),easing:'ease-out',fill:'backwards'})});
 }
 function hubRandom(){if(hubBusy)return;const games=hubGames(),prev=hubGetLast(),choices=games.length>1&&prev?games.filter(g=>g.id!==prev.id):games;if(!choices.length)return;const pick=choices[Math.floor(Math.random()*choices.length)],b=$('#hub-random');hubBusy=true;if(b){b.classList.add('shuffling');b.disabled=true;b.innerHTML='<i aria-hidden="true">🎲</i><span>لحظة نختار...</span>'}
  const reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;setTimeout(()=>{hubBusy=false;if(!location.hash||location.hash==='#')location.hash=pick.id},reduced?0:1050);dispatchEvent(new CustomEvent('lamma:pick',{detail:pick}))}
 function hub(){scr('hub');st.run=false;$('#back').hidden=true;app.dataset.view='hub';hubBusy=false;
- app.innerHTML=`<section class="welcome lm-hero"><div class="welcome-copy"><div class="lm-hero-text"><h1>جاهزين للّمة؟</h1><p id="lm-say" class="lm-say">حيّاكم! أنا مِسند، وش نلعب؟</p></div>${window.Misnad?`<button type="button" id="lm-misnad" class="lm-misnad" aria-label="مِسند، رفيق الجلسة. اضغط يسولف لكم">${Misnad.markup('hello',hubFilter)}</button>`:''}</div><div class="lm-seat" aria-hidden="true"></div><div class="hero-actions"><button id="hub-random" class="hero-random" onclick="hubRandom()"><i aria-hidden="true">🎲</i><span>اختار لي لعبة</span></button><a id="hub-last" class="hero-last" href="#top10"></a></div><button type="button" id="hub-suggest" class="hero-suggest" onclick="lmSuggestOpen()"><span class="hero-suggest-icon" aria-hidden="true">💡</span><span><b>اقترح لعبة في بالك</b><small>فكرتك ممكن تصير لعبتنا الجاية!</small></span><span class="hero-suggest-arrow" aria-hidden="true">‹</span></button></section><div class="hub-heading"><div class="hub-title"><h2>اختاروا اللعبة</h2><span id="hub-count" aria-live="polite"></span></div><a class="rank-link" href="#lb">🏆 النتائج</a></div><div class="game-filter" role="group" aria-label="اختيار وضع اللعب">${HUB_FILTERS.map(([id,name])=>`<button type="button" data-filter="${id}" aria-pressed="${hubFilter===id}" onclick="hubSetFilter('${id}')">${window.LM_MODE_ICON?.[id]||''}${name}</button>`).join('')}</div><p class="hub-mode-note" id="hub-mode-note" aria-live="polite"></p><div id="hub-grid" class="hg"></div><a class="lbm" href="#lb"><b>🏆 لوحة النتائج</b><small>أكثر الفائزين أونلاين</small></a>`;hubDrawCards()}
+ app.innerHTML=`<div class="hb-top"><section class="welcome lm-hero"><div class="welcome-copy"><div class="lm-hero-text"><h1>جاهزين للّمة؟</h1><p id="lm-say" class="lm-say">حيّاكم! أنا مِسند، وش نلعب؟</p></div>${window.Misnad?`<button type="button" id="lm-misnad" class="lm-misnad" aria-label="مِسند، رفيق الجلسة. اضغط يسولف لكم">${Misnad.markup('hello',hubFilter)}</button>`:''}</div><div class="lm-seat" aria-hidden="true"></div></section><div class="hb-play"><div class="game-filter" role="group" aria-label="اختيار وضع اللعب">${HUB_FILTERS.map(([id,name])=>`<button type="button" data-filter="${id}" aria-pressed="${hubFilter===id}" onclick="hubSetFilter('${id}')">${window.LM_MODE_ICON?.[id]||''}${name}</button>`).join('')}</div><p class="hub-mode-note" id="hub-mode-note" aria-live="polite"></p><div class="hb-quick"><button type="button" id="hub-random" class="hero-random" onclick="hubRandom()"><i aria-hidden="true">🎲</i><span>اختار لي لعبة</span></button><a id="hub-last" class="hb-recent" hidden></a></div></div></div><div class="hub-heading"><div class="hub-title"><h2>كل الألعاب</h2><span id="hub-count" aria-live="polite"></span></div><nav id="hub-tabs" class="hb-tabs" aria-label="أقسام الألعاب"></nav><a class="rank-link" href="#lb"><i aria-hidden="true">🏆</i><span>النتائج</span></a></div><div id="hub-grid" class="hb-shelves"></div><div class="hb-foot"><button type="button" id="hub-suggest" class="hero-suggest" onclick="lmSuggestOpen()"><span class="hero-suggest-icon" aria-hidden="true">💡</span><span><b>اقترح لعبة في بالك</b><small>فكرتك ممكن تصير لعبتنا الجاية!</small></span><span class="hero-suggest-arrow" aria-hidden="true">‹</span></button><a class="lbm" href="#lb"><b>🏆 لوحة النتائج</b><small>أكثر الفائزين أونلاين</small></a></div>`;hubDrawCards()}
 function route(){const g=GAMES.find(x=>x.id==location.hash.slice(1));if(g){
  if(!hubGames().some(x=>x.id===g.id)){location.hash='';return}
  app.dataset.view=g.id;hubSetLast(g.id);$('#back').hidden=false;st.run=false;
@@ -6436,6 +6510,7 @@ function route(){const g=GAMES.find(x=>x.id==location.hash.slice(1));if(g){
  g.open()
  }else if(location.hash=='#lb'){app.dataset.view='lb';$('#back').hidden=false;st.run=false;lbOpen()}else hub()}
 
+if('scrollRestoration' in history)history.scrollRestoration='manual';
 addEventListener('hashchange',route);
 if(location.hash)history.replaceState(null,'',location.pathname+location.search);
 /* DOM presentation only; never mutates score state or game flow. */
@@ -6579,7 +6654,7 @@ const lmSfxCount=x=>Array.isArray(x)?x.filter(Boolean).length:x&&typeof x==='obj
 const lmSfxSum=x=>Array.isArray(x)?x.reduce((a,b)=>a+(Number(b)||0),0):Number(x)||0;
 function lmSfxTimer(){
  // Existing timers are text nodes. Read only their displayed remaining seconds.
- for(const id of ['aubtm','atm','qt','tm','wtm','btm','dq-time']){
+ for(const id of ['aubtm','atm','qt','tm','wtm','btm','dq-time','lm4-clock']){
   const el=document.getElementById(id);if(!el)continue;
   const t=String(el.textContent||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
   if(/انتهى الوقت|خلص الوقت/.test(t))return 0;
@@ -6590,9 +6665,9 @@ function lmSfxTimer(){
 function lmSfxSnapshot(){
  try{
   const view=app.dataset.view,code=OL.on&&OL.g?OL.g:view,id=code==='t10'?'top10':code;
-  if(!['top10','qa','au','nr','wh','lt','bs','shadow','darb','tartib','daqqiq','laffaq'].includes(id))return null;
+  if(!['top10','qa','au','nr','wh','lt','bs','shadow','darb','tartib','daqqiq','laffaq',...LM4_IDS].includes(id))return null;
   if(/setup|entry|lobby|^-home$/.test(_sk)||_sk==='home'||_sk==='t10-home')return null;
-  const g=id==='top10'?st:id==='qa'?G:id==='au'?AUG:id==='nr'?NG:id==='wh'?WG:id==='lt'?LTG:id==='bs'?BG:id==='shadow'?SHADOW_GAME:id==='tartib'?TB:id==='daqqiq'?DQ:id==='laffaq'?LFG:DH;
+  const g=id==='top10'?st:id==='qa'?G:id==='au'?AUG:id==='nr'?NG:id==='wh'?WG:id==='lt'?LTG:id==='bs'?BG:id==='shadow'?SHADOW_GAME:id==='tartib'?TB:id==='daqqiq'?DQ:id==='laffaq'?LFG:LM4_IDS.includes(id)?(LM4?.id===id?LM4:null):DH;
   if(!g||!Array.isArray(g.names||g.players))return null;
   let phase=id==='top10'?(st.fin||_sk.includes('end')?'end':st.rev?'reveal':'play'):id==='lt'?g.ph:g.phase;
   if(!phase||id==='top10'&&!st.run&&phase!=='end')return null;
@@ -6602,6 +6677,8 @@ function lmSfxSnapshot(){
   if(id==='tartib'&&g.phase==='reveal'){const top=Math.max(...g.gain),best=g.gain.map((v,i)=>v===top?i:-1).filter(i=>i>=0);p.who=g.gain.map((v,i)=>v===4?i:-1).filter(i=>i>=0);p.lead=top>0&&best.length===1?best:[];p.result=p.who.length?'correct':top>0?'reveal':'wrong'}
   if(id==='daqqiq'&&g.phase==='reveal'){const top=Math.max(...g.gain),best=g.gain.map((v,i)=>v===top?i:-1).filter(i=>i>=0);p.who=g.gain.map((v,i)=>v===3?i:-1).filter(i=>i>=0);p.lead=top>0&&best.length===1?best:[];p.result=p.who.length?'correct':top>0?'reveal':'wrong'}
   if(id==='laffaq'&&g.phase==='reveal'){p.who=g.votes.map((v,i)=>g.options[v]?.by===-1?i:-1).filter(i=>i>=0);p.result=p.who.length?'correct':'reveal'}
+  // A pot kept because the steal failed is a round won, not a correct answer.
+  if(LM4_IDS.includes(id)){const won=g.phase==='reveal'&&g.winner>=0&&g.earned>0;p.miss=lmSfxSum(g.miss)+(g.strikes||0);p.good=(g.opened||[]).length;if(won)p[g.how==='held'?'lead':'who']=[g.winner];if(g.phase==='reveal')p.result=won&&g.how!=='held'?'correct':'reveal'}
   if(id==='nr'&&g.phase==='reveal')p.lead=g.res?.w||[];
   if(id==='darb'&&g.phase==='result'&&g.questionWinner>=0)p.who=[g.questionWinner];
   if(id==='top10'){p.miss=lmSfxSum(g.x);p.good=lmSfxCount(g.open)}
@@ -6701,7 +6778,7 @@ function lmSuggestClose(){const d=document.getElementById('lm-suggest-dialog');i
  const completeScreen=()=>/(?:^|-)end$/.test(stage())||stage()==='shadow-done'||(/^au-end|^nr-end|^bs-end/.test(stage()))||/^ol-au-end/.test(stage())||Array.from(root.querySelectorAll(':scope>h1')).some(e=>/^(انتهت اللعبة|انتهى تحد|النتيجة$)/.test(e.textContent.trim()));
  const setup=()=>/[-]setup$/.test(stage());
  const headings=()=>Array.from(root.children).filter(e=>e.tagName==='H3');
- const starts={top10:'start()',qa:'qaStart()',au:'auStart()',nr:'nrStart()',bs:'bsStart()',wh:'wStart()',lt:'ltStart()',shadow:'shStart()',darb:'dhStart()',tartib:'tbStart()',daqqiq:'dqStart()',laffaq:'lfStart()'};
+ const starts={top10:'start()',qa:'qaStart()',au:'auStart()',nr:'nrStart()',bs:'bsStart()',wh:'wStart()',lt:'ltStart()',shadow:'shStart()',darb:'dhStart()',tartib:'tbStart()',daqqiq:'dqStart()',laffaq:'lfStart()',kamilha:'lm4Start()',ikshifha:'lm4Start()',qaloo:'lm4Start()'};
  const advancedRE=/^(المضيف|وقت كل دور|وقت دورك|إضافات الجولة|وقت الإجابة|من يبدأ المزايدة|قيمة البونص|وقت النقاش|وقت كل تلميح)/;
  const iconSVG={
   trophy:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 10h28v16c0 13-6 18-14 20-8-2-14-7-14-20z" fill="#f5cf72" stroke="#173426" stroke-width="2.5"/><path d="M18 15H8v6c0 9 6 14 13 14M46 15h10v6c0 9-6 14-13 14M32 45v10m-13 2h26" fill="none" stroke="#f5cf72" stroke-width="5" stroke-linecap="round"/><path d="m32 17 2.7 5.4 6 .8-4.4 4.2 1 6-5.3-2.8-5.3 2.8 1-6-4.4-4.2 6-.8z" fill="#294b36"/></svg>',
@@ -7919,5 +7996,6 @@ SOFTWARE.
 </script>
 <script id="lm-three-motion" src="motion/motion.js"></script>
 <script id="lm-moment" src="assets/lamma-moment.js"></script>
+<script src="assets/lamma-four-reverse.js"></script>
 </body>
 </html>

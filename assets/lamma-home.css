@@ -1,0 +1,160 @@
+/* Lamma home hub: a slim welcome and controls, then shelves led by a wide card. Home view only; loaded last.
+   .hb-* replaces the old .hg grid, so none of its layered size rules reach these cards. */
+#app[data-view=hub]{--gap:12px}
+#app .hb-top{display:grid;gap:12px}
+#app .hb-play{min-width:0}
+
+/* Greeting: Misnad sits on the woven edge. */
+#app[data-view=hub] .hb-top .lm-hero{display:block;padding:10px 14px 0;margin:0}
+#app .hb-top .lm-hero h1{font-size:clamp(23px,7vw,30px)}
+#app .hb-top .lm-say{min-height:46px;margin-top:6px}
+#app .hb-top .lm-misnad{flex-basis:108px;width:108px}
+#app .hb-play .hub-mode-note{margin:11px 3px 8px;min-height:21px}
+
+/* ---------- Cards: the same stitched cloth ---------- */
+#app :is(.hb-grid,.hb-play) .gc{--edge:#8f6d1f;position:relative;isolation:isolate;overflow:hidden;display:flex;gap:4px;min-width:0;min-height:0;margin:0;padding:10px 12px 8px;border:0;border-radius:18px;color:#16301f;text-align:start;text-decoration:none;-webkit-tap-highlight-color:transparent;
+ background-image:repeating-linear-gradient(90deg,transparent 0 2px,#ffffff17 2px 3px),repeating-linear-gradient(0deg,transparent 0 2px,#1833200b 2px 3px),linear-gradient(160deg,#ffffff57,transparent 58%);
+ box-shadow:0 5px 0 var(--edge),0 10px 14px #04140d73;transition:transform .1s ease-out,box-shadow .1s ease-out}
+#app :is(.hb-grid,.hb-play) .gc.c1{--edge:#a27a1c}#app :is(.hb-grid,.hb-play) .gc.c2{--edge:#a04d46}#app :is(.hb-grid,.hb-play) .gc.c3{--edge:#7b66b4}
+#app :is(.hb-grid,.hb-play) .gc.c4{--edge:#3b8a5d}#app :is(.hb-grid,.hb-play) .gc.c5{--edge:#a9642a}#app :is(.hb-grid,.hb-play) .gc.c6{--edge:#41849d}
+#app :is(.hb-grid,.hb-play) .gc.c7{--edge:#6f9736}#app :is(.hb-grid,.hb-play) .gc.c8{--edge:#a98650}#app :is(.hb-grid,.hb-play) .gc.c9{--edge:#ab7132}
+#app :is(.hb-grid,.hb-play) .gc.c10{--edge:#2f8575}#app :is(.hb-grid,.hb-play) .gc.c11{--edge:#a04d6b}#app :is(.hb-grid,.hb-play) .gc.c12{--edge:#4f62ad}
+#app :is(.hb-grid,.hb-play) .gc.c13{--edge:#a56d37}#app :is(.hb-grid,.hb-play) .gc.c14{--edge:#408e7e}#app :is(.hb-grid,.hb-play) .gc.c15{--edge:#775aa6}
+#app :is(.hb-grid,.hb-play) .gc::before{content:"";position:absolute;inset:4px;z-index:-1;border:1.5px dashed #ffffffa6;border-radius:14px;pointer-events:none}
+#app :is(.hb-grid,.hb-play) .gc::after{content:"";position:absolute;inset:auto 0 0;z-index:-1;height:30px;pointer-events:none;background:var(--lm-teeth) repeat-x center top/12px 7px,linear-gradient(transparent 7px,#16301f21 7px)}
+#app :is(.hb-grid,.hb-play) .gi{display:block;min-width:0;min-height:0;padding:0;transition:transform .18s cubic-bezier(.2,1.3,.4,1)}
+#app :is(.hb-grid,.hb-play) .gi svg{display:block;width:100%;height:100%;overflow:visible}
+#app :is(.hb-grid,.hb-play) .gi svg [class^="k-"]{transform-box:fill-box}
+#app :is(.hb-grid,.hb-play) .gi svg .k-gavel{transform-box:view-box;transform-origin:122px 52px}
+#app .hb-grid a[data-lm-offscreen=true] .m,html[data-lm-hidden=true] #app .hb-grid .m{animation-play-state:paused!important}
+#app .hb-grid h3{margin:0;font-size:18px;font-weight:800;line-height:1.3;color:#16301f}
+#app .hb-grid small{display:block;margin-top:1px;font-size:12.5px;font-weight:700;line-height:1.35;color:#234032}
+#app :is(.hb-grid,.hb-play) a.gc:focus-visible{outline:3px solid #fff5c9;outline-offset:3px}
+
+/* ---------- Quick play and recent game: one quiet row ---------- */
+#app .hb-quick{display:flex;gap:8px}
+#app .hb-quick>*{flex:1 1 0;min-width:0;min-height:44px;margin:0;border:1px solid #51735c;border-radius:12px;background:#183b2d;color:#fff4de;box-shadow:none}
+#app .hb-quick .hero-random{padding:4px 8px;gap:6px;font-size:14px}
+#app .hb-quick .hero-random i{font-size:18px}
+#app .hb-play .hb-recent{display:flex;align-items:center;gap:8px;padding:3px 8px;text-decoration:none;text-align:start}
+#app .hb-play .hb-recent[hidden]{display:none!important}
+#app .hb-recent .hb-last-art{flex:0 0 40px;width:40px;height:32px;padding:2px;display:block;border-radius:8px;background:#fff0d31a}
+#app .hb-recent .hb-last-art svg{display:block;width:100%;height:100%;overflow:visible}
+#app .hb-recent .hb-feature-text{display:flex;flex:1;min-width:0;flex-direction:column;gap:1px}
+#app .hb-recent small{font-size:12px;font-weight:700;line-height:1.3;color:#b3c9b8}
+#app .hb-recent strong{font-size:14px;font-weight:800;line-height:1.35;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#app .hb-recent .hb-go{font-size:12px;line-height:1.3;font-weight:700;color:#f7d786;border:1px solid #759168;padding:7px 9px;border-radius:8px;white-space:nowrap}
+#app .hb-recent:active{background:#244936}
+#app .hb-recent:focus-visible{outline:3px solid #fff5c9;outline-offset:3px}
+
+/* ---------- Shelves ---------- */
+/* Count, shelf tabs and results share one sticky bar. */
+#app .hub-heading{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;gap:6px;margin:8px -14px 0;padding:6px 14px 8px;background:linear-gradient(#123324 82%,#12332400)}
+#app .hb-tabs{display:flex;flex:1;min-width:0;gap:5px}
+#app .hub-heading .rank-link{flex:none;justify-content:center;min-width:44px}
+#app .hub-heading .rank-link i{font-style:normal}
+#app .hub-heading .rank-link span{font-size:13px;color:inherit}
+#app .hb-tabs button{flex:1 1 0;min-width:0;min-height:44px;padding:6px 4px;border:1px solid #446b52;border-radius:13px;background:#1b4231;color:#d7e6d3;font-size:14px;font-weight:700;white-space:nowrap;transition:background .16s,color .16s}
+#app .hb-tabs button[aria-current=true]{background:#fff1cf;border-color:#fff1cf;color:#16301f}
+#app .hb-tabs button:focus-visible{outline:3px solid #fff5c9;outline-offset:2px}
+#app .hb-shelves{display:grid;gap:24px;margin-top:2px}
+#app .hb-shelf{min-width:0;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 66px)}
+#app .hb-shelf>h2{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:18px;font-weight:800;line-height:1.4;text-align:start;color:#fff4de;outline:0}
+#app .hb-shelf>h2::after{content:"";flex:1;height:12px;background:var(--lm-belt) repeat-x right center/36px 12px;opacity:.55}
+#app .hb-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px var(--gap)}
+#app .hb-grid .gc{grid-column:span 3;flex-direction:column;height:122px}
+#app .hb-grid .gc .gi{flex:1 1 0;width:100%}
+/* The lead card runs the full width, cover beside its name. */
+#app .hb-grid .gc:first-child{grid-column:1/-1;flex-direction:row;align-items:center;height:108px;padding:10px 16px 12px}
+#app .hb-grid .gc:first-child .hb-text{flex:1 1 50%;min-width:0}
+#app .hb-grid .gc:first-child .gi{flex:0 1 48%;height:84px}
+#app .hb-grid .gc:first-child h3{font-size:22px}
+#app .hb-grid .gc:first-child small{font-size:13.5px}
+#app .hb-grid[data-n="2"] .gc:last-child{grid-column:1/-1;height:100px}
+/* Four games: a lead and three small covers. */
+@media(max-width:699px){
+ #app .hb-grid[data-n="4"] .gc:not(:first-child){grid-column:span 2;height:104px;padding-inline:9px}
+ #app .hb-grid[data-n="4"] .gc:not(:first-child) h3{font-size:15.5px;white-space:nowrap}
+ #app .hb-grid[data-n="4"] .gc:not(:first-child) small{display:none}
+}
+#app .hb-grid .lm-coming-soon{cursor:default;filter:saturate(.65);box-shadow:none}
+#app .hb-grid .lm-coming-soon .gi{opacity:.6}
+
+#app .hb-foot{display:grid;gap:10px;margin-top:28px}
+#app .hb-foot :is(.hero-suggest,.lbm){margin:0;min-height:56px}
+
+/* ---------- Phones: games own the first screen ---------- */
+@media(max-width:699px){
+ #app[data-view=hub]{padding-top:0;margin-top:-2px}
+ #app .hb-top{gap:6px}
+ #app[data-view=hub] .hb-top .lm-hero{padding:4px 12px 0;border-radius:16px;box-shadow:0 3px 0 #081d15}
+ #app .hb-top .welcome-copy{align-items:center;gap:10px}
+ #app .hb-top .lm-hero-text{padding:0}
+ #app .hb-top .lm-hero h1{font-size:20px;line-height:1.2}
+ #app .hb-top .lm-say{display:block;min-height:0;margin:0;padding:0;background:none;color:#d4e4d4;font-size:13px;line-height:1.4}
+ #app .hb-top .lm-say::after{content:none}
+ #app .hb-top .lm-misnad{flex-basis:58px;width:58px;margin-bottom:-4px}
+ #app .hb-top .lm-seat{height:8px;margin:0 -12px;background-size:24px 8px;box-shadow:none}
+ #app .hb-play .game-filter{padding:3px;border-radius:14px}
+ #app .hb-play .game-filter button{min-height:44px;padding-block:4px;border-radius:11px;box-shadow:none}
+ #app .hb-play .game-filter button::after{content:none}
+ #app .hb-quick{margin-top:6px}
+ #app .hb-recent .hb-go{display:none}
+ /* Still announced, no longer drawn: the controls already say it. */
+ #app .hb-play .hub-mode-note,#app .hub-heading h2,#app .hub-heading .rank-link span,#app .hb-shelf:first-child>h2{position:absolute;width:1px;height:1px;min-height:0;margin:0;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ #app .hub-heading{margin-top:4px;padding-block:4px}#app .hb-shelves{margin-top:0}
+ #app .hub-heading .rank-link{padding:0}
+ #app .hub-heading .hub-title span{padding:4px 6px}
+}
+
+/* ---------- Touch, hover ---------- */
+@media(prefers-reduced-motion:no-preference){
+ #app :is(.hb-grid,.hb-play) a.gc:active{transform:translateY(5px);box-shadow:0 0 0 var(--edge),0 3px 5px #04140d73}
+ #app :is(.hb-grid,.hb-play) a.gc:active .gi{transform:scale(1.05)}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ #app :is(.hb-grid,.hb-play) a.gc:hover:not(:active){transform:translateY(-3px);box-shadow:0 8px 0 var(--edge),0 15px 18px #04140d80}
+}
+@media(prefers-reduced-motion:reduce){#app :is(.hb-grid,.hb-play) :is(.gc,.gi){transition:none}}
+
+/* ---------- Sizes ---------- */
+@media(max-width:360px){
+ #app[data-view=hub]{--gap:9px}
+ #app .hub-heading{margin-inline:-10px;padding-inline:10px;gap:4px}
+ #app .hb-tabs{gap:4px}#app .hb-tabs button{font-size:12.5px;padding-inline:1px}
+ #app .hb-quick .hero-random{font-size:13px}#app .hb-recent small{font-size:11px}#app .hb-recent .hb-last-art{display:none}
+ #app .hb-grid .gc{padding-inline:10px}
+ #app .hb-grid h3{font-size:16.5px}#app .hb-grid small{font-size:12px}
+ #app .hb-grid .gc:first-child h3{font-size:20px}#app .hb-grid .gc:first-child small{font-size:12.5px}
+ #app .hb-grid[data-n="4"] .gc:not(:first-child){padding-inline:7px}
+ #app .hb-grid[data-n="4"] .gc:not(:first-child) h3{font-size:14px}
+}
+@media(min-width:700px){
+ #app[data-view=hub]{--gap:14px}
+ #app .hb-top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+ #app[data-view=hub] .hb-top .lm-hero{display:flex;flex-direction:column;justify-content:flex-end;padding:18px 20px 0}
+ #app .hb-top .lm-hero .lm-seat{margin-inline:-20px}
+ #app .hb-top .lm-misnad{flex-basis:148px;width:148px}
+ #app .hb-top .lm-hero h1{font-size:32px}#app .hb-top .lm-say{font-size:15px}
+ #app .hub-heading{gap:14px;margin-top:18px}#app .hb-tabs{justify-content:center}
+ #app .hb-tabs button{flex:0 1 128px}
+ /* Lead stands two rows tall beside four, or in line with two or three. */
+ #app .hb-grid{grid-template-columns:1.5fr 1fr 1fr}
+ #app .hb-grid[data-n="4"]{grid-template-columns:1.5fr repeat(3,minmax(0,1fr))}
+ #app .hb-grid[data-n="2"]{grid-template-columns:1fr 1fr}
+ #app .hb-grid[data-n="1"]{grid-template-columns:minmax(0,1fr)}
+ #app .hb-grid .gc,#app .hb-grid[data-n="2"] .gc:last-child{grid-column:auto;height:138px}
+ #app .hb-grid .gc:first-child{grid-column:auto;height:138px}
+ #app .hb-grid:not([data-n="1"]) .gc:first-child{flex-direction:column;align-items:stretch}
+ #app .hb-grid:not([data-n="1"]) .gc:first-child .hb-text{flex:none}
+ #app .hb-grid:not([data-n="1"]) .gc:first-child .gi{flex:1 1 0;height:auto}
+ #app .hb-grid[data-n="5"] .gc:first-child{grid-row:span 2;height:auto}
+ #app .hb-foot{grid-template-columns:1fr 1fr}
+}
+@media(min-width:980px){
+ #app .hb-top{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px}
+ #app .hb-top .lm-misnad{flex-basis:186px;width:186px}
+ #app .hb-top .lm-hero h1{font-size:42px}
+ #app .hb-grid[data-n="5"]{grid-template-columns:1.5fr repeat(4,minmax(0,1fr))}
+ #app .hb-grid[data-n="5"] .gc:first-child{grid-row:auto;height:138px}
+}

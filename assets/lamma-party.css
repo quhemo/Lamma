@@ -77,3 +77,8 @@
 #app .hg .gc.lm-coming-soon{cursor:default;filter:saturate(.7);position:relative;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
 #app .hg .gc.lm-coming-soon .gi{opacity:.65}
 #app .lm-soon-tag{position:absolute;left:10px;bottom:9px;background:#16301f;color:#fff6df;padding:5px 9px;border-radius:8px;font-size:12px;font-weight:800;z-index:3;line-height:1.2;white-space:nowrap}
+
+/* Four-game expansion: same woven-card palette, stitched edges and majlis typography. */
+.gc.c13{background:#e7c28b}.gc.c14{background:#b4dbd0}.gc.c15{background:#cbb9ed}
+#app .hg .c13{--edge:#a56d37}#app .hg .c14{--edge:#408e7e}#app .hg .c15{--edge:#775aa6}
+/* Their boards live in lamma-four.css. */

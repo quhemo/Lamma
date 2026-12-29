@@ -100,7 +100,24 @@ const soon=scene(`<path d="M34 6v84M166 6v84" stroke="#a96c33" stroke-width="7" 
  +range(6,i=>`<path d="m${57+i*17.200} 57 7 8-7 8-7-8Z" fill="${i%2?CREAM:GOLD}"/>`)
  +`<path d="M60 40c10-7 70-7 80 0-10 7-70 7-80 0Z" fill="${GOLD}"/><path d="M82 40h36" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`);
 
-window.LM_COVERS={top10,qa,au,nr,bs,wh,lt,shadow,darb,tartib,daqqiq,laffaq,soon};
+/* Three new woven story cards, matching the existing miniature visual language. */
+const kamilha=scene(shade(100,91,88)+block(17,10,166,68,CREAM,'#a89562',9,6)+
+'<path d="M36 29h65M36 43h48M122 44h42" stroke="#385744" stroke-width="5" stroke-linecap="round"/>'+
+'<rect x="91" y="34" width="28" height="19" rx="4" fill="#ddc6f0" stroke="#775aa6" stroke-width="2" stroke-dasharray="4 3"/>'+
+'<g class="k-ask">'+text(105,49,15,INK,'؟')+'</g><g class="k-word">'+block(105,60,65,23,GOLD,GOLD_D,5,4)+
+`<path class="k-ink" d="M121 71.500h33" stroke="${INK}" stroke-width="5" stroke-linecap="round" opacity="0"/>`+
+'<g class="k-tick">'+text(137,76,15,INK,'✓')+'</g></g>');
+const ikshifha=scene(shade(100,92,88)+block(22,8,156,75,CREAM,'#7aab99',8,5)+
+'<path d="M30 18h140v56H30z" fill="#e6d8b3"/><path d="M30 18h140v18H30z" fill="#ef8f86"/><path d="M30 56h140v18H30z" fill="#327b58"/>'+
+range(12,i=>i===2||i===6||i===7?'':`<rect x="${30+(i%4)*35}" y="${18+Math.floor(i/4)*18.667}" width="34" height="17.667" rx="2" fill="#26664f" stroke="#a0c8a9" stroke-width="1.1"/>`)+
+'<g class="k-scan"><circle cx="143" cy="61" r="18" fill="#fff6df" fill-opacity=".7" stroke="#264936" stroke-width="4"/><path d="m156 74 17 17" stroke="#264936" stroke-width="7" stroke-linecap="round"/></g>');
+/* Answered rows keep a closed face underneath, so the reveal flips over a real board slot. */
+const feudRow=(i,open)=>`<rect x="32" y="${15+i*12}" width="136" height="10" rx="3" fill="${open?'#f1cf72':'#18372b'}" stroke="#729981"/><path d="M47 ${20+i*12}h${open?65:40}" stroke="${open?'#33533d':'#71907d'}" stroke-width="2.6" stroke-linecap="round"/>`;
+const feudDot=i=>`<circle cx="157" cy="${20+i*12}" r="3.2" fill="#f5e5ad"/>`;
+const qaloo=scene(shade(100,92,88)+block(20,6,160,78,'#23523c','#142e23',9,5)+
+range(5,i=>feudRow(i,false)+(i<2?`<g class="k-row" style="--n:${i}">${feudRow(i,true)}</g><g class="k-dot" style="--n:${i}">${feudDot(i)}</g>`:feudDot(i)))+
+text(100,90,14,INK,'✕  ✕  ○'));
+window.LM_COVERS={top10,qa,au,nr,bs,wh,lt,shadow,darb,tartib,daqqiq,laffaq,soon,kamilha,ikshifha,qaloo};
 
 /* Mode marks replace platform emoji, which rendered differently on every phone. */
 const icon=body=>`<svg class="lm-mode-icon" viewBox="0 0 28 24" aria-hidden="true" focusable="false">${body}</svg>`;

@@ -133,6 +133,12 @@ header .brand::before{width:31px;height:31px;border-radius:0;transform:none;box-
  .gc:is(:hover,:focus-visible,.is-live) .k-ball{animation:k-ball .9s ease-out both;transform-origin:center}
  .gc:is(:hover,:focus-visible,.is-live) .k-speed{animation:k-speed .9s linear both}
  .gc:is(:hover,:focus-visible,.is-live) .k-hex{animation:k-hex .42s ease-out calc(var(--n)*.12s) both;transform-origin:center}
+ .gc:is(:hover,:focus-visible,.is-live) .k-word{animation:k-word 1.6s both;transform-origin:center}
+ .gc:is(:hover,:focus-visible,.is-live) .k-ask{animation:k-ask 1.6s linear both}
+ .gc:is(:hover,:focus-visible,.is-live) .k-ink{animation:k-ink 1.6s linear both}
+ .gc:is(:hover,:focus-visible,.is-live) .k-tick{animation:k-tick 1.6s ease-out both;transform-origin:center}
+ .gc:is(:hover,:focus-visible,.is-live) .k-row{animation:k-row .45s cubic-bezier(.3,.8,.4,1) calc(.15s + var(--n)*.5s) both;transform-origin:center}
+ .gc:is(:hover,:focus-visible,.is-live) .k-dot{animation:k-dot .35s ease-out calc(.5s + var(--n)*.5s) both;transform-origin:center}
 }
 .hg .gi svg .k-gavel{transform-box:view-box;transform-origin:122px 52px}
 @keyframes k-flip{45%,55%{scale:1 0}100%{scale:1 1}}
@@ -151,6 +157,14 @@ header .brand::before{width:31px;height:31px;border-radius:0;transform:none;box-
 @keyframes k-ball{0%,38%{translate:0 0;rotate:0deg}68%{translate:25px -30px;rotate:240deg}100%{translate:0 0;rotate:360deg}}
 @keyframes k-speed{0%,42%{opacity:0}52%{opacity:.9}72%,100%{opacity:0}}
 @keyframes k-hex{45%{translate:0 -4px;scale:1.1}}
+/* Complete it: the word lands in the gap, is ticked, then returns to its resting place. */
+@keyframes k-word{0%,8%{translate:0 0;scale:1;animation-timing-function:cubic-bezier(.4,0,.3,1)}34%{translate:-32.5px -30px;scale:.5}41%{translate:-32.5px -34px;scale:.54}48%,80%{translate:-32.5px -30px;scale:.5;animation-timing-function:ease-in-out}100%{translate:0 0;scale:1}}
+@keyframes k-ask{0%,24%{opacity:1}32%,84%{opacity:0}100%{opacity:1}}
+@keyframes k-ink{0%{opacity:0}6%,46%{opacity:1}52%,100%{opacity:0}}
+@keyframes k-tick{0%{opacity:1;scale:1}6%,48%{opacity:0;scale:.3}60%{opacity:1;scale:1.6}70%,100%{opacity:1;scale:1}}
+/* What did they say: answers flip open by rank, each followed by its points. */
+@keyframes k-row{0%{scale:1 0}65%{scale:1 1.14}100%{scale:1 1}}
+@keyframes k-dot{0%{scale:0}60%{scale:1.6}100%{scale:1}}
 
 #app .hero-suggest{margin-top:18px;min-height:56px;border:1.500px dashed #b7a1ea99;background:#1b3a35}
 #app .hero-suggest-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:#d8c6ff;filter:none}

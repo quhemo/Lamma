@@ -39,5 +39,9 @@ Only content covered by a stated source license is subject to that source licens
 - Conventions: West Germany's 1954 and 1972 titles are listed under Germany, as FIFA and UEFA do; AFCON years are the edition CAF lists (Senegal 2021, played in 2022); melting points are rounded to a whole degree.
 - Left out for lack of a source checked this session: console release dates, geological periods, players per team.
 
+### دقّق and لفّقها (29 December 2026, private review)
+- دقّق: 240 original scenes and 720 questions in [assets/lamma-daqqiq-scenes.js](./assets/lamma-daqqiq-scenes.js). All drawings are original SVG code; answers are computed from the scene itself, so no outside facts are used.
+- لفّقها: 154 original Arabic sentences in [assets/lamma-laffaq-bank.js](./assets/lamma-laffaq-bank.js), each with its own source link. Check flags: `p` (108) read on the publisher's page; `s` (33) read only in search-indexed text of the publisher; `b` (13) taken from Lamma's earlier sourced batches and not re-fetched. The `s` and `b` items were not confirmed on the live page.
+
 ### رتّبها ordering sets (29 December 2026, private review)
 - 80 original four-card sets (5 series of 16) in [assets/lamma-tartib.js](./assets/lamma-tartib.js), built from the owner's pre-verified fact list. Official references: [NASA](https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/) (planet order, diameters), [FIFA archive](https://www.archives.fifa.com/fifa_world_cup) (first year hosting the men's World Cup), [UNESCO](https://whc.unesco.org/en/statesparties/SA) (Saudi inscription years), [IUPAC](https://iupac.org/what-we-do/periodic-table-of-elements/) (atomic numbers).

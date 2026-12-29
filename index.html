@@ -871,6 +871,7 @@ html[data-lm-hidden=true] #sp .intro-piece{animation-play-state:paused}
 <link id="lm-identity-css" rel="stylesheet" href="assets/lamma-identity.css">
 <link id="lm-tartib-css" rel="stylesheet" href="assets/lamma-tartib.css">
 <link id="lm-moment-css" rel="stylesheet" href="assets/lamma-moment.css">
+<link id="lm-party-css" rel="stylesheet" href="assets/lamma-party.css">
 </head>
 <body>
 <header><a class="brand" href="#">لمّة</a><div class="lm-header-actions"><button type="button" id="lm-sfx-toggle" onclick="lmSfxToggle()" aria-label="كتم مؤثرات اللعبة" aria-pressed="true" title="كتم الصوت">🔊</button><a id="back" href="#" hidden>← كل الألعاب</a></div></header>
@@ -878,6 +879,10 @@ html[data-lm-hidden=true] #sp .intro-piece{animation-play-state:paused}
 <script src="assets/lamma-covers.js"></script>
 <script src="assets/lamma-misnad.js"></script>
 <script src="assets/lamma-tartib.js"></script>
+<script src="assets/lamma-daqqiq-scenes.js"></script>
+<script src="assets/lamma-daqqiq.js"></script>
+<script src="assets/lamma-laffaq-bank.js"></script>
+<script src="assets/lamma-laffaq.js"></script>
 <dialog id="lm-suggest-dialog" aria-labelledby="lm-suggest-title" aria-describedby="lm-suggest-note"><div class="lm-suggest-head"><span aria-hidden="true" style="font-size:25px">💡</span><div><h2 id="lm-suggest-title">اقترح لعبة في بالك</h2><p id="lm-suggest-note">اقتراحك خاص، يصل لصاحب لمّة فقط.</p></div><button type="button" class="lm-suggest-close" aria-label="إغلاق الاقتراح" onclick="lmSuggestClose()">×</button></div><div class="lm-suggest-body"><iframe id="lm-suggest-frame" class="lm-suggest-frame" title="نموذج اقتراح لعبة لمّة" referrerpolicy="strict-origin-when-cross-origin"></iframe><a class="lm-suggest-fallback" href="https://docs.google.com/forms/d/e/1FAIpQLSdvhpkJP-fq-rYct1HwLqdzpBqmYkaccAaWdYeny6TJhpOmYA/viewform" target="_blank" rel="noopener noreferrer">واجهت مشكلة؟ افتح النموذج مباشرةً</a></div></dialog>
 <div id="sp" role="dialog" aria-modal="true" aria-label="أهلاً بك في لمّة"><div class="intro-orbit" aria-hidden="true"></div><div class="intro-desk"><div aria-hidden="true" class="intro-piece p1">١٠</div><div aria-hidden="true" class="intro-piece p2">؟</div><div aria-hidden="true" class="intro-piece p3">أ</div><div aria-hidden="true" class="intro-piece p4"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#183623"/><circle cx="18" cy="18" r="10" fill="#c4b2ee"/><circle cx="18" cy="18" r="4" fill="#e0b457"/></svg></div><div aria-hidden="true" class="intro-piece p5">🏆</div><div aria-hidden="true" class="intro-piece p6"><svg viewBox="0 0 36 36"><path d="M18 2 32 10v16l-14 8L4 26V10Z" fill="#163623"/><path d="M10 18h16" stroke="#f4e5b8" stroke-width="4" stroke-linecap="round"/></svg></div><div class="intro-logo"><div class="intro-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div><strong>لمّة</strong><span>ألعاب الجلسات</span></div></div><div class="intro-bottom"><p>اجمعوا الربع… وخلّوا التحدي يبدأ!</p><button type="button" class="intro-start">يلا نلعب</button><div class="intro-loading" aria-hidden="true"><i></i></div></div></div><noscript><style>#sp{display:none}</style></noscript>
 <script>
@@ -1410,7 +1415,7 @@ setInterval(()=>{if(OL.on&&!OL.host){if(st.run&&!st.rev&&!over()&&st.t>0){st.t--
 // ===== توب ١٠ أونلاين (Firebase) =====
 // ١) أنشئوا مشروع Firebase وفعّلوا Realtime Database، ٢) الصقوا إعدادات المشروع هنا:
 const FB_CFG={apiKey:"AIzaSyDDU3miFwv7wwl1ObDLF9oZLa3uN_Poe8w",authDomain:"lamma-162ef.firebaseapp.com",databaseURL:"https://lamma-162ef-default-rtdb.europe-west1.firebasedatabase.app",projectId:"lamma-162ef",storageBucket:"lamma-162ef.firebasestorage.app",messagingSenderId:"364977873421",appId:"1:364977873421:web:7503613251f9651e702b44"};
-const MAXP=4,OLG={qa:1,au:1,nr:1,wh:1,lt:1},OLM={t10:MAXP,qa:2,au:2,nr:4,wh:4,lt:4,shadow:2,darb:2,tartib:4},OLN={t10:'توب ١٠',qa:'سؤال وجواب',au:'المزاد',nr:'أقرب رقم',wh:'من أنا؟',lt:'الحروف المبعثرة',shadow:'من اللاعب؟',darb:'وصّلها',tartib:'رتّبها'},OLC={t10:{rounds:5,time:45,who:'m',cat:'all',dbl:1,trap:1,tools:1},qa:{cats:[]},au:{cat:'all',rounds:5,timer:60,start:'r',bonus:200,blind:0},nr:{n:8},wh:{n:8,cat:'all',time:20,mode:'fast'},lt:{n:8,cat:'all',mode:'fast'},shadow:{rounds:6,variant:'mixed'},darb:{rounds:3,progressive:1},tartib:{rounds:5,time:45,topic:'all'}},OL={on:0,host:0,me:0,g:'t10',cfg:OLC.t10,err:'',ban:''};
+const MAXP=4,OLG={qa:1,au:1,nr:1,wh:1,lt:1},OLM={t10:MAXP,qa:2,au:2,nr:4,wh:4,lt:4,shadow:2,darb:2,tartib:4,daqqiq:4},OLN={t10:'توب ١٠',qa:'سؤال وجواب',au:'المزاد',nr:'أقرب رقم',wh:'من أنا؟',lt:'الحروف المبعثرة',shadow:'من اللاعب؟',darb:'وصّلها',tartib:'رتّبها',daqqiq:'دقّق'},OLC={t10:{rounds:5,time:45,who:'m',cat:'all',dbl:1,trap:1,tools:1},qa:{cats:[]},au:{cat:'all',rounds:5,timer:60,start:'r',bonus:200,blind:0},nr:{n:8},wh:{n:8,cat:'all',time:20,mode:'fast'},lt:{n:8,cat:'all',mode:'fast'},shadow:{rounds:6,variant:'mixed'},darb:{rounds:3,progressive:1},tartib:{rounds:5,time:45,topic:'all'},daqqiq:{rounds:5,look:8,time:30}},OL={on:0,host:0,me:0,g:'t10',cfg:OLC.t10,err:'',ban:''};
 const olReady=()=>{try{if(!window.firebase||!FB_CFG.databaseURL)return false;if(!OL.db){firebase.initializeApp(FB_CFG);OL.db=firebase.database()}return true}catch(e){return false}};
 const olUid=()=>{if(OL.au)return OL.au;try{let u=localStorage.getItem('ol_uid');if(!u){u=Math.random().toString(36).slice(2,10);localStorage.setItem('ol_uid',u)}return u}catch(e){return OL.u||(OL.u=Math.random().toString(36).slice(2,10))}};
 const olNm=()=>{const v=($('#ol-n').value||'').trim().slice(0,20);try{if(v)localStorage.setItem('ol_name',v)}catch(e){}return v};
@@ -1664,7 +1669,7 @@ function olT10Cfg(){const c=OL.cfg,f=c.who=='f';return `<h3>عدد الجولا�
 function olLobby(){scr('ol-lobby');const c=OL.cfg,ps=Object.values((OL.room&&OL.room.pl)||{}).sort((a,b)=>a.i-b.i),h=OL.host,qa=OL.g=='qa',mx=(OL.room&&OL.room.max)||MAXP,nc=(c.cats||[]).length,ok=qa?ps.length==2&&nc==6:OL.g=='au'?ps.length==2:ps.length>=2;
 app.innerHTML=`${OL.ban}<h1>🌐 ${OLN[OL.g]} أونلاين</h1><p>كود الغرفة، أعطه أصحابك</p><div class="win" style="direction:ltr;letter-spacing:10px;margin:8px 0">${OL.code}</div>
 <h3>اللاعبين (${num(ps.length)}/${num(mx)})</h3><ol>${ps.map(p=>`<li><div class="s"><i>${num(p.i+1)}</i><span>${esc(p.n)}</span>${p.i==0?'<em>المضيف</em>':''}</div></li>`).join('')}</ol>
-${h?(qa?olQaCfg():OL.g=='au'?olAuCfg():OL.g=='nr'?olNrCfg():OL.g=='wh'?olWCfg():OL.g=='lt'?olLtCfg():ng2Is(OL.g)?ng2Cfg(OL.g):olT10Cfg()):`<p class="msg">بانتظار المضيف يبدأ اللعبة…</p>${qa?`<div class="ch">${(c.cats||[]).map(id=>{const x=QC.find(y=>y[0]==id);return `<button class="on">${x[1]} ${x[2]}</button>`}).join('')}</div>`:OL.g=='au'?`<p>${num(c.rounds)} جولات · ${c.cat=='all'?'كل التصنيفات':AUC[c.cat]} · ${Number(c.blind)===1?'مزاد مخفي':'مزاد مكشوف'}</p>`:OL.g=='nr'?`<p>${num(c.n)} أسئلة</p>`:ng2Is(OL.g)?`<p>${OL.g==='shadow'?esc(shVariantTitle(c.variant||'shadow'))+' · ':OL.g==='tartib'?tbNetBrief(c):''}${num(c.rounds)} جولات</p>`:OL.g=='lt'?`<p>${num(c.n)} أسئلة · ${c.mode=='turn'?'🔄 بالدور':'⚡ الأسرع'}</p>`:OL.g=='wh'?`<p>${num(c.n)} أسئلة · ${num(c.time)} ثانية لكل تلميح · ${c.mode=='turn'?'🔄 بالدور':'⚡ الأسرع'}</p>`:`<p>${num(c.rounds)} جولات · ${num(c.time)} ثانية للدور</p>`}`}
+${h?(qa?olQaCfg():OL.g=='au'?olAuCfg():OL.g=='nr'?olNrCfg():OL.g=='wh'?olWCfg():OL.g=='lt'?olLtCfg():ng2Is(OL.g)?ng2Cfg(OL.g):olT10Cfg()):`<p class="msg">بانتظار المضيف يبدأ اللعبة…</p>${qa?`<div class="ch">${(c.cats||[]).map(id=>{const x=QC.find(y=>y[0]==id);return `<button class="on">${x[1]} ${x[2]}</button>`}).join('')}</div>`:OL.g=='au'?`<p>${num(c.rounds)} جولات · ${c.cat=='all'?'كل التصنيفات':AUC[c.cat]} · ${Number(c.blind)===1?'مزاد مخفي':'مزاد مكشوف'}</p>`:OL.g=='nr'?`<p>${num(c.n)} أسئلة</p>`:ng2Is(OL.g)?`<p>${OL.g==='shadow'?esc(shVariantTitle(c.variant||'shadow'))+' · ':OL.g==='tartib'?tbNetBrief(c):OL.g==='daqqiq'?dqNetBrief(c):''}${num(c.rounds)} جولات</p>`:OL.g=='lt'?`<p>${num(c.n)} أسئلة · ${c.mode=='turn'?'🔄 بالدور':'⚡ الأسرع'}</p>`:OL.g=='wh'?`<p>${num(c.n)} أسئلة · ${num(c.time)} ثانية لكل تلميح · ${c.mode=='turn'?'🔄 بالدور':'⚡ الأسرع'}</p>`:`<p>${num(c.rounds)} جولات · ${num(c.time)} ثانية للدور</p>`}`}
 ${h?`<button class="big" ${ok?'':'disabled'} onclick="olGo()">${ok?'ابدأوا':ps.length<2?'بانتظار لاعب ثاني…':'اختار ٦ تصنيفات'}</button>`:''}
 <button class="big x" onclick="olLeave()">خروج</button>`}
 function olGo(){const g=OL.g;if(OL.cfg.rounds!=null)OL.cfg.rounds=limitRounds(OL.cfg.rounds);if(OL.cfg.n!=null)OL.cfg.n=limitRounds(OL.cfg.n);OL.mid=Date.now();g=='qa'?olQaGo():g=='au'?olAuGo():g=='nr'?olNrGo():g=='wh'?olWGo():g=='lt'?olLtGo():ng2Is(g)?ng2Go(g):olT10Go()}
@@ -6185,10 +6190,10 @@ ART.darb=`<svg viewBox="0 0 150 120" aria-hidden="true"><g stroke="#16392a" stro
 
 /* New two-player game modes. Same local game engines, host-authoritative online actions.
    Room snapshots send only player indices / question IDs, not photographs or full banks. */
-const NG2_IDS=['shadow','darb','tartib'],NG2_LABELS=['سهل','متوسط','صعب'];
+const NG2_IDS=['shadow','darb','tartib','daqqiq'],NG2_LABELS=['سهل','متوسط','صعب'];
 let ng2AiTimer=null,ng2Level=1,ng2Remote=false;
 const ng2Is=id=>NG2_IDS.includes(id);
-const ng2State=id=>id==='shadow'?SHADOW_GAME:id==='tartib'?TB:DH;
+const ng2State=id=>id==='shadow'?SHADOW_GAME:id==='tartib'?TB:id==='daqqiq'?DQ:DH;
 const ng2Can=(g,team)=>!g.online&&!g.ai||g.online&&OL.me===team||g.ai&&team===0;
 const ng2Control=g=>!g.online||!!OL.host;
 const ng2Banner=g=>g.online?(OL.ban||'')+'<div class="selected-mode ng2-mode"><span>🌐</span><div><b>أونلاين · غرفة '+esc(String(OL.code||''))+'</b><small>أنت: '+esc(g.names[OL.me]||'')+'</small></div></div>':g.ai?'<div class="selected-mode ng2-mode"><span>🤖</span><div><b>ضد الذكاء الاصطناعي</b><small>مستوى '+NG2_LABELS[g.level]+'</small></div></div>':'';
@@ -6217,6 +6222,7 @@ function ng2Sync(id){
 }
 function ng2GuestView(id,serialized){
  if(id==='tartib'){tbNetView(serialized);return} // رتّبها seats 2-4 players and validates its own state
+ if(id==='daqqiq'){dqNetView(serialized);return}
  try{const raw=JSON.parse(serialized),g=ng2Decode(id,raw);ng2Remote=true;app.dataset.view=id;
   if(id==='shadow'){SHADOW_GAME=g;shDraw()}else{DH=g;dhDraw()}
  }catch(e){app.innerHTML=(OL.ban||'')+'<p class="er">تعذر مزامنة الجولة. تأكد أن كلا اللاعبين يستخدمان آخر نسخة من لمّة.</p><button class="big x" onclick="olLeave()">رجوع</button>'}
@@ -6224,12 +6230,14 @@ function ng2GuestView(id,serialized){
 }
 function ng2Cfg(id){
  if(id==='tartib')return tbNetCfg();
+ if(id==='daqqiq')return dqNetCfg();
  if(id==='shadow')return shKindGrid(shVariant(OL.cfg.variant||'mixed'),true)+'<h3>عدد الجولات</h3>'+olCh('rounds',[[4,'٤'],[6,'٦'],[8,'٨']]);
  return '<h3>عدد الجولات</h3>'+olCh('rounds',[[1,'١'],[3,'٣'],[5,'٥']])+'<h3>عرض السؤال</h3>'+olCh('progressive',[[1,'كلمة كلمة'],[0,'السؤال كامل']]);
 }
 function ng2Go(id){
  if(!OL.host||!OL.on||OL.g!==id||!OL.room)return;
  if(id==='tartib'){tbNetGo();return}
+ if(id==='daqqiq'){dqNetGo();return}
  const ps=Object.entries(OL.room.pl||{}).sort((a,b)=>a[1].i-b[1].i);
  if(ps.length!==2||ps[0][1].i!==0||ps[1][1].i!==1)return;
  const names=ps.map(x=>String(x[1].n||'لاعب').slice(0,20));
@@ -6251,6 +6259,7 @@ function ng2Wire(id,a,v=''){
 }
 function ng2HostAction(p,a,data){
  if(OL.g==='tartib'){tbNetHost(p,a,data);return}
+ if(OL.g==='daqqiq'){dqNetHost(p,a,data);return}
  if(!OL.host||!OL.on||!ng2Is(OL.g)||![0,1].includes(p))return;
  const g=ng2State(OL.g);if(!g?.online)return;
  let x;try{x=JSON.parse(data)}catch(e){return}
@@ -6390,24 +6399,26 @@ const GAMES=[
 {id:'lt',name:'الحروف المبعثرة',cls:'c7',desc:'أحرف مخلوطة لاسم لاعب أو نادٍ أو مدينة أو دولة. رتّبوها واكتشفوا الكلمة، وكل محاولة أو تلميح ينقّص النقاط.',tags:['٢ إلى ٤ فرق','ترتيب أحرف','⚡ أسرع أو 🔄 بالدور','🤖 ذكاء اصطناعي','🌐 أونلاين'],open:()=>ltOpen()},
 {id:'shadow',name:'من اللاعب؟',cls:'c8',desc:'الظلال، المسيرة، والأرقام القياسية.',tags:['كورة','جماعي','٣ تحديات'],open:()=>shOpen()},
 {id:'darb',name:'وصّلها',cls:'c9',desc:'اختار حرفًا واجب على السؤال، اربح الخانات بالجرس ووصل طرفي اللوحة.',tags:['فريقين','جرس','أسئلة'],open:()=>dhOpen()},
-{id:'tartib',name:'رتّبها',cls:'c10',desc:'أربع بطاقات مخلوطة، رجّعوها لترتيبها الصحيح. كل بطاقة في مكانها بنقطة.',tags:['٢ إلى ٤ فرق','ترتيب','🤖 ذكاء اصطناعي','🌐 أونلاين'],open:()=>tbOpen()}
+{id:'tartib',name:'رتّبها',cls:'c10',desc:'أربع بطاقات مخلوطة، رجّعوها لترتيبها الصحيح. كل بطاقة في مكانها بنقطة.',tags:['٢ إلى ٤ فرق','ترتيب','🤖 ذكاء اصطناعي','🌐 أونلاين'],open:()=>tbOpen()},
+{id:'daqqiq',name:'دقّق',cls:'c11',desc:'مشهد يطلع ثواني ويختفي، وبعده ثلاثة أسئلة عن اللي شفتوه.',tags:['٢ إلى ٤ فرق','ذاكرة','🌐 أونلاين'],open:()=>dqSetup()},
+{id:'laffaq',name:'لفّقها',cls:'c12',soon:true,desc:'معلومة ناقصها كلمة. كل واحد يلفّق جواب، والكل يدوّر الحقيقة بين الكذبات.',tags:['٣ إلى ٨ لاعبين','سرية','جوال واحد'],open:()=>lfOpen()}
 ];
-const SUB={top10:'عشر إجابات مرتبة',qa:'لوحة تصنيفات',au:'مزايدة بين الفرق',nr:'خمّنوا أقرب رقم',bs:'مين خارج السالفة؟',wh:'خمّن الشخصية',lt:'رتّب الأحرف',shadow:'ظل · مسيرة · رقم قياسي',darb:'جاوب ووصّل دربك',tartib:'رجّع البطاقات لأماكنها'},ONL={top10:1,qa:1,au:1,nr:1,wh:1,lt:1,shadow:1,darb:1,tartib:1};
+const SUB={top10:'عشر إجابات مرتبة',qa:'لوحة تصنيفات',au:'مزايدة بين الفرق',nr:'خمّنوا أقرب رقم',bs:'مين خارج السالفة؟',wh:'خمّن الشخصية',lt:'رتّب الأحرف',shadow:'ظل · مسيرة · رقم قياسي',darb:'جاوب ووصّل دربك',tartib:'رجّع البطاقات لأماكنها',daqqiq:'مشهد يطلع ويختفي',laffaq:'اكتب كذبة تقنعهم'},ONL={top10:1,qa:1,au:1,nr:1,wh:1,lt:1,shadow:1,darb:1,tartib:1,daqqiq:1};
 const AI_GAMES={top10:1,qa:1,au:1,nr:1,wh:1,lt:1,shadow:1,darb:1,tartib:1};
 let hubFilter='local',hubBusy=false;try{const savedMode=localStorage.getItem('lamma-entry-mode');if(['local','online','ai'].includes(savedMode))hubFilter=savedMode}catch(e){}
 if(window.LM_COVERS)Object.assign(ART,window.LM_COVERS);
 const HUB_FILTERS=[['local','جماعي'],['online','أونلاين'],['ai','ضد الذكاء']];
 const hubLastHTML=(id,label,name)=>`<span class="hlast-art" aria-hidden="true">${ART[id]||''}</span><span class="hlast-text"><small>${label}</small>${name}</span>`;
 const HUB_LAST='lamma-last-game-v2';
-function hubGetLast(){try{return GAMES.find(g=>g.id===localStorage.getItem(HUB_LAST))}catch(e){return null}}
+function hubGetLast(){try{return GAMES.find(g=>!g.soon&&g.id===localStorage.getItem(HUB_LAST))}catch(e){return null}}
 function hubSetLast(id){try{localStorage.setItem(HUB_LAST,id)}catch(e){}}
-function hubGames(){return GAMES.filter(g=>hubFilter==='local'||(hubFilter==='online'&&ONL[g.id])||(hubFilter==='ai'&&AI_GAMES[g.id]))}
+function hubGames(){return GAMES.filter(g=>!g.soon&&(hubFilter==='local'||(hubFilter==='online'&&ONL[g.id])||(hubFilter==='ai'&&AI_GAMES[g.id])))}
 function hubSetFilter(k){if(!HUB_FILTERS.some(x=>x[0]===k)||hubBusy)return;hubFilter=k;try{localStorage.setItem('lamma-entry-mode',k)}catch(e){}hubDrawCards();const b=document.querySelector('[data-filter="'+k+'"]');if(b)b.focus({preventScroll:true})}
 function hubCard(g,i){const mode=hubFilter==='online'?'أونلاين':hubFilter==='ai'?'ضد الذكاء':'جماعي';return `<a class="gc ${g.cls}" href="#${g.id}" title="${g.desc}" data-game="${g.id}"><h2>${g.name}</h2><small>${SUB[g.id]||''}</small><div class="gi" aria-hidden="true">${ART[g.id]||''}</div><span class="lm-vh"> ${mode}</span></a>`}
 function hubDrawCards(){const games=hubGames(),grid=$('#hub-grid'),count=$('#hub-count');if(!grid||!count)return;
  count.textContent=num(games.length)+(games.length===1?' لعبة':' ألعاب');const note=$('#hub-mode-note');if(note)note.textContent=({local:'العبوا سوا من نفس الجهاز.',online:'تحدّوا أصحابكم من أي مكان بكود الغرفة.',ai:'اختبر نفسك ضد الذكاء الاصطناعي.'})[hubFilter]||'';
  const last=hubGetLast(),fast=$('#hub-last');if(fast){let available=last&&games.some(g=>g.id===last.id)?last:null;fast.href='#'+(available?available.id:'top10');fast.innerHTML=available?hubLastHTML(available.id,'آخر لعبة فتحتها',available.name):hubLastHTML('top10','تحدي القوائم','ابدأ توب ١٠');}
- grid.innerHTML=games.map(hubCard).join('')+(hubFilter==='local'&&games.length%2?'<div class="gc soon"><h2>ألعاب جديدة</h2><small>على النول، قريباً</small><div class="gi">'+ART.soon+'</div></div>':'');
+ grid.innerHTML=games.map(hubCard).join('')+(hubFilter==='local'?GAMES.filter(g=>g.soon).map(g=>`<div class="gc ${g.cls} lm-coming-soon" data-coming-soon="${g.id}" aria-disabled="true" aria-label="${g.name}، قادمة قريبًا"><h2>${g.name}</h2><small>قادمة قريبًا</small><div class="gi" aria-hidden="true">${ART[g.id]||''}</div><span class="lm-soon-tag" aria-hidden="true">🔒 قريبًا</span></div>`).join(''):'');
  document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===hubFilter)));
  if(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches)Array.from(grid.children).forEach((el,i)=>{if(el.animate)el.animate([{opacity:.5,transform:'translateY(7px) scale(.985)'},{opacity:1,transform:'translateY(0) scale(1)'}],{duration:210,delay:Math.min(i*27,160),easing:'ease-out',fill:'backwards'})});
 }
@@ -6568,7 +6579,7 @@ const lmSfxCount=x=>Array.isArray(x)?x.filter(Boolean).length:x&&typeof x==='obj
 const lmSfxSum=x=>Array.isArray(x)?x.reduce((a,b)=>a+(Number(b)||0),0):Number(x)||0;
 function lmSfxTimer(){
  // Existing timers are text nodes. Read only their displayed remaining seconds.
- for(const id of ['aubtm','atm','qt','tm','wtm','btm']){
+ for(const id of ['aubtm','atm','qt','tm','wtm','btm','dq-time']){
   const el=document.getElementById(id);if(!el)continue;
   const t=String(el.textContent||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
   if(/انتهى الوقت|خلص الوقت/.test(t))return 0;
@@ -6579,9 +6590,9 @@ function lmSfxTimer(){
 function lmSfxSnapshot(){
  try{
   const view=app.dataset.view,code=OL.on&&OL.g?OL.g:view,id=code==='t10'?'top10':code;
-  if(!['top10','qa','au','nr','wh','lt','bs','shadow','darb','tartib'].includes(id))return null;
+  if(!['top10','qa','au','nr','wh','lt','bs','shadow','darb','tartib','daqqiq','laffaq'].includes(id))return null;
   if(/setup|entry|lobby|^-home$/.test(_sk)||_sk==='home'||_sk==='t10-home')return null;
-  const g=id==='top10'?st:id==='qa'?G:id==='au'?AUG:id==='nr'?NG:id==='wh'?WG:id==='lt'?LTG:id==='bs'?BG:id==='shadow'?SHADOW_GAME:id==='tartib'?TB:DH;
+  const g=id==='top10'?st:id==='qa'?G:id==='au'?AUG:id==='nr'?NG:id==='wh'?WG:id==='lt'?LTG:id==='bs'?BG:id==='shadow'?SHADOW_GAME:id==='tartib'?TB:id==='daqqiq'?DQ:id==='laffaq'?LFG:DH;
   if(!g||!Array.isArray(g.names||g.players))return null;
   let phase=id==='top10'?(st.fin||_sk.includes('end')?'end':st.rev?'reveal':'play'):id==='lt'?g.ph:g.phase;
   if(!phase||id==='top10'&&!st.run&&phase!=='end')return null;
@@ -6589,6 +6600,8 @@ function lmSfxSnapshot(){
    phase,round:g.k??g.r??g.round??0,q:String(id==='qa'?g.done:id==='darb'?g.q?.id||g.selected:g.i??g.qi??0),
    score:(g.sc||g.score||[]).map(Number),miss:0,good:0,note:String(g.note||g.msg||g.cur?.note||g.res?.txt||''),result:null,buzz:-1,bid:0,timer:lmSfxTimer(),hint:0,eventSeq:Number(g.lmSfxSeq||0),eventCue:g.lmSfxCue||'',names:(g.names||g.players).map(String),ai:!!g.ai,who:[],lead:[]};
   if(id==='tartib'&&g.phase==='reveal'){const top=Math.max(...g.gain),best=g.gain.map((v,i)=>v===top?i:-1).filter(i=>i>=0);p.who=g.gain.map((v,i)=>v===4?i:-1).filter(i=>i>=0);p.lead=top>0&&best.length===1?best:[];p.result=p.who.length?'correct':top>0?'reveal':'wrong'}
+  if(id==='daqqiq'&&g.phase==='reveal'){const top=Math.max(...g.gain),best=g.gain.map((v,i)=>v===top?i:-1).filter(i=>i>=0);p.who=g.gain.map((v,i)=>v===3?i:-1).filter(i=>i>=0);p.lead=top>0&&best.length===1?best:[];p.result=p.who.length?'correct':top>0?'reveal':'wrong'}
+  if(id==='laffaq'&&g.phase==='reveal'){p.who=g.votes.map((v,i)=>g.options[v]?.by===-1?i:-1).filter(i=>i>=0);p.result=p.who.length?'correct':'reveal'}
   if(id==='nr'&&g.phase==='reveal')p.lead=g.res?.w||[];
   if(id==='darb'&&g.phase==='result'&&g.questionWinner>=0)p.who=[g.questionWinner];
   if(id==='top10'){p.miss=lmSfxSum(g.x);p.good=lmSfxCount(g.open)}
@@ -6688,7 +6701,7 @@ function lmSuggestClose(){const d=document.getElementById('lm-suggest-dialog');i
  const completeScreen=()=>/(?:^|-)end$/.test(stage())||stage()==='shadow-done'||(/^au-end|^nr-end|^bs-end/.test(stage()))||/^ol-au-end/.test(stage())||Array.from(root.querySelectorAll(':scope>h1')).some(e=>/^(انتهت اللعبة|انتهى تحد|النتيجة$)/.test(e.textContent.trim()));
  const setup=()=>/[-]setup$/.test(stage());
  const headings=()=>Array.from(root.children).filter(e=>e.tagName==='H3');
- const starts={top10:'start()',qa:'qaStart()',au:'auStart()',nr:'nrStart()',bs:'bsStart()',wh:'wStart()',lt:'ltStart()',shadow:'shStart()',darb:'dhStart()',tartib:'tbStart()'};
+ const starts={top10:'start()',qa:'qaStart()',au:'auStart()',nr:'nrStart()',bs:'bsStart()',wh:'wStart()',lt:'ltStart()',shadow:'shStart()',darb:'dhStart()',tartib:'tbStart()',daqqiq:'dqStart()',laffaq:'lfStart()'};
  const advancedRE=/^(المضيف|وقت كل دور|وقت دورك|إضافات الجولة|وقت الإجابة|من يبدأ المزايدة|قيمة البونص|وقت النقاش|وقت كل تلميح)/;
  const iconSVG={
   trophy:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 10h28v16c0 13-6 18-14 20-8-2-14-7-14-20z" fill="#f5cf72" stroke="#173426" stroke-width="2.5"/><path d="M18 15H8v6c0 9 6 14 13 14M46 15h10v6c0 9-6 14-13 14M32 45v10m-13 2h26" fill="none" stroke="#f5cf72" stroke-width="5" stroke-linecap="round"/><path d="m32 17 2.7 5.4 6 .8-4.4 4.2 1 6-5.3-2.8-5.3 2.8 1-6-4.4-4.2 6-.8z" fill="#294b36"/></svg>',

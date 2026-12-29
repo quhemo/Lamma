@@ -6,7 +6,7 @@
 (()=>{'use strict';
 const TAG_MS=2600;
 const CLOSED={reveal:1,result:1,roundend:1};
-const PHASES={play:'اللعب',guess:'التخمين',ready:'الاستعداد',bid:'المزايدة',board:'اختيار الحرف',buzz:'الجرس',answer:'الإجابة',reveal:'كشف الجواب',result:'النتيجة',roundend:'نهاية الجولة'};
+const PHASES={play:'اللعب',guess:'التخمين',ready:'الاستعداد',bid:'المزايدة',board:'اختيار الحرف',buzz:'الجرس',answer:'الإجابة',reveal:'كشف الجواب',result:'النتيجة',roundend:'نهاية الجولة',look:'المشاهدة',ask:'الإجابة السرية',pass:'تمرير الجوال',write:'الكتابة السرية',vpass:'التصويت السري',vote:'التصويت السري'};
 const soleLeader=score=>{const top=Math.max(...score),at=score.map((v,i)=>v===top?i:-1).filter(i=>i>=0);return at.length===1?at[0]:-1};
 const fresh=(s,opening)=>({match:s.match,i:0,n:0,base:{},own:{},score:s.score.slice(),lead:soleLeader(s.score),opening,ended:false,tags:null});
 /* own[i]: team index, -1 when nobody won the round alone; undefined when the round was not fully observed. */

@@ -78,6 +78,21 @@ const tartib=scene(shade(100,92,88)+step(150,34,40,CREAM,'#a89562','١')+step(18
  +`<g class="k-swap1">${step(106,16,58,GOLD,GOLD_D,'٣')}</g><g class="k-swap2">${step(62,25,49,LAV,LAV_D,'٢')}</g>`
  +block(8,76,184,9,'#a96c33','#603a17',4,5));
 
+/* Look closely: a shelf scene, one thing already gone, and a lens passing over it. */
+const jar=(x,c,d)=>`<path d="M${x-11} 60c-3-13 1-20 6-25v-7h10v7c5 5 9 12 6 25Z" fill="${c}"/><path d="M${x+5} 35c5 5 9 12 6 25h-6Z" fill="${d}"/><rect x="${x-7}" y="22" width="14" height="7" rx="2.500" fill="${CREAM}"/>`;
+const daqqiq=scene(shade(100,91,88)+block(10,60,180,15,'#a96c33','#603a17',5,6)
+ +jar(34,CORAL,CORAL_D)+`<path d="M58 60c-1-14 5-22 13-22s14 8 13 22Z" fill="${GOLD}"/><circle cx="71" cy="34" r="4.500" fill="${GOLD_D}"/>`
+ +`<path d="M92 60V32q0-6 6-6h12q6 0 6 6v28Z" fill="none" stroke="${INK}" stroke-width="2.500" stroke-dasharray="4 4"/>`+text(104,53,20,INK,'؟')
+ +jar(136,BLUE,'#38788f')+`<path d="M156 60v-9h28v9Zm3-9v-9h22v9Zm3-9v-9h16v9Z" fill="${GREEN}"/><path d="M160 55h20M163 46h14M166 37h8" stroke="${CREAM}" stroke-width="2" stroke-linecap="round"/>`
+ +`<g class="k-scan"><path d="m152 62 19 22" stroke="${INK}" stroke-width="10" stroke-linecap="round"/><path d="m154 65 16 18" stroke="${GOLD}" stroke-width="4.500" stroke-linecap="round"/><circle cx="136" cy="44" r="25" fill="#e9f8ff" fill-opacity=".5" stroke="${INK}" stroke-width="5.500"/><path d="M116 44q20-20 40 0-20 20-40 0Z" fill="${CREAM}" stroke="${INK}" stroke-width="2.500"/><circle cx="136" cy="44" r="8.500" fill="${LAV_D}"/><circle cx="136" cy="44" r="4" fill="${INK}"/><circle cx="139" cy="41" r="1.800" fill="#fff"/></g>`);
+
+/* Make it up: a sentence with a hole, three slips that want to fill it, one of them in disguise. */
+const slip=(x,y,rot,fill,side,body)=>`<g transform="rotate(${rot} ${x+25} ${y+15})">${block(x,y,50,30,fill,side,6,4)}${body}</g>`;
+const laffaq=scene(shade(100,91,90)+block(14,5,172,36,CREAM,'#a89562',7,5)
+ +`<path d="M130 17h42M136 29h36M28 17h32M28 29h44" stroke="${INK}" stroke-width="4" stroke-linecap="round" opacity=".55"/><rect x="72" y="11" width="50" height="24" rx="5" fill="#e3d8fb" stroke="${LAV_D}" stroke-width="2.500" stroke-dasharray="5 4"/>`
+ +slip(16,54,-7,CORAL,CORAL_D,`<path d="M28 69h26" stroke="${CREAM}" stroke-width="4.500" stroke-linecap="round"/>`)+slip(134,54,7,BLUE,'#38788f',`<path d="M146 69h26" stroke="${CREAM}" stroke-width="4.500" stroke-linecap="round"/>`)
+ +`<g class="k-slip">${slip(75,48,0,GOLD,GOLD_D,`<circle cx="91" cy="58" r="6" fill="${CREAM}" stroke="${INK}" stroke-width="2.500"/><circle cx="109" cy="58" r="6" fill="${CREAM}" stroke="${INK}" stroke-width="2.500"/><path d="M97 58h6" stroke="${INK}" stroke-width="2.500"/><circle cx="92" cy="58" r="2" fill="${INK}"/><circle cx="110" cy="58" r="2" fill="${INK}"/><path d="M100 68c-5-4-11-2-14 3 5 2 10 2 14-1 4 3 9 3 14 1-3-5-9-7-14-3Z" fill="${INK}"/>`)}</g>`);
+
 /* Next game: a piece still on the loom. */
 const soon=scene(`<path d="M34 6v84M166 6v84" stroke="#a96c33" stroke-width="7" stroke-linecap="round"/><path d="M26 14h148M26 84h148" stroke="#c98b45" stroke-width="7" stroke-linecap="round"/>`
  +range(17,i=>`<path d="M${50+i*6.250} 18v62" stroke="#dcd3b8" stroke-width="1.300" opacity=".55"/>`)
@@ -85,7 +100,7 @@ const soon=scene(`<path d="M34 6v84M166 6v84" stroke="#a96c33" stroke-width="7" 
  +range(6,i=>`<path d="m${57+i*17.200} 57 7 8-7 8-7-8Z" fill="${i%2?CREAM:GOLD}"/>`)
  +`<path d="M60 40c10-7 70-7 80 0-10 7-70 7-80 0Z" fill="${GOLD}"/><path d="M82 40h36" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`);
 
-window.LM_COVERS={top10,qa,au,nr,bs,wh,lt,shadow,darb,tartib,soon};
+window.LM_COVERS={top10,qa,au,nr,bs,wh,lt,shadow,darb,tartib,daqqiq,laffaq,soon};
 
 /* Mode marks replace platform emoji, which rendered differently on every phone. */
 const icon=body=>`<svg class="lm-mode-icon" viewBox="0 0 28 24" aria-hidden="true" focusable="false">${body}</svg>`;

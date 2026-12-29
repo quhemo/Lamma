@@ -1,0 +1,4215 @@
+{
+ "date": "2026-12-29",
+ "counts": {
+  "T": 16,
+  "QB": 43,
+  "AU": 13,
+  "NR": 53,
+  "WH": 21,
+  "LT": 50,
+  "SH": 39,
+  "DH": 57,
+  "BS": 80,
+  "TB": 48
+ },
+ "total": 420,
+ "rejectedDuplicates": [
+  {
+   "game": "QB",
+   "prompt": "من فاز ببطولة سائقي الفورمولا ١ عام ٢٠١٨؟",
+   "answer": "لويس هاميلتون",
+   "duplicateOf": "931"
+  },
+  {
+   "game": "DH",
+   "prompt": "ما المدينة اللبنانية الفينيقية التي تُعرف عالميًا باسم Byblos؟",
+   "answer": "جبيل",
+   "duplicateOf": "ws554"
+  },
+  {
+   "game": "BS",
+   "prompt": "jobs",
+   "answer": "ساحر",
+   "duplicateOf": "BSW"
+  },
+  {
+   "game": "QB",
+   "prompt": "في أي دولة يقع موقع «المركز التاريخي لمدينة بخارى» المدرج لدى اليونسكو؟",
+   "answer": "أوزبكستان",
+   "duplicateOf": "891"
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-29-top10-001",
+   "game": "top10",
+   "prompt": "أول عشرة سائقين في الترتيب النهائي لبطولة السائقين في الفورمولا ١ موسم 2007",
+   "answer": "كيمي رايكونن، لويس هاميلتون، فرناندو ألونسو، فيليبي ماسا، نيك هايدفيلد، روبرت كوبيتسا، هيكي كوفالاينن، جيانكارلو فيزيكيلا، نيكو روزبرغ، ديفيد كولتهارد",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Official final drivers standing, positions 1-10"
+  },
+  {
+   "id": "2026-12-29-top10-002",
+   "game": "top10",
+   "prompt": "أول عشرة سائقين في الترتيب النهائي لبطولة السائقين في الفورمولا ١ موسم 2009",
+   "answer": "جنسون باتون، سيباستيان فيتل، روبنز باريكيلو، مارك ويبر، لويس هاميلتون، كيمي رايكونن، نيكو روزبرغ، يارنو ترولي، فرناندو ألونسو، تيمو غلوك",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Official final drivers standing, positions 1-10"
+  },
+  {
+   "id": "2026-12-29-top10-003",
+   "game": "top10",
+   "prompt": "أول عشرة سائقين في الترتيب النهائي لبطولة السائقين في الفورمولا ١ موسم 2011",
+   "answer": "سيباستيان فيتل، جنسون باتون، مارك ويبر، فرناندو ألونسو، لويس هاميلتون، فيليبي ماسا، نيكو روزبرغ، مايكل شوماخر، أدريان سوتيل، فيتالي بيتروف",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Official final drivers standing, positions 1-10"
+  },
+  {
+   "id": "2026-12-29-top10-004",
+   "game": "top10",
+   "prompt": "أول عشرة سائقين في الترتيب النهائي لبطولة السائقين في الفورمولا ١ موسم 2013",
+   "answer": "سيباستيان فيتل، فرناندو ألونسو، مارك ويبر، لويس هاميلتون، كيمي رايكونن، نيكو روزبرغ، رومان غروجان، فيليبي ماسا، جنسون باتون، نيكو هولكنبرغ",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Official final drivers standing, positions 1-10"
+  },
+  {
+   "id": "2026-12-29-top10-005",
+   "game": "top10",
+   "prompt": "أول عشرة سائقين في الترتيب النهائي لبطولة السائقين في الفورمولا ١ موسم 2017",
+   "answer": "لويس هاميلتون، سيباستيان فيتل، فالتيري بوتاس، كيمي رايكونن، دانييل ريكاردو، ماكس فيرستابن، سيرجيو بيريز، إستيبان أوكون، كارلوس ساينز، نيكو هولكنبرغ",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Official final drivers standing, positions 1-10"
+  },
+  {
+   "id": "2026-12-29-top10-006",
+   "game": "top10",
+   "prompt": "أول عشرة سائقين في الترتيب النهائي لبطولة السائقين في الفورمولا ١ موسم 2018",
+   "answer": "لويس هاميلتون، سيباستيان فيتل، كيمي رايكونن، ماكس فيرستابن، فالتيري بوتاس، دانييل ريكاردو، نيكو هولكنبرغ، سيرجيو بيريز، كيفن ماغنوسن، كارلوس ساينز",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Official final drivers standing, positions 1-10"
+  },
+  {
+   "id": "2026-12-29-top10-007",
+   "game": "top10",
+   "prompt": "أول عشرة فرق في الترتيب النهائي لبطولة الصانعين في الفورمولا ١ موسم 2017",
+   "answer": "مرسيدس، فيراري، ريد بول ريسينغ، فورس إنديا، ويليامز، رينو، تورو روسو، هاس، مكلارين، ساوبر",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Official final teams standing, positions 1-10"
+  },
+  {
+   "id": "2026-12-29-top10-008",
+   "game": "top10",
+   "prompt": "أول عشرة فرق في الترتيب النهائي لبطولة الصانعين في الفورمولا ١ موسم 2018",
+   "answer": "مرسيدس، فيراري، ريد بول ريسينغ، رينو، هاس، مكلارين، فورس إنديا، ساوبر، تورو روسو، ويليامز",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Official final teams standing, positions 1-10"
+  },
+  {
+   "id": "2026-12-29-top10-009",
+   "game": "top10",
+   "prompt": "أول عشرة فرق في الترتيب النهائي لبطولة الصانعين في الفورمولا ١ موسم 2019",
+   "answer": "مرسيدس، فيراري، ريد بول ريسينغ، مكلارين، رينو، تورو روسو، ريسينغ بوينت، ألفا روميو، هاس، ويليامز",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Official final teams standing, positions 1-10"
+  },
+  {
+   "id": "2026-12-29-top10-010",
+   "game": "top10",
+   "prompt": "أول عشرة فرق في الترتيب النهائي لبطولة الصانعين في الفورمولا ١ موسم 2020",
+   "answer": "مرسيدس، ريد بول ريسينغ، مكلارين، ريسينغ بوينت، رينو، فيراري، ألفا تاوري، ألفا روميو، هاس، ويليامز",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Official final teams standing, positions 1-10"
+  },
+  {
+   "id": "2026-12-29-top10-011",
+   "game": "top10",
+   "prompt": "أول عشرة فرق في الترتيب النهائي لبطولة الصانعين في الفورمولا ١ موسم 2022",
+   "answer": "ريد بول ريسينغ، فيراري، مرسيدس، ألبين، مكلارين، ألفا روميو، أستون مارتن، هاس، ألفا تاوري، ويليامز",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Official final teams standing, positions 1-10"
+  },
+  {
+   "id": "2026-12-29-top10-012",
+   "game": "top10",
+   "prompt": "أعلى عشرة عناصر كيميائية كثافةً، من الأعلى (حسب جدول PubChem)",
+   "answer": "أوزميوم، إيريديوم، بلاتين، رينيوم، نبتونيوم، بلوتونيوم، تنجستن، ذهب، يورانيوم، تانتالوم",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "g/cm3: Os 22.57, Ir 22.42, Pt 21.46, Re 20.8, Np 20.25, Pu 19.84, W 19.3, Au 19.282, U 18.95, Ta 16.4"
+  },
+  {
+   "id": "2026-12-29-top10-013",
+   "game": "top10",
+   "prompt": "أعلى عشرة عناصر كيميائية في درجة الانصهار، من الأعلى (حسب جدول PubChem)",
+   "answer": "كربون، تنجستن، رينيوم، أوزميوم، تانتالوم، موليبدنوم، نيوبيوم، إيريديوم، روثينيوم، هافنيوم",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "K: C 3823, W 3695, Re 3459, Os 3306, Ta 3290, Mo 2896, Nb 2750, Ir 2719, Ru 2607, Hf 2506"
+  },
+  {
+   "id": "2026-12-29-top10-014",
+   "game": "top10",
+   "prompt": "أقل عشرة عناصر كيميائية في درجة الانصهار، من الأقل (حسب جدول PubChem)",
+   "answer": "هيليوم، هيدروجين، نيون، فلور، أكسجين، نيتروجين، أرغون، كريبتون، زينون، كلور",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "K: He 0.95, H 13.81, Ne 24.56, F 53.53, O 54.36, N 63.15, Ar 83.8, Kr 115.79, Xe 161.36, Cl 171.65"
+  },
+  {
+   "id": "2026-12-29-top10-015",
+   "game": "top10",
+   "prompt": "أعلى عشرة عناصر كيميائية في درجة الغليان، من الأعلى (حسب جدول PubChem)",
+   "answer": "رينيوم، تنجستن، تانتالوم، أوزميوم، ثوريوم، نيوبيوم، موليبدنوم، هافنيوم، إيريديوم، زركونيوم",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "K: Re 5869, W 5828, Ta 5731, Os 5285, Th 5061, Nb 5017, Mo 4912, Hf 4876, Ir 4701, Zr 4682"
+  },
+  {
+   "id": "2026-12-29-top10-016",
+   "game": "top10",
+   "prompt": "أقل عشرة معادن كثافةً، من الأخف (حسب جدول PubChem)",
+   "answer": "ليثيوم، بوتاسيوم، صوديوم، روبيديوم، كالسيوم، مغنسيوم، بيريليوم، سيزيوم، سترونتيوم، ألومنيوم",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "g/cm3: Li 0.534, K 0.89, Na 0.97, Rb 1.53, Ca 1.54, Mg 1.74, Be 1.85, Cs 1.93, Sr 2.64, Al 2.70"
+  },
+  {
+   "id": "2026-12-29-qa-001",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «كاتدرائية آخن» المدرج لدى اليونسكو؟",
+   "answer": "ألمانيا",
+   "source": "https://whc.unesco.org/en/list/3/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 3: state party"
+  },
+  {
+   "id": "2026-12-29-qa-002",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «لانس أو ميدوز التاريخي» المدرج لدى اليونسكو؟",
+   "answer": "كندا",
+   "source": "https://whc.unesco.org/en/list/4/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 4: state party"
+  },
+  {
+   "id": "2026-12-29-qa-003",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «كنائس لاليبيلا المنحوتة في الصخر» المدرج لدى اليونسكو؟",
+   "answer": "إثيوبيا",
+   "source": "https://whc.unesco.org/en/list/18/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 18: state party"
+  },
+  {
+   "id": "2026-12-29-qa-004",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «منتزه يلوستون الوطني» المدرج لدى اليونسكو؟",
+   "answer": "الولايات المتحدة أو أمريكا",
+   "source": "https://whc.unesco.org/en/list/28/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 28: state party"
+  },
+  {
+   "id": "2026-12-29-qa-005",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «مناجم ملح فيليتشكا وبوخنيا الملكية» المدرج لدى اليونسكو؟",
+   "answer": "بولندا",
+   "source": "https://whc.unesco.org/en/list/32/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 32: state party"
+  },
+  {
+   "id": "2026-12-29-qa-006",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «كنيسة بويانا» المدرج لدى اليونسكو؟",
+   "answer": "بلغاريا",
+   "source": "https://whc.unesco.org/en/list/42/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 42: state party"
+  },
+  {
+   "id": "2026-12-29-qa-007",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «حي بريغن التاريخي» المدرج لدى اليونسكو؟",
+   "answer": "النرويج",
+   "source": "https://whc.unesco.org/en/list/59/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 59: state party"
+  },
+  {
+   "id": "2026-12-29-qa-008",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «منتزه تيكال الوطني» المدرج لدى اليونسكو؟",
+   "answer": "غواتيمالا",
+   "source": "https://whc.unesco.org/en/list/64/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 64: state party"
+  },
+  {
+   "id": "2026-12-29-qa-009",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «مونت سان ميشيل وخليجه» المدرج لدى اليونسكو؟",
+   "answer": "فرنسا",
+   "source": "https://whc.unesco.org/en/list/80/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 80: state party"
+  },
+  {
+   "id": "2026-12-29-qa-010",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «بحيرات بليتفيتش» المدرج لدى اليونسكو؟",
+   "answer": "كرواتيا",
+   "source": "https://whc.unesco.org/en/list/98/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 98: state party"
+  },
+  {
+   "id": "2026-12-29-qa-011",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «منتزه ساغارماثا الوطني» المدرج لدى اليونسكو؟",
+   "answer": "نيبال",
+   "source": "https://whc.unesco.org/en/list/120/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 120: state party"
+  },
+  {
+   "id": "2026-12-29-qa-012",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «آثار موهينجو دارو» المدرج لدى اليونسكو؟",
+   "answer": "باكستان",
+   "source": "https://whc.unesco.org/en/list/138/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 138: state party"
+  },
+  {
+   "id": "2026-12-29-qa-013",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «منتزه لوس غلاسياريس» المدرج لدى اليونسكو؟",
+   "answer": "الأرجنتين",
+   "source": "https://whc.unesco.org/en/list/145/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 145: state party"
+  },
+  {
+   "id": "2026-12-29-qa-014",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «منتزه كاكادو الوطني» المدرج لدى اليونسكو؟",
+   "answer": "أستراليا",
+   "source": "https://whc.unesco.org/en/list/147/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 147: state party"
+  },
+  {
+   "id": "2026-12-29-qa-015",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «منتزه غوريمه ومواقع كابادوكيا الصخرية» المدرج لدى اليونسكو؟",
+   "answer": "تركيا",
+   "source": "https://whc.unesco.org/en/list/357/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 357: state party"
+  },
+  {
+   "id": "2026-12-29-qa-016",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «كهف ألتاميرا» المدرج لدى اليونسكو؟",
+   "answer": "إسبانيا",
+   "source": "https://whc.unesco.org/en/list/310/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 310: state party"
+  },
+  {
+   "id": "2026-12-29-qa-017",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «ممر العمالقة وساحله» المدرج لدى اليونسكو؟",
+   "answer": "المملكة المتحدة أو بريطانيا",
+   "source": "https://whc.unesco.org/en/list/369/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 369: state party"
+  },
+  {
+   "id": "2026-12-29-qa-018",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «كهوف شكوتسيان» المدرج لدى اليونسكو؟",
+   "answer": "سلوفينيا",
+   "source": "https://whc.unesco.org/en/list/390/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 390: state party"
+  },
+  {
+   "id": "2026-12-29-qa-019",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «مدينة بوتوسي» المدرج لدى اليونسكو؟",
+   "answer": "بوليفيا",
+   "source": "https://whc.unesco.org/en/list/420/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 420: state party"
+  },
+  {
+   "id": "2026-12-29-qa-020",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «كهوف موغاو» المدرج لدى اليونسكو؟",
+   "answer": "الصين",
+   "source": "https://whc.unesco.org/en/list/440/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 440: state party"
+  },
+  {
+   "id": "2026-12-29-qa-021",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «محمية غابات سينهاراجا» المدرج لدى اليونسكو؟",
+   "answer": "سريلانكا",
+   "source": "https://whc.unesco.org/en/list/405/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 405: state party"
+  },
+  {
+   "id": "2026-12-29-qa-022",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «منتزه تونغاريرو الوطني» المدرج لدى اليونسكو؟",
+   "answer": "نيوزيلندا",
+   "source": "https://whc.unesco.org/en/list/421/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 421: state party"
+  },
+  {
+   "id": "2026-12-29-qa-023",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «مدينة أيوثايا التاريخية» المدرج لدى اليونسكو؟",
+   "answer": "تايلاند",
+   "source": "https://whc.unesco.org/en/list/576/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 576: state party"
+  },
+  {
+   "id": "2026-12-29-qa-024",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «دلتا الدانوب» المدرج لدى اليونسكو؟",
+   "answer": "رومانيا",
+   "source": "https://whc.unesco.org/en/list/588/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 588: state party"
+  },
+  {
+   "id": "2026-12-29-qa-025",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «قلعة سومنلينا» المدرج لدى اليونسكو؟",
+   "answer": "فنلندا",
+   "source": "https://whc.unesco.org/en/list/583/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 583: state party"
+  },
+  {
+   "id": "2026-12-29-qa-026",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «بوترينت الأثري» المدرج لدى اليونسكو؟",
+   "answer": "ألبانيا",
+   "source": "https://whc.unesco.org/en/list/570/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 570: state party"
+  },
+  {
+   "id": "2026-12-29-qa-028",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «شعاب توباتاها المرجانية» المدرج لدى اليونسكو؟",
+   "answer": "الفلبين",
+   "source": "https://whc.unesco.org/en/list/653/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 653: state party"
+  },
+  {
+   "id": "2026-12-29-qa-029",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «برو نا بوينيا» المدرج لدى اليونسكو؟",
+   "answer": "أيرلندا",
+   "source": "https://whc.unesco.org/en/list/659/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 659: state party"
+  },
+  {
+   "id": "2026-12-29-qa-030",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «بيوت ساسي الصخرية في ماتيرا» المدرج لدى اليونسكو؟",
+   "answer": "إيطاليا",
+   "source": "https://whc.unesco.org/en/list/670/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 670: state party"
+  },
+  {
+   "id": "2026-12-29-qa-031",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «خويا دي سيرين» المدرج لدى اليونسكو؟",
+   "answer": "السلفادور",
+   "source": "https://whc.unesco.org/en/list/675/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 675: state party"
+  },
+  {
+   "id": "2026-12-29-qa-032",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «خليج ها لونغ» المدرج لدى اليونسكو؟",
+   "answer": "فيتنام",
+   "source": "https://whc.unesco.org/en/list/672/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 672: state party"
+  },
+  {
+   "id": "2026-12-29-qa-033",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «غابة بويندي المنيعة» المدرج لدى اليونسكو؟",
+   "answer": "أوغندا",
+   "source": "https://whc.unesco.org/en/list/682/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 682: state party"
+  },
+  {
+   "id": "2026-12-29-qa-034",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «منتزه كانايما الوطني» المدرج لدى اليونسكو؟",
+   "answer": "فنزويلا",
+   "source": "https://whc.unesco.org/en/list/701/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 701: state party"
+  },
+  {
+   "id": "2026-12-29-qa-035",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «مدينة لوانغ برابانغ» المدرج لدى اليونسكو؟",
+   "answer": "لاوس",
+   "source": "https://whc.unesco.org/en/list/479/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 479: state party"
+  },
+  {
+   "id": "2026-12-29-qa-036",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «كاتدرائية روسكيلد» المدرج لدى اليونسكو؟",
+   "answer": "الدنمارك",
+   "source": "https://whc.unesco.org/en/list/695/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 695: state party"
+  },
+  {
+   "id": "2026-12-29-qa-037",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «محمية دجا للحيوانات» المدرج لدى اليونسكو؟",
+   "answer": "الكاميرون",
+   "source": "https://whc.unesco.org/en/list/407/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 407: state party"
+  },
+  {
+   "id": "2026-12-29-qa-038",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «قصور أبومي الملكية» المدرج لدى اليونسكو؟",
+   "answer": "بنين",
+   "source": "https://whc.unesco.org/en/list/323/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 323: state party"
+  },
+  {
+   "id": "2026-12-29-qa-039",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «محميات آير وتينيري» المدرج لدى اليونسكو؟",
+   "answer": "النيجر",
+   "source": "https://whc.unesco.org/en/list/573/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 573: state party"
+  },
+  {
+   "id": "2026-12-29-qa-040",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «قصر دروتنينغهولم الملكي» المدرج لدى اليونسكو؟",
+   "answer": "السويد",
+   "source": "https://whc.unesco.org/en/list/559/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 559: state party"
+  },
+  {
+   "id": "2026-12-29-qa-041",
+   "game": "qa",
+   "prompt": "في أي دولة يقع موقع «مدينة باجيرهات التاريخية ومساجدها» المدرج لدى اليونسكو؟",
+   "answer": "بنغلاديش",
+   "source": "https://whc.unesco.org/en/list/321/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 321: state party"
+  },
+  {
+   "id": "2026-12-29-qa-042",
+   "game": "qa",
+   "prompt": "من فاز ببطولة سائقي الفورمولا ١ عام ٢٠٠٧؟",
+   "answer": "كيمي رايكونن",
+   "source": "https://www.formula1.com/en/results/2007/drivers",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Position 1 in the official final standing"
+  },
+  {
+   "id": "2026-12-29-qa-043",
+   "game": "qa",
+   "prompt": "من فاز ببطولة سائقي الفورمولا ١ عام ٢٠٠٩؟",
+   "answer": "جنسون باتون",
+   "source": "https://www.formula1.com/en/results/2009/drivers",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Position 1 in the official final standing"
+  },
+  {
+   "id": "2026-12-29-qa-044",
+   "game": "qa",
+   "prompt": "من فاز ببطولة سائقي الفورمولا ١ عام ٢٠١٣؟",
+   "answer": "سيباستيان فيتل",
+   "source": "https://www.formula1.com/en/results/2013/drivers",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Position 1 in the official final standing"
+  },
+  {
+   "id": "2026-12-29-auction-001",
+   "game": "auction",
+   "prompt": "العناصر الكيميائية التي تكون غازات في درجة حرارة الغرفة",
+   "answer": "هيدروجين|H,هيليوم|He,نيتروجين|N,أكسجين|O,فلور|F,نيون|Ne,كلور|Cl,أرغون|Ar,كريبتون|Kr,زينون|Xe,رادون|Rn",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Boiling point below 293 K in the table: exactly these 11 elements"
+  },
+  {
+   "id": "2026-12-29-auction-002",
+   "game": "auction",
+   "prompt": "عناصر كثافتها ١٥ غم/سم³ أو أكثر (حسب جدول PubChem)",
+   "answer": "أوزميوم|Os,إيريديوم|Ir,بلاتين|Pt,رينيوم|Re,نبتونيوم|Np,بلوتونيوم|Pu,تنجستن|تنغستن|ولفرام|W,ذهب|Au,يورانيوم|U,تانتالوم|Ta,بروتكتينيوم|Pa",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Exactly 11 elements; the next one is Am 13.69"
+  },
+  {
+   "id": "2026-12-29-auction-003",
+   "game": "auction",
+   "prompt": "عناصر تنصهر فوق ٢٥٠٠ كلفن (حسب جدول PubChem)",
+   "answer": "كربون|C,تنجستن|تنغستن|ولفرام|W,رينيوم|Re,أوزميوم|Os,تانتالوم|Ta,موليبدنوم|Mo,نيوبيوم|Nb,إيريديوم|Ir,روثينيوم|Ru,هافنيوم|Hf",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Exactly 10 elements; the next one is Tc 2430 K"
+  },
+  {
+   "id": "2026-12-29-auction-004",
+   "game": "auction",
+   "prompt": "عناصر الدورة الخامسة في الجدول الدوري (العدد الذري ٣٧–٥٤)",
+   "answer": "روبيديوم|Rb,سترونتيوم|Sr,إتريوم|يتريوم|Y,زركونيوم|Zr,نيوبيوم|Nb,موليبدنوم|Mo,تكنيتيوم|تكنيشيوم|Tc,روثينيوم|Ru,روديوم|Rh,بلاديوم|Pd,فضة|Ag,كادميوم|Cd,إنديوم|In,قصدير|Sn,أنتيمون|Sb,تيلوريوم|Te,يود|I,زينون|Xe",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Atomic numbers 37-54"
+  },
+  {
+   "id": "2026-12-29-auction-005",
+   "game": "auction",
+   "prompt": "عناصر الدورة السادسة في الجدول الدوري (العدد الذري ٥٥–٨٦)",
+   "answer": "سيزيوم|Cs,باريوم|Ba,لانثانوم|La,سيريوم|Ce,براسيوديميوم|Pr,نيوديميوم|Nd,بروميثيوم|Pm,ساماريوم|Sm,يوروبيوم|Eu,غادولينيوم|جادولينيوم|Gd,تيربيوم|Tb,ديسبروسيوم|Dy,هولميوم|Ho,إربيوم|Er,ثوليوم|Tm,إيتربيوم|Yb,لوتيتيوم|Lu,هافنيوم|Hf,تانتالوم|Ta,تنجستن|تنغستن|ولفرام|W,رينيوم|Re,أوزميوم|Os,إيريديوم|Ir,بلاتين|Pt,ذهب|Au,زئبق|Hg,ثاليوم|Tl,رصاص|Pb,بزموت|Bi,بولونيوم|Po,أستاتين|At,رادون|Rn",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Atomic numbers 55-86, 32 elements"
+  },
+  {
+   "id": "2026-12-29-auction-006",
+   "game": "auction",
+   "prompt": "المواقع الاثنا عشر الأولى في قائمة التراث العالمي لليونسكو (سُجّلت عام ١٩٧٨)",
+   "answer": "جزر غالاباغوس|غالاباغوس|Galapagos,كيتو|Quito,كاتدرائية آخن|آخن|Aachen,لانس أو ميدوز|L'Anse aux Meadows,ناهاني|Nahanni,جبال سيمين|سيمين|سيمين الوطني|Simien,لاليبيلا|كنائس لاليبيلا|Lalibela,جزيرة غوريه|غوريه|غوري|Goree,ميسا فيردي|Mesa Verde,يلوستون|Yellowstone,كراكوف|Krakow,فيليتشكا|منجم ملح فيليتشكا|Wieliczka",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, date_inscribed = 1978: id_no 1,2,3,4,9,18,24,26,27,28,29,32"
+  },
+  {
+   "id": "2026-12-29-auction-007",
+   "game": "auction",
+   "prompt": "مواقع التراث العالمي المسجّلة حصريًا باسم أستراليا لدى اليونسكو حتى نهاية ٢٠٢٦",
+   "answer": "الحاجز المرجاني العظيم|Great Barrier Reef,كاكادو|Kakadu,بحيرات ويلاندرا|ويلاندرا|Willandra,جزيرة لورد هاو|لورد هاو|Lord Howe,براري تسمانيا|تسمانيا|Tasmanian Wilderness,غابات غوندوانا المطيرة|غوندوانا|Gondwana,أولورو كاتا تجوتا|أولورو|Uluru,المناطق الاستوائية الرطبة في كوينزلاند|كوينزلاند|Wet Tropics,خليج القرش|شارك باي|Shark Bay,كغاري|جزيرة فريزر|Fraser Island,مواقع أحافير الثدييات ريفرسلي وناراكورت|ريفرسلي|ناراكورت|Riversleigh,جزيرتا هيرد وماكدونالد|هيرد وماكدونالد|Heard and McDonald,جزيرة ماكواري|ماكواري|Macquarie,الجبال الزرقاء الكبرى|الجبال الزرقاء|Blue Mountains,بورنولولو|Purnululu,مبنى المعارض الملكي وحدائق كارلتون|حدائق كارلتون|Carlton Gardens,دار أوبرا سيدني|أوبرا سيدني|Sydney Opera House,مواقع المحكومين الأسترالية|مواقع المدانين|Convict Sites,ساحل نينغالو|نينغالو|Ningaloo,بودج بيم|Budj Bim,موروجوغا|Murujuga",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, states_names = [Australia]: 21 records"
+  },
+  {
+   "id": "2026-12-29-auction-008",
+   "game": "auction",
+   "prompt": "مواقع التراث العالمي المسجّلة حصريًا باسم كندا لدى اليونسكو حتى نهاية ٢٠٢٦",
+   "answer": "لانس أو ميدوز|L'Anse aux Meadows,ناهاني|Nahanni,منتزه الديناصورات الإقليمي|منتزه الديناصورات|الديناصورات|Dinosaur Provincial Park,سغانغ غواي|SGang Gwaay,هيد سماشد إن|قفزة الجاموس|Head-Smashed-In,وود بافالو|Wood Buffalo,جبال الروكي الكندية|جبال الروكي|Rocky Mountain Parks,كيبك القديمة|كيبك|Old Quebec|Quebec,غروس مورن|Gros Morne,لونينبورغ|Lunenburg,ميغواشا|Miguasha,قناة ريدو|ريدو|Rideau Canal,جروف جوغينز|جوغينز|Joggins,غراند بري|Grand Pre,ريد باي|Red Bay,ميستيكن بوينت|Mistaken Point,بيماتشيوين آكي|Pimachiowin Aki,رايتنغ أون ستون|الكتابة على الحجر|Writing-on-Stone,أنتيكوستي|Anticosti,تروندك كلوندايك|كلوندايك|Klondike",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, states_names = [Canada]: 20 records (2 shared sites excluded)"
+  },
+  {
+   "id": "2026-12-29-auction-009",
+   "game": "auction",
+   "prompt": "مواقع التراث العالمي المسجّلة حصريًا باسم بيرو لدى اليونسكو حتى نهاية ٢٠٢٦",
+   "answer": "مدينة كوسكو|كوسكو|Cusco|Cuzco,ماتشو بيتشو|Machu Picchu,تشافين|Chavin,هواسكاران|Huascaran,تشان تشان|Chan Chan,منتزه مانو|مانو|Manu,ليما التاريخية|ليما|Lima,ريو أبيسيو|Rio Abiseo,خطوط نازكا|نازكا|Nazca|Nasca,أريكيبا|Arequipa,كارال|كارال سوبي|Caral,تشانكيو|Chankillo",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, states_names = [Peru]: 12 records (shared Qhapaq Nan excluded)"
+  },
+  {
+   "id": "2026-12-29-auction-010",
+   "game": "auction",
+   "prompt": "المنتخبات التي شاركت في كأس العالم للرجال ٢٠١٠ في جنوب أفريقيا",
+   "answer": "جنوب أفريقيا,المكسيك,الأوروغواي|أوروغواي,فرنسا,كوريا الجنوبية,اليونان,الأرجنتين,نيجيريا,إنجلترا,الولايات المتحدة|أمريكا,الجزائر,سلوفينيا,صربيا,غانا,ألمانيا,أستراليا,هولندا,الدنمارك,اليابان,الكاميرون,إيطاليا,الباراغواي|باراغواي,نيوزيلندا,سلوفاكيا,ساحل العاج|كوت ديفوار,البرتغال,البرازيل,كوريا الشمالية,هندوراس,تشيلي|شيلي,إسبانيا,سويسرا",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "All 32 teams of the group stage"
+  },
+  {
+   "id": "2026-12-29-auction-011",
+   "game": "auction",
+   "prompt": "المنتخبات التي شاركت في كأس العالم للرجال ٢٠١٤ في البرازيل",
+   "answer": "البرازيل,كرواتيا,المكسيك,الكاميرون,إسبانيا,هولندا,تشيلي|شيلي,أستراليا,كولومبيا,اليونان,ساحل العاج|كوت ديفوار,اليابان,الأوروغواي|أوروغواي,كوستاريكا,إنجلترا,إيطاليا,سويسرا,الإكوادور,فرنسا,هندوراس,الأرجنتين,البوسنة والهرسك|البوسنة,إيران,نيجيريا,ألمانيا,البرتغال,غانا,الولايات المتحدة|أمريكا,بلجيكا,الجزائر,روسيا,كوريا الجنوبية",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "All 32 teams of the group stage"
+  },
+  {
+   "id": "2026-12-29-auction-012",
+   "game": "auction",
+   "prompt": "المنتخبات التي شاركت في كأس العالم للرجال ٢٠١٨ في روسيا",
+   "answer": "روسيا,السعودية,مصر,الأوروغواي|أوروغواي,المغرب,إيران,البرتغال,إسبانيا,فرنسا,أستراليا,بيرو,الدنمارك,الأرجنتين,آيسلندا,كرواتيا,نيجيريا,كوستاريكا,صربيا,البرازيل,سويسرا,ألمانيا,المكسيك,السويد,كوريا الجنوبية,بلجيكا,بنما,تونس,إنجلترا,كولومبيا,اليابان,بولندا,السنغال",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "All 32 teams of the group stage"
+  },
+  {
+   "id": "2026-12-29-auction-013",
+   "game": "auction",
+   "prompt": "المنتخبات التي شاركت في كأس العالم للرجال ٢٠٢٢ في قطر",
+   "answer": "قطر,الإكوادور,السنغال,هولندا,إنجلترا,إيران,الولايات المتحدة|أمريكا,ويلز,الأرجنتين,السعودية,المكسيك,بولندا,الدنمارك,فرنسا,أستراليا,تونس,ألمانيا,اليابان,إسبانيا,كوستاريكا,المغرب,كرواتيا,بلجيكا,كندا,سويسرا,الكاميرون,البرازيل,صربيا,الأوروغواي|أوروغواي,البرتغال,غانا,كوريا الجنوبية",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "All 32 teams of the group stage"
+  },
+  {
+   "id": "2026-12-29-closest-number-001",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «منتزه يلوستون» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1978 سنة",
+   "source": "https://whc.unesco.org/en/list/28/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 28: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-002",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «القاهرة التاريخية» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1979 سنة",
+   "source": "https://whc.unesco.org/en/list/89/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 89: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-003",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «قصر فرساي وحدائقه» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1979 سنة",
+   "source": "https://whc.unesco.org/en/list/83/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 83: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-004",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «الحاجز المرجاني العظيم» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1981 سنة",
+   "source": "https://whc.unesco.org/en/list/154/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 154: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-005",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «تاج محل» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1983 سنة",
+   "source": "https://whc.unesco.org/en/list/252/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 252: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-006",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «ماتشو بيتشو» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1983 سنة",
+   "source": "https://whc.unesco.org/en/list/274/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 274: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-007",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «مدينة البتراء» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1985 سنة",
+   "source": "https://whc.unesco.org/en/list/326/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 326: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-008",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «المناطق التاريخية في إسطنبول» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1985 سنة",
+   "source": "https://whc.unesco.org/en/list/356/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 356: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-009",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «مدينة صنعاء القديمة» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1986 سنة",
+   "source": "https://whc.unesco.org/en/list/385/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 385: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-010",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «موقع ستونهنج» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1986 سنة",
+   "source": "https://whc.unesco.org/en/list/373/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 373: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-011",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «البندقية وبحيرتها» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1987 سنة",
+   "source": "https://whc.unesco.org/en/list/394/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 394: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-012",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «سور الصين العظيم» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1987 سنة",
+   "source": "https://whc.unesco.org/en/list/438/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 438: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-013",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «أكروبوليس أثينا» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1987 سنة",
+   "source": "https://whc.unesco.org/en/list/404/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 404: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-014",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «منتزه كليمنجارو» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1987 سنة",
+   "source": "https://whc.unesco.org/en/list/403/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 403: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-015",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «مدينة تمبكتو» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1988 سنة",
+   "source": "https://whc.unesco.org/en/list/119/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 119: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-016",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «معبد بوروبودور» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1991 سنة",
+   "source": "https://whc.unesco.org/en/list/592/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 592: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-017",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «موقع أنغكور» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1992 سنة",
+   "source": "https://whc.unesco.org/en/list/668/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 668: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-018",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «قلعة هيميجي اليابانية» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1993 سنة",
+   "source": "https://whc.unesco.org/en/list/661/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 661: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-019",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «خليج ها لونغ» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1994 سنة",
+   "source": "https://whc.unesco.org/en/list/672/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 672: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-020",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «كاتدرائية كولونيا» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "1996 سنة",
+   "source": "https://whc.unesco.org/en/list/292/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 292: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-021",
+   "game": "closest-number",
+   "prompt": "في أي سنة سُجّل موقع «دار أوبرا سيدني» في قائمة التراث العالمي لليونسكو؟",
+   "answer": "2007 سنة",
+   "source": "https://whc.unesco.org/en/list/166/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 166: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-closest-number-022",
+   "game": "closest-number",
+   "prompt": "في أي سنة بدأ بناء كاتدرائية كولونيا الألمانية؟",
+   "answer": "1248 سنة",
+   "source": "https://whc.unesco.org/en/list/292/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 292"
+  },
+  {
+   "id": "2026-12-29-closest-number-023",
+   "game": "closest-number",
+   "prompt": "في أي سنة اكتمل بناء كاتدرائية كولونيا الألمانية؟",
+   "answer": "1880 سنة",
+   "source": "https://whc.unesco.org/en/list/292/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 292"
+  },
+  {
+   "id": "2026-12-29-closest-number-024",
+   "game": "closest-number",
+   "prompt": "في أي سنة أُنشئ منتزه يلوستون الوطني الأمريكي؟",
+   "answer": "1872 سنة",
+   "source": "https://whc.unesco.org/en/list/28/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 28"
+  },
+  {
+   "id": "2026-12-29-closest-number-025",
+   "game": "closest-number",
+   "prompt": "في أي سنة زار تشارلز داروين جزر غالاباغوس؟",
+   "answer": "1835 سنة",
+   "source": "https://whc.unesco.org/en/list/1/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 1"
+  },
+  {
+   "id": "2026-12-29-closest-number-026",
+   "game": "closest-number",
+   "prompt": "في أي سنة اكتُشف موقع ضريح الإمبراطور الصيني الأول وجيش الطين؟",
+   "answer": "1974 سنة",
+   "source": "https://whc.unesco.org/en/list/441/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 441"
+  },
+  {
+   "id": "2026-12-29-closest-number-027",
+   "game": "closest-number",
+   "prompt": "كم مبنى يضم مجمع قلعة هيميجي اليابانية حسب اليونسكو؟",
+   "answer": "83 مبنى",
+   "source": "https://whc.unesco.org/en/list/661/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 661"
+  },
+  {
+   "id": "2026-12-29-closest-number-028",
+   "game": "closest-number",
+   "prompt": "كم جزيرة وجُزيرة يضم موقع خليج ها لونغ وأرخبيل كات با حسب اليونسكو؟",
+   "answer": "1133 جزيرة",
+   "source": "https://whc.unesco.org/en/list/672/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 672"
+  },
+  {
+   "id": "2026-12-29-closest-number-029",
+   "game": "closest-number",
+   "prompt": "كم ستوبا مفرّغة في كل منها تمثال بوذا تحيط بمنصات معبد بوروبودور؟",
+   "answer": "72 ستوبا",
+   "source": "https://whc.unesco.org/en/list/592/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 592"
+  },
+  {
+   "id": "2026-12-29-closest-number-030",
+   "game": "closest-number",
+   "prompt": "كم مترًا ترتفع ماتشو بيتشو عن سطح البحر حسب اليونسكو؟",
+   "answer": "2430 متر",
+   "source": "https://whc.unesco.org/en/list/274/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 274"
+  },
+  {
+   "id": "2026-12-29-closest-number-031",
+   "game": "closest-number",
+   "prompt": "كم نوعًا من الأسماك يعيش في الحاجز المرجاني العظيم تقريبًا حسب اليونسكو؟",
+   "answer": "1500 نوع",
+   "source": "https://whc.unesco.org/en/list/154/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 154"
+  },
+  {
+   "id": "2026-12-29-closest-number-032",
+   "game": "closest-number",
+   "prompt": "كم نوعًا من المرجان في الحاجز المرجاني العظيم تقريبًا حسب اليونسكو؟",
+   "answer": "400 نوع",
+   "source": "https://whc.unesco.org/en/list/154/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 154"
+  },
+  {
+   "id": "2026-12-29-closest-number-033",
+   "game": "closest-number",
+   "prompt": "كم كيلومترًا مربعًا تبلغ مساحة منتزه أنغكور الأثري تقريبًا حسب اليونسكو؟",
+   "answer": "400 كم²",
+   "source": "https://whc.unesco.org/en/list/668/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 668"
+  },
+  {
+   "id": "2026-12-29-closest-number-034",
+   "game": "closest-number",
+   "prompt": "كم كيلومترًا مربعًا تبلغ مساحة منتزه يلوستون تقريبًا حسب اليونسكو؟",
+   "answer": "9000 كم²",
+   "source": "https://whc.unesco.org/en/list/28/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 28"
+  },
+  {
+   "id": "2026-12-29-closest-number-035",
+   "game": "closest-number",
+   "prompt": "كم نقطة جمع كيمي رايكونن في الترتيب النهائي لبطولة سائقي فورمولا ١ سنة ٢٠٠٧؟",
+   "answer": "110 نقطة",
+   "source": "https://www.formula1.com/en/results/2007/drivers",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Points of position 1"
+  },
+  {
+   "id": "2026-12-29-closest-number-036",
+   "game": "closest-number",
+   "prompt": "كم نقطة جمع جنسون باتون في الترتيب النهائي لبطولة سائقي فورمولا ١ سنة ٢٠٠٩؟",
+   "answer": "95 نقطة",
+   "source": "https://www.formula1.com/en/results/2009/drivers",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Points of position 1"
+  },
+  {
+   "id": "2026-12-29-closest-number-037",
+   "game": "closest-number",
+   "prompt": "كم نقطة جمع سيباستيان فيتل في الترتيب النهائي لبطولة سائقي فورمولا ١ سنة ٢٠١١؟",
+   "answer": "392 نقطة",
+   "source": "https://www.formula1.com/en/results/2011/drivers",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Points of position 1"
+  },
+  {
+   "id": "2026-12-29-closest-number-038",
+   "game": "closest-number",
+   "prompt": "كم نقطة جمع سيباستيان فيتل في الترتيب النهائي لبطولة سائقي فورمولا ١ سنة ٢٠١٣؟",
+   "answer": "397 نقطة",
+   "source": "https://www.formula1.com/en/results/2013/drivers",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Points of position 1"
+  },
+  {
+   "id": "2026-12-29-closest-number-039",
+   "game": "closest-number",
+   "prompt": "كم نقطة جمع لويس هاميلتون في الترتيب النهائي لبطولة سائقي فورمولا ١ سنة ٢٠١٧؟",
+   "answer": "363 نقطة",
+   "source": "https://www.formula1.com/en/results/2017/drivers",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Points of position 1"
+  },
+  {
+   "id": "2026-12-29-closest-number-040",
+   "game": "closest-number",
+   "prompt": "كم نقطة جمع لويس هاميلتون في الترتيب النهائي لبطولة سائقي فورمولا ١ سنة ٢٠١٨؟",
+   "answer": "408 نقطة",
+   "source": "https://www.formula1.com/en/results/2018/drivers",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Points of position 1"
+  },
+  {
+   "id": "2026-12-29-closest-number-041",
+   "game": "closest-number",
+   "prompt": "كم نقطة جمع فريق مرسيدس في الترتيب النهائي لبطولة صانعي فورمولا ١ سنة ٢٠١٩؟",
+   "answer": "739 نقطة",
+   "source": "https://www.formula1.com/en/results/2019/team",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Points of position 1"
+  },
+  {
+   "id": "2026-12-29-closest-number-042",
+   "game": "closest-number",
+   "prompt": "كم نقطة جمع فريق مرسيدس في الترتيب النهائي لبطولة صانعي فورمولا ١ سنة ٢٠٢٠؟",
+   "answer": "573 نقطة",
+   "source": "https://www.formula1.com/en/results/2020/team",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Points of position 1"
+  },
+  {
+   "id": "2026-12-29-closest-number-043",
+   "game": "closest-number",
+   "prompt": "كم نقطة جمع فريق ريد بول في الترتيب النهائي لبطولة صانعي فورمولا ١ سنة ٢٠٢٢؟",
+   "answer": "759 نقطة",
+   "source": "https://www.formula1.com/en/results/2022/team",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Points of position 1"
+  },
+  {
+   "id": "2026-12-29-closest-number-044",
+   "game": "closest-number",
+   "prompt": "كم درجة غليان النيتروجين بالكلفن؟",
+   "answer": "77.36 كلفن",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem periodic table value, rounded to two decimals"
+  },
+  {
+   "id": "2026-12-29-closest-number-045",
+   "game": "closest-number",
+   "prompt": "كم درجة غليان الهيليوم بالكلفن؟",
+   "answer": "4.22 كلفن",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem periodic table value, rounded to two decimals"
+  },
+  {
+   "id": "2026-12-29-closest-number-046",
+   "game": "closest-number",
+   "prompt": "كم درجة غليان الأكسجين بالكلفن؟",
+   "answer": "90.2 كلفن",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem periodic table value, rounded to two decimals"
+  },
+  {
+   "id": "2026-12-29-closest-number-047",
+   "game": "closest-number",
+   "prompt": "كم درجة انصهار الذهب بالكلفن؟",
+   "answer": "1337.33 كلفن",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem periodic table value, rounded to two decimals"
+  },
+  {
+   "id": "2026-12-29-closest-number-048",
+   "game": "closest-number",
+   "prompt": "كم درجة انصهار الحديد بالكلفن؟",
+   "answer": "1811 كلفن",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem periodic table value, rounded to two decimals"
+  },
+  {
+   "id": "2026-12-29-closest-number-049",
+   "game": "closest-number",
+   "prompt": "كم درجة انصهار التنجستن بالكلفن؟",
+   "answer": "3695 كلفن",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem periodic table value, rounded to two decimals"
+  },
+  {
+   "id": "2026-12-29-closest-number-050",
+   "game": "closest-number",
+   "prompt": "كم كثافة الذهب بالغرام لكل سنتيمتر مكعب؟",
+   "answer": "19.28 غم/سم³",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem periodic table value, rounded to two decimals"
+  },
+  {
+   "id": "2026-12-29-closest-number-051",
+   "game": "closest-number",
+   "prompt": "كم كثافة الزئبق بالغرام لكل سنتيمتر مكعب؟",
+   "answer": "13.53 غم/سم³",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem periodic table value, rounded to two decimals"
+  },
+  {
+   "id": "2026-12-29-closest-number-052",
+   "game": "closest-number",
+   "prompt": "كم كثافة الرصاص بالغرام لكل سنتيمتر مكعب؟",
+   "answer": "11.34 غم/سم³",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem periodic table value, rounded to two decimals"
+  },
+  {
+   "id": "2026-12-29-closest-number-053",
+   "game": "closest-number",
+   "prompt": "كم هدفًا سُجّل في مجموع مباريات كأس العالم روسيا ٢٠١٨ دون ركلات الترجيح؟",
+   "answer": "169 هدف",
+   "source": "https://raw.githubusercontent.com/openfootball/worldcup.json/master/2018/worldcup.json",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Sum over 64 matches including extra time"
+  },
+  {
+   "id": "2026-12-29-who-am-i-001",
+   "game": "who-am-i",
+   "prompt": "أنا ١٩ جزيرة ومحمية بحرية تحيط بها / أقع عند ملتقى ثلاثة تيارات محيطية / تبعد عني قارة أمريكا الجنوبية نحو ألف كيلومتر / زارني داروين عام ١٨٣٥ وألهمته حيواناتي / أتبع الإكوادور وأشتهر بالسلاحف العملاقة",
+   "answer": "جزر غالاباغوس",
+   "source": "https://whc.unesco.org/en/list/1/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 1"
+  },
+  {
+   "id": "2026-12-29-who-am-i-002",
+   "game": "who-am-i",
+   "prompt": "أُنشئت عام ١٨٧٢ / تمتد أرضي على نحو ٩ آلاف كيلومتر مربع / عندي نصف الظواهر الحرارية الأرضية المعروفة في العالم / فيّ أكثر من ٣٠٠ نافورة ماء حار / معظم مساحتي في ولاية وايومنغ الأمريكية",
+   "answer": "منتزه يلوستون (يلوستون)",
+   "source": "https://whc.unesco.org/en/list/28/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 28"
+  },
+  {
+   "id": "2026-12-29-who-am-i-003",
+   "game": "who-am-i",
+   "prompt": "صخوري تحكي نحو ملياري سنة من تاريخ الأرض / عمقي يقارب ١٥٠٠ متر / نحتني نهر كولورادو / أقع في ولاية أريزونا / أشهر وادٍ ضخم في الولايات المتحدة",
+   "answer": "غراند كانيون (الأخدود العظيم)",
+   "source": "https://whc.unesco.org/en/list/75/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 75"
+  },
+  {
+   "id": "2026-12-29-who-am-i-004",
+   "game": "who-am-i",
+   "prompt": "بُنيت بين القرنين الحادي عشر والسادس عشر / تحيط بي رمال يغطيها المد / أقع بين نورماندي وبريتاني / فوقي دير قوطي على جزيرة صخرية / أنا من أشهر معالم فرنسا الساحلية",
+   "answer": "مونت سان ميشيل",
+   "source": "https://whc.unesco.org/en/list/80/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 80"
+  },
+  {
+   "id": "2026-12-29-who-am-i-005",
+   "game": "who-am-i",
+   "prompt": "كنت نموذجًا للمقرات الملكية في أوروبا أكثر من قرن / عمل عليّ أجيال من المعماريين والنحاتين ومنسقي الحدائق / سكنني ملوك من لويس الرابع عشر إلى لويس السادس عشر / حدائقي من أشهر الحدائق الملكية / أنا قصر فرنسي قرب باريس",
+   "answer": "قصر فرساي (فرساي)",
+   "source": "https://whc.unesco.org/en/list/83/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 83"
+  },
+  {
+   "id": "2026-12-29-who-am-i-006",
+   "game": "who-am-i",
+   "prompt": "كنت مركزًا علميًا وروحيًا في القرنين الخامس عشر والسادس عشر / يهددني زحف الصحراء / فيّ ثلاثة مساجد كبرى منها سيدي يحيى / اشتهرت بجامعة سانكوري / أنا مدينة تاريخية في مالي",
+   "answer": "تمبكتو",
+   "source": "https://whc.unesco.org/en/list/119/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 119"
+  },
+  {
+   "id": "2026-12-29-who-am-i-007",
+   "game": "who-am-i",
+   "prompt": "يعيش عندي حيوان الأطوم والسلاحف الخضراء الكبيرة / فيّ نحو ٤٠٠ نوع من المرجان / يسبح فيّ نحو ١٥٠٠ نوع من الأسماك / أنا أكبر تجمع للشعاب في العالم / أقع قبالة الساحل الشمالي الشرقي لأستراليا",
+   "answer": "الحاجز المرجاني العظيم",
+   "source": "https://whc.unesco.org/en/list/154/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 154"
+  },
+  {
+   "id": "2026-12-29-who-am-i-008",
+   "game": "who-am-i",
+   "prompt": "مساحتي نحو مليون ونصف المليون هكتار / أرضي سهول سافانا واسعة / أشهد هجرة سنوية نحو مصادر الماء / تعبرني قطعان النو والغزلان والحمير الوحشية / أنا منتزه وطني في تنزانيا",
+   "answer": "منتزه سيرينغيتي (سيرينغيتي)",
+   "source": "https://whc.unesco.org/en/list/156/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 156"
+  },
+  {
+   "id": "2026-12-29-who-am-i-009",
+   "game": "who-am-i",
+   "prompt": "أقع وسط غابة جبلية استوائية / ارتفاعي ٢٤٣٠ مترًا فوق سطح البحر / جدراني ومصاطبي كأنها منحوتة في الصخر / بنتني حضارة الإنكا / أشهر موقع أثري في بيرو",
+   "answer": "ماتشو بيتشو",
+   "source": "https://whc.unesco.org/en/list/274/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 274"
+  },
+  {
+   "id": "2026-12-29-who-am-i-010",
+   "game": "who-am-i",
+   "prompt": "بدأ بنائي عام ١٢٤٨ / لم أكتمل إلا عام ١٨٨٠ / التزم بُناتي بالمخطط الأصلي / أنا تحفة من العمارة القوطية / أقع في مدينة ألمانية على نهر الراين",
+   "answer": "كاتدرائية كولونيا",
+   "source": "https://whc.unesco.org/en/list/292/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 292"
+  },
+  {
+   "id": "2026-12-29-who-am-i-011",
+   "game": "who-am-i",
+   "prompt": "أقع في مقاطعة ويلتشير / حولي مواقع من العصر الحجري الحديث / ما زالت دلالتي الفلكية محل دراسة / أنا دائرة من الأحجار الضخمة الواقفة / من أشهر آثار ما قبل التاريخ في إنجلترا",
+   "answer": "ستونهنج",
+   "source": "https://whc.unesco.org/en/list/373/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 373"
+  },
+  {
+   "id": "2026-12-29-who-am-i-012",
+   "game": "who-am-i",
+   "prompt": "أنا واحد من أربعة معالم في ساحة واحدة / بجواري كاتدرائية ومعمودية ومقبرة / أنا برج أجراس من العصور الوسطى / أقع في إيطاليا / اشتهرت بأني غير مستقيم",
+   "answer": "برج بيزا المائل (برج بيزا)",
+   "source": "https://whc.unesco.org/en/list/395/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 395"
+  },
+  {
+   "id": "2026-12-29-who-am-i-013",
+   "game": "who-am-i",
+   "prompt": "أنا كتلة بركانية وسط السهول / تحيط بي غابة جبلية / تعيش حولي ثدييات مهددة بالانقراض / ارتفاعي ٥٨٩٥ مترًا / أنا أعلى قمة في أفريقيا",
+   "answer": "جبل كليمنجارو (كليمنجارو)",
+   "source": "https://whc.unesco.org/en/list/403/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 403"
+  },
+  {
+   "id": "2026-12-29-who-am-i-014",
+   "game": "who-am-i",
+   "prompt": "بُنيت أشهر معالمي في القرن الخامس قبل الميلاد / ارتبط مشروعي بالقائد بريكليس / أشرف على أعمالي النحات فيدياس / عليّ معبد البارثينون / أنا التل الأشهر في أثينا",
+   "answer": "الأكروبوليس (أكروبوليس أثينا)",
+   "source": "https://whc.unesco.org/en/list/404/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 404"
+  },
+  {
+   "id": "2026-12-29-who-am-i-015",
+   "game": "who-am-i",
+   "prompt": "اكتُشف موقعي عام ١٩٧٤ / لا يتشابه أفرادي في الملامح / معي خيول وعربات وأسلحة / أحرس ضريح أول إمبراطور للصين / أنا آلاف الجنود المصنوعين من الفخار",
+   "answer": "جيش الطين (جيش التيراكوتا)",
+   "source": "https://whc.unesco.org/en/list/441/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 441"
+  },
+  {
+   "id": "2026-12-29-who-am-i-016",
+   "game": "who-am-i",
+   "prompt": "يمتد تاريخي نحو ألف سنة / فيّ مرصد دائري اسمه الكاراكول / يمتزج فيّ طراز المايا بالتولتيك / فيّ هرم يسمى الكاستيو / أنا مدينة أثرية في شبه جزيرة يوكاتان بالمكسيك",
+   "answer": "تشيتشن إيتزا",
+   "source": "https://whc.unesco.org/en/list/483/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 483"
+  },
+  {
+   "id": "2026-12-29-who-am-i-017",
+   "game": "who-am-i",
+   "prompt": "رُممت في السبعينيات بمساعدة اليونسكو / فيّ ٧٢ ستوبا مفرّغة / بُنيت في القرنين الثامن والتاسع / أتكون من مصاطب مربعة تعلوها منصات دائرية / أنا معبد بوذي شهير في جزيرة جاوة",
+   "answer": "معبد بوروبودور (بوروبودور)",
+   "source": "https://whc.unesco.org/en/list/592/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 592"
+  },
+  {
+   "id": "2026-12-29-who-am-i-018",
+   "game": "who-am-i",
+   "prompt": "أتكون من ٨٣ مبنى / بُنيت من الخشب بجدران ترابية مطلية بالأبيض / أعود إلى أوائل القرن السابع عشر / نظامي الدفاعي متقدم على عصره / أنا من أجمل القلاع اليابانية الباقية",
+   "answer": "قلعة هيميجي (هيميجي)",
+   "source": "https://whc.unesco.org/en/list/661/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 661"
+  },
+  {
+   "id": "2026-12-29-who-am-i-019",
+   "game": "who-am-i",
+   "prompt": "أقع ضمن منتزه أثري مساحته نحو ٤٠٠ كيلومتر مربع / كانت منطقتي مقر عواصم إمبراطورية قديمة / بناني الخمير / قريب مني معبد بايون / أنا أشهر معبد في كمبوديا",
+   "answer": "أنغكور وات (أنغكور)",
+   "source": "https://whc.unesco.org/en/list/668/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 668"
+  },
+  {
+   "id": "2026-12-29-who-am-i-020",
+   "game": "who-am-i",
+   "prompt": "أشتهر بأبراج من الحجر الجيري غمرها البحر / يضم موقعي أكثر من ١١٠٠ جزيرة وجُزيرة / أقع في جنوب شرق آسيا / يشاركني الموقع أرخبيل كات با / أنا أشهر خليج في فيتنام",
+   "answer": "خليج ها لونغ (ها لونغ)",
+   "source": "https://whc.unesco.org/en/list/672/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 672"
+  },
+  {
+   "id": "2026-12-29-who-am-i-021",
+   "game": "who-am-i",
+   "prompt": "ازدهرت عمارتي في القرنين الأول والثاني للميلاد / يمتزج فيّ الطراز اليوناني الروماني بالتأثير الفارسي / كنت واحة على طريق القوافل / أقع شمال شرق دمشق / أنا مدينة أثرية في البادية السورية",
+   "answer": "مدينة تدمر (تدمر)",
+   "source": "https://whc.unesco.org/en/list/23/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO short description, id_no 23"
+  },
+  {
+   "id": "2026-12-29-scramble-001",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها طشقند",
+   "answer": "أوزبكستان",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-002",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها دوشنبه",
+   "answer": "طاجيكستان",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-003",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها عشق آباد",
+   "answer": "تركمانستان",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-004",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها بيشكيك",
+   "answer": "قرغيزستان",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-005",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها إسلام آباد",
+   "answer": "باكستان",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-006",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها نيودلهي",
+   "answer": "الهند",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-007",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها دكا",
+   "answer": "بنغلاديش",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-008",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها بانكوك",
+   "answer": "تايلاند",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-009",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها يريفان",
+   "answer": "أرمينيا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-010",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها فيينتيان",
+   "answer": "لاوس",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-011",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها نايبيداو",
+   "answer": "ميانمار",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-012",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها ماليه",
+   "answer": "المالديف",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-013",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها تيمفو",
+   "answer": "بوتان",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-014",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها طهران",
+   "answer": "إيران",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-015",
+   "game": "scramble",
+   "prompt": "دولة آسيوية / عاصمتها كابل",
+   "answer": "أفغانستان",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-016",
+   "game": "scramble",
+   "prompt": "دولة عربية / عاصمتها بيروت",
+   "answer": "لبنان",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-017",
+   "game": "scramble",
+   "prompt": "دولة عربية / عاصمتها دمشق",
+   "answer": "سوريا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-018",
+   "game": "scramble",
+   "prompt": "دولة عربية / عاصمتها بغداد",
+   "answer": "العراق",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-019",
+   "game": "scramble",
+   "prompt": "دولة عربية / عاصمتها الدوحة",
+   "answer": "قطر",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-020",
+   "game": "scramble",
+   "prompt": "دولة عربية / عاصمتها المنامة",
+   "answer": "البحرين",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-021",
+   "game": "scramble",
+   "prompt": "دولة عربية / عاصمتها الخرطوم",
+   "answer": "السودان",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-022",
+   "game": "scramble",
+   "prompt": "دولة عربية / عاصمتها مقديشو",
+   "answer": "الصومال",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-023",
+   "game": "scramble",
+   "prompt": "دولة أفريقية / عاصمتها لواندا",
+   "answer": "أنغولا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-024",
+   "game": "scramble",
+   "prompt": "دولة أفريقية / عاصمتها كمبالا",
+   "answer": "أوغندا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-025",
+   "game": "scramble",
+   "prompt": "دولة أفريقية / عاصمتها كيغالي",
+   "answer": "رواندا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-026",
+   "game": "scramble",
+   "prompt": "دولة أفريقية / عاصمتها باماكو",
+   "answer": "مالي",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-027",
+   "game": "scramble",
+   "prompt": "دولة أفريقية / عاصمتها نيامي",
+   "answer": "النيجر",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-028",
+   "game": "scramble",
+   "prompt": "دولة أفريقية / عاصمتها نجامينا",
+   "answer": "تشاد",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-029",
+   "game": "scramble",
+   "prompt": "دولة أفريقية / عاصمتها لومي",
+   "answer": "توغو",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-030",
+   "game": "scramble",
+   "prompt": "دولة أفريقية / عاصمتها دودوما",
+   "answer": "تنزانيا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-031",
+   "game": "scramble",
+   "prompt": "دولة أفريقية / عاصمتها فريتاون",
+   "answer": "سيراليون",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-032",
+   "game": "scramble",
+   "prompt": "دولة في أمريكا الجنوبية / عاصمتها ليما",
+   "answer": "بيرو",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-033",
+   "game": "scramble",
+   "prompt": "دولة في أمريكا الجنوبية / عاصمتها سانتياغو",
+   "answer": "تشيلي",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-034",
+   "game": "scramble",
+   "prompt": "دولة في أمريكا الجنوبية / عاصمتها بوغوتا",
+   "answer": "كولومبيا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-035",
+   "game": "scramble",
+   "prompt": "دولة في أمريكا الجنوبية / عاصمتها كيتو",
+   "answer": "الإكوادور",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-036",
+   "game": "scramble",
+   "prompt": "دولة في أمريكا الجنوبية / عاصمتها أسونسيون",
+   "answer": "باراغواي",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-037",
+   "game": "scramble",
+   "prompt": "دولة في أمريكا الجنوبية / عاصمتها كاراكاس",
+   "answer": "فنزويلا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-038",
+   "game": "scramble",
+   "prompt": "دولة في أمريكا الشمالية / عاصمتها هافانا",
+   "answer": "كوبا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-039",
+   "game": "scramble",
+   "prompt": "دولة في أمريكا الشمالية / عاصمتها سان خوسيه",
+   "answer": "كوستاريكا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-040",
+   "game": "scramble",
+   "prompt": "دولة في أمريكا الشمالية / عاصمتها كينغستون",
+   "answer": "جامايكا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-041",
+   "game": "scramble",
+   "prompt": "دولة في أمريكا الشمالية / عاصمتها بورت أو برنس",
+   "answer": "هايتي",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-042",
+   "game": "scramble",
+   "prompt": "دولة في أمريكا الشمالية / عاصمتها تيغوسيغالبا",
+   "answer": "هندوراس",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-043",
+   "game": "scramble",
+   "prompt": "دولة في أمريكا الشمالية / عاصمتها ماناغوا",
+   "answer": "نيكاراغوا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-044",
+   "game": "scramble",
+   "prompt": "دولة أوروبية / عاصمتها كوبنهاغن",
+   "answer": "الدنمارك",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-045",
+   "game": "scramble",
+   "prompt": "دولة أوروبية / عاصمتها أمستردام",
+   "answer": "هولندا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-046",
+   "game": "scramble",
+   "prompt": "دولة أوروبية / عاصمتها ليوبليانا",
+   "answer": "سلوفينيا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-047",
+   "game": "scramble",
+   "prompt": "دولة أوروبية / عاصمتها تيرانا",
+   "answer": "ألبانيا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-048",
+   "game": "scramble",
+   "prompt": "دولة أوروبية / عاصمتها فاليتا",
+   "answer": "مالطا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-049",
+   "game": "scramble",
+   "prompt": "دولة في أوقيانوسيا / عاصمتها ويلينغتون",
+   "answer": "نيوزيلندا",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-scramble-050",
+   "game": "scramble",
+   "prompt": "دولة في أوقيانوسيا / عاصمتها سوفا",
+   "answer": "فيجي",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata: sovereign state (P31 Q3624078), capital P36, continent P30"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-001",
+   "game": "who-is-the-player",
+   "prompt": "نادي ساوثهامبتون > بلاكبيرن روفرز > نيوكاسل يونايتد",
+   "answer": "آلان شيرر",
+   "source": "https://www.wikidata.org/wiki/Q483583",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-002",
+   "game": "who-is-the-player",
+   "prompt": "نادي بادوفا > يوفنتوس > نادي سيدني",
+   "answer": "أليساندرو ديل بييرو",
+   "source": "https://www.wikidata.org/wiki/Q624",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-003",
+   "game": "who-is-the-player",
+   "prompt": "أياكس أمستردام > نادي إنتر ميلان > نادي آرسنال",
+   "answer": "دينيس بيركامب",
+   "source": "https://www.wikidata.org/wiki/Q185389",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-004",
+   "game": "who-is-the-player",
+   "prompt": "نادي أوكسير > نادي مارتيغ > نادي مونبلييه > نادي نيم > مانشستر يونايتد",
+   "answer": "إريك كانتونا",
+   "source": "https://www.wikidata.org/wiki/Q170328",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-005",
+   "game": "who-is-the-player",
+   "prompt": "نادي موناكو > باريس سان جيرمان > إيه سي ميلان",
+   "answer": "جورج ويا",
+   "source": "https://www.wikidata.org/wiki/Q173139",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-006",
+   "game": "who-is-the-player",
+   "prompt": "آينتراخت فرانكفورت > نادي فنار باغجه > باريس سان جيرمان > بولتون واندررز > نادي قطر > هال سيتي",
+   "answer": "جاي جاي أوكوتشا",
+   "source": "https://www.wikidata.org/wiki/Q605817",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-007",
+   "game": "who-is-the-player",
+   "prompt": "سبورتينغ لشبونة > نادي برشلونة > ريال مدريد > نادي إنتر ميلان",
+   "answer": "لويس فيغو",
+   "source": "https://www.wikidata.org/wiki/Q483145",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-008",
+   "game": "who-is-the-player",
+   "prompt": "غو أهيد إيغلز > فيليم الثاني > أياكس أمستردام > نادي آرسنال > نادي برشلونة",
+   "answer": "مارك أوفرمارس",
+   "source": "https://www.wikidata.org/wiki/Q219248",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-009",
+   "game": "who-is-the-player",
+   "prompt": "أياكس أمستردام > نادي إنتر ميلان > نادي آرسنال > وست بروميتش ألبيون > نادي بورتسموث",
+   "answer": "نوانكو كانو",
+   "source": "https://www.wikidata.org/wiki/Q599675",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-010",
+   "game": "who-is-the-player",
+   "prompt": "نادي كان > إيه سي ميلان > نادي آرسنال > يوفنتوس > نادي إنتر ميلان > مانشستر سيتي",
+   "answer": "باتريك فييرا",
+   "source": "https://www.wikidata.org/wiki/Q46347",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-011",
+   "game": "who-is-the-player",
+   "prompt": "نادي ليفربول > لوس أنجلوس غلاكسي",
+   "answer": "ستيفن جيرارد",
+   "source": "https://www.wikidata.org/wiki/Q459830",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-012",
+   "game": "who-is-the-player",
+   "prompt": "أياكس أمستردام > يوفنتوس > نادي فولهام > مانشستر يونايتد",
+   "answer": "إدوين فان دير سار",
+   "source": "https://www.wikidata.org/wiki/Q482955",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-013",
+   "game": "who-is-the-player",
+   "prompt": "نادي موناكو > نادي آرسنال > نادي برشلونة > نادي تشيلسي",
+   "answer": "إيمانويل بيتي",
+   "source": "https://www.wikidata.org/wiki/Q269883",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-014",
+   "game": "who-is-the-player",
+   "prompt": "ريال بلد الوليد > ريال مدريد > نادي الريان > بولتون واندررز",
+   "answer": "فيرناندو هييرو",
+   "source": "https://www.wikidata.org/wiki/Q205499",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-015",
+   "game": "who-is-the-player",
+   "prompt": "ليستر سيتي > نادي إيفرتون > نادي برشلونة > توتنهام هوتسبير > ناغويا غرامبوس",
+   "answer": "غاري لينيكر",
+   "source": "https://www.wikidata.org/wiki/Q47778",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-016",
+   "game": "who-is-the-player",
+   "prompt": "نادي كريمونيزي > نادي سامبدوريا > يوفنتوس > نادي تشيلسي",
+   "answer": "جيانلوكا فيالي",
+   "source": "https://www.wikidata.org/wiki/Q239688",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-017",
+   "game": "who-is-the-player",
+   "prompt": "سيسكا صوفيا > نادي برشلونة > نادي بارما > نادي برشلونة > شيكاغو فاير > دي.سي. يونايتد",
+   "answer": "خريستو ستويتشكوف",
+   "source": "https://www.wikidata.org/wiki/Q187125",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-018",
+   "game": "who-is-the-player",
+   "prompt": "فليتوود تاون > ليستر سيتي > نادي كريمونيزي",
+   "answer": "جيمي فاردي",
+   "source": "https://www.wikidata.org/wiki/Q6147586",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-019",
+   "game": "who-is-the-player",
+   "prompt": "شتوتغارتر كيكرز > نادي شتوتغارت > نادي إنتر ميلان > نادي موناكو > توتنهام هوتسبير > بايرن ميونخ > نادي سامبدوريا > توتنهام هوتسبير",
+   "answer": "يورغن كلينسمان",
+   "source": "https://www.wikidata.org/wiki/Q57079",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-020",
+   "game": "who-is-the-player",
+   "prompt": "أولمبيك مرسيليا > إيه سي ميلان > نادي تشيلسي > نادي الغرافة > نادي قطر",
+   "answer": "مارسيل دوسايي",
+   "source": "https://www.wikidata.org/wiki/Q193625",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-021",
+   "game": "who-is-the-player",
+   "prompt": "نادي بروندبي > نادي لاتسيو > يوفنتوس > نادي برشلونة > ريال مدريد > فيسيل كوبه > أياكس أمستردام",
+   "answer": "مايكل لاودروب",
+   "source": "https://www.wikidata.org/wiki/Q188720",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-022",
+   "game": "who-is-the-player",
+   "prompt": "نادي بالميراس > نادي إنتر ميلان > ريال مدريد > نادي فنار باغجه",
+   "answer": "روبرتو كارلوس",
+   "source": "https://www.wikidata.org/wiki/Q429039",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-023",
+   "game": "who-is-the-player",
+   "prompt": "نادي هفيدوفر > نادي بروندبي > مانشستر يونايتد > سبورتينغ لشبونة > أستون فيلا > مانشستر سيتي",
+   "answer": "بيتر شمايكل",
+   "source": "https://www.wikidata.org/wiki/Q182314",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-024",
+   "game": "who-is-the-player",
+   "prompt": "أياكس أمستردام > إيه سي ميلان",
+   "answer": "ماركو فان باستن",
+   "source": "https://www.wikidata.org/wiki/Q483629",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-025",
+   "game": "who-is-the-player",
+   "prompt": "نادي هارلم > فاينورد > بي إس في آيندهوفن > إيه سي ميلان > نادي سامبدوريا > نادي تشيلسي",
+   "answer": "رود خوليت",
+   "source": "https://www.wikidata.org/wiki/Q173972",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-026",
+   "game": "who-is-the-player",
+   "prompt": "أياكس أمستردام > ريال سرقسطة > إيه سي ميلان > أياكس أمستردام",
+   "answer": "فرانك ريكارد",
+   "source": "https://www.wikidata.org/wiki/Q169098",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-027",
+   "game": "who-is-the-player",
+   "prompt": "نادي غرونينغن > أياكس أمستردام > بي إس في آيندهوفن > نادي برشلونة > فاينورد",
+   "answer": "رونالد كومان",
+   "source": "https://www.wikidata.org/wiki/Q192635",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-028",
+   "game": "who-is-the-player",
+   "prompt": "كوب رامبلرز > نوتينغهام فورست > مانشستر يونايتد > نادي سلتيك",
+   "answer": "روي كين",
+   "source": "https://www.wikidata.org/wiki/Q188632",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-029",
+   "game": "who-is-the-player",
+   "prompt": "نادي برشلونة > مانشستر يونايتد > ستاندارد لييج > نادي ميدلزبره",
+   "answer": "فيكتور فالديس",
+   "source": "https://www.wikidata.org/wiki/Q47548",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-030",
+   "game": "who-is-the-player",
+   "prompt": "نادي أوسييك > دينامو زغرب > نادي إشبيلية > ريال مدريد > نادي آرسنال > وست هام يونايتد > ميونخ 1860",
+   "answer": "دافور شوكر",
+   "source": "https://www.wikidata.org/wiki/Q189217",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-031",
+   "game": "who-is-the-player",
+   "prompt": "نادي نانت > أولمبيك مرسيليا > جيروندان بوردو > يوفنتوس > نادي تشيلسي > نادي فالنسيا",
+   "answer": "ديدييه ديشان",
+   "source": "https://www.wikidata.org/wiki/Q508711",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-032",
+   "game": "who-is-the-player",
+   "prompt": "فارول كونستانتا > سبورتول ستودينتسك > ستيوا بوخارست > ريال مدريد > نادي بريشيا > نادي برشلونة > غلطة سراي",
+   "answer": "جورجي هاجي",
+   "source": "https://www.wikidata.org/wiki/Q189892",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-033",
+   "game": "who-is-the-player",
+   "prompt": "بورصة سبور > غلطة سراي > نادي إنتر ميلان > نادي بارما > غلطة سراي",
+   "answer": "هاكان شوكور",
+   "source": "https://www.wikidata.org/wiki/Q192974",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-034",
+   "game": "who-is-the-player",
+   "prompt": "هلسنكي > أياكس أمستردام > نادي برشلونة > نادي ليفربول > أياكس أمستردام > هانزا روستوك",
+   "answer": "ياري ليتمانين",
+   "source": "https://www.wikidata.org/wiki/Q209650",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-035",
+   "game": "who-is-the-player",
+   "prompt": "ريفر بليت > نادي كورينثيانز > وست هام يونايتد > نادي ليفربول > نادي برشلونة > هيبي شينا فورشن > إستوديانتس دي لا بلاتا",
+   "answer": "خافيير ماسكيرانو",
+   "source": "https://www.wikidata.org/wiki/Q161571",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-036",
+   "game": "who-is-the-player",
+   "prompt": "نادي مونبلييه > نادي نابولي > نادي نيم > نادي سانت إتيان > نادي أوكسير > نادي برشلونة > أولمبيك مرسيليا > نادي إنتر ميلان > مانشستر يونايتد",
+   "answer": "لوران بلان",
+   "source": "https://www.wikidata.org/wiki/Q1839",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-037",
+   "game": "who-is-the-player",
+   "prompt": "ريال سبورتينغ خيخون > ريال مدريد > نادي برشلونة",
+   "answer": "لويس إنريكي",
+   "source": "https://www.wikidata.org/wiki/Q222789",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-038",
+   "game": "who-is-the-player",
+   "prompt": "نيوكاسل يونايتد > توتنهام هوتسبير > نادي لاتسيو > نادي رينجرز > نادي ميدلزبره > نادي إيفرتون > نادي بيرنلي",
+   "answer": "بول غاسكوين",
+   "source": "https://www.wikidata.org/wiki/Q13002",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-who-is-the-player-039",
+   "game": "who-is-the-player",
+   "prompt": "ستاد ريمس > نادي متز > أولمبيك مرسيليا > نادي آرسنال > نادي فياريال > أستون فيلا",
+   "answer": "روبير بيريس",
+   "source": "https://www.wikidata.org/wiki/Q113156",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "P54 statements with start year (P580) and appearances (P1350)"
+  },
+  {
+   "id": "2026-12-29-connect-it-001",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Eu وعدده الذري ٦٣؟",
+   "answer": "يوروبيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Eu, atomic number 63"
+  },
+  {
+   "id": "2026-12-29-connect-it-002",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Ho وعدده الذري ٦٧؟",
+   "answer": "هولميوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Ho, atomic number 67"
+  },
+  {
+   "id": "2026-12-29-connect-it-003",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Hf وعدده الذري ٧٢؟",
+   "answer": "هافنيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Hf, atomic number 72"
+  },
+  {
+   "id": "2026-12-29-connect-it-004",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Tm وعدده الذري ٦٩؟",
+   "answer": "ثوليوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Tm, atomic number 69"
+  },
+  {
+   "id": "2026-12-29-connect-it-005",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Tl وعدده الذري ٨١؟",
+   "answer": "ثاليوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Tl, atomic number 81"
+  },
+  {
+   "id": "2026-12-29-connect-it-006",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Zr وعدده الذري ٤٠؟",
+   "answer": "زركونيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Zr, atomic number 40"
+  },
+  {
+   "id": "2026-12-29-connect-it-007",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Rh وعدده الذري ٤٥؟",
+   "answer": "روديوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Rh, atomic number 45"
+  },
+  {
+   "id": "2026-12-29-connect-it-008",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Ru وعدده الذري ٤٤؟",
+   "answer": "روثينيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Ru, atomic number 44"
+  },
+  {
+   "id": "2026-12-29-connect-it-009",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Re وعدده الذري ٧٥؟",
+   "answer": "رينيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Re, atomic number 75"
+  },
+  {
+   "id": "2026-12-29-connect-it-010",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Rb وعدده الذري ٣٧؟",
+   "answer": "روبيديوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Rb, atomic number 37"
+  },
+  {
+   "id": "2026-12-29-connect-it-011",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Gd وعدده الذري ٦٤؟",
+   "answer": "غادولينيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Gd, atomic number 64"
+  },
+  {
+   "id": "2026-12-29-connect-it-012",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Ga وعدده الذري ٣١؟",
+   "answer": "غاليوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Ga, atomic number 31"
+  },
+  {
+   "id": "2026-12-29-connect-it-013",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Cd وعدده الذري ٤٨؟",
+   "answer": "كادميوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Cd, atomic number 48"
+  },
+  {
+   "id": "2026-12-29-connect-it-014",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Cs وعدده الذري ٥٥؟",
+   "answer": "سيزيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Cs, atomic number 55"
+  },
+  {
+   "id": "2026-12-29-connect-it-015",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Sc وعدده الذري ٢١؟",
+   "answer": "سكانديوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Sc, atomic number 21"
+  },
+  {
+   "id": "2026-12-29-connect-it-016",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Sr وعدده الذري ٣٨؟",
+   "answer": "سترونتيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Sr, atomic number 38"
+  },
+  {
+   "id": "2026-12-29-connect-it-017",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Nb وعدده الذري ٤١؟",
+   "answer": "نيوبيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Nb, atomic number 41"
+  },
+  {
+   "id": "2026-12-29-connect-it-018",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Nd وعدده الذري ٦٠؟",
+   "answer": "نيوديميوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Nd, atomic number 60"
+  },
+  {
+   "id": "2026-12-29-connect-it-019",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Np وعدده الذري ٩٣؟",
+   "answer": "نبتونيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Np, atomic number 93"
+  },
+  {
+   "id": "2026-12-29-connect-it-020",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Mo وعدده الذري ٤٢؟",
+   "answer": "موليبدنوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Mo, atomic number 42"
+  },
+  {
+   "id": "2026-12-29-connect-it-021",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه La وعدده الذري ٥٧؟",
+   "answer": "لانثانوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol La, atomic number 57"
+  },
+  {
+   "id": "2026-12-29-connect-it-022",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Ta وعدده الذري ٧٣؟",
+   "answer": "تانتالوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Ta, atomic number 73"
+  },
+  {
+   "id": "2026-12-29-connect-it-023",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Te وعدده الذري ٥٢؟",
+   "answer": "تيلوريوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Te, atomic number 52"
+  },
+  {
+   "id": "2026-12-29-connect-it-024",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Ir وعدده الذري ٧٧؟",
+   "answer": "إيريديوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Ir, atomic number 77"
+  },
+  {
+   "id": "2026-12-29-connect-it-025",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Os وعدده الذري ٧٦؟",
+   "answer": "أوزميوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Os, atomic number 76"
+  },
+  {
+   "id": "2026-12-29-connect-it-026",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه In وعدده الذري ٤٩؟",
+   "answer": "إنديوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol In, atomic number 49"
+  },
+  {
+   "id": "2026-12-29-connect-it-027",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Bi وعدده الذري ٨٣؟",
+   "answer": "بزموت",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Bi, atomic number 83"
+  },
+  {
+   "id": "2026-12-29-connect-it-028",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Pu وعدده الذري ٩٤؟",
+   "answer": "بلوتونيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Pu, atomic number 94"
+  },
+  {
+   "id": "2026-12-29-connect-it-029",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Fr وعدده الذري ٨٧؟",
+   "answer": "فرانسيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Fr, atomic number 87"
+  },
+  {
+   "id": "2026-12-29-connect-it-030",
+   "game": "connect-it",
+   "prompt": "ما العنصر الكيميائي الذي رمزه Dy وعدده الذري ٦٦؟",
+   "answer": "ديسبروسيوم",
+   "source": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+   "license": "Facts only; no text or media copied",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Symbol Dy, atomic number 66"
+  },
+  {
+   "id": "2026-12-29-connect-it-031",
+   "game": "connect-it",
+   "prompt": "ما عاصمة اليابان؟",
+   "answer": "طوكيو",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata P36"
+  },
+  {
+   "id": "2026-12-29-connect-it-032",
+   "game": "connect-it",
+   "prompt": "ما عاصمة نيوزيلندا؟",
+   "answer": "ويلينغتون",
+   "source": "https://query.wikidata.org/",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Wikidata P36"
+  },
+  {
+   "id": "2026-12-29-connect-it-033",
+   "game": "connect-it",
+   "prompt": "ما المدينة السورية القديمة المسجّلة في التراث العالمي عام ١٩٨٦؟",
+   "answer": "حلب",
+   "source": "https://whc.unesco.org/en/list/21/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 21: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-034",
+   "game": "connect-it",
+   "prompt": "ما المدينة الأثرية العراقية المسجّلة في التراث العالمي عام ١٩٨٥؟",
+   "answer": "الحضر",
+   "source": "https://whc.unesco.org/en/list/277/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 277: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-035",
+   "game": "connect-it",
+   "prompt": "ما المدينة التونسية ذات الجامع الكبير المسجّلة في التراث العالمي عام ١٩٨٨؟",
+   "answer": "القيروان",
+   "source": "https://whc.unesco.org/en/list/499/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 499: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-036",
+   "game": "connect-it",
+   "prompt": "ما العاصمة البونية القديمة قرب مدينة تونس؟",
+   "answer": "قرطاج",
+   "source": "https://whc.unesco.org/en/list/37/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 37: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-037",
+   "game": "connect-it",
+   "prompt": "ما القلعة العُمانية المسجّلة في التراث العالمي عام ١٩٨٧؟",
+   "answer": "قلعة بهلاء",
+   "source": "https://whc.unesco.org/en/list/433/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 433: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-038",
+   "game": "connect-it",
+   "prompt": "ما المدينة اليمنية المسوّرة المشهورة بأبراجها الطينية في حضرموت؟",
+   "answer": "شبام",
+   "source": "https://whc.unesco.org/en/list/192/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 192: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-039",
+   "game": "connect-it",
+   "prompt": "ما المدينة الساحلية التونسية المسجّلة في التراث العالمي عام ١٩٨٨؟",
+   "answer": "سوسة",
+   "source": "https://whc.unesco.org/en/list/498/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 498: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-040",
+   "game": "connect-it",
+   "prompt": "ما المدينة المغربية القديمة المسجّلة في التراث العالمي عام ١٩٨١؟",
+   "answer": "فاس",
+   "source": "https://whc.unesco.org/en/list/170/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 170: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-041",
+   "game": "connect-it",
+   "prompt": "ما المدينة المغربية القديمة المسجّلة في التراث العالمي عام ١٩٨٥؟",
+   "answer": "مراكش",
+   "source": "https://whc.unesco.org/en/list/331/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 331: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-042",
+   "game": "connect-it",
+   "prompt": "ما المدينة الليبية القديمة المسجّلة في التراث العالمي عام ١٩٨٦؟",
+   "answer": "غدامس",
+   "source": "https://whc.unesco.org/en/list/362/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 362: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-043",
+   "game": "connect-it",
+   "prompt": "ما المدينة الكرواتية القديمة على البحر الأدرياتيكي المسجّلة في التراث العالمي عام ١٩٧٩؟",
+   "answer": "دوبروفنيك",
+   "source": "https://whc.unesco.org/en/list/95/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 95: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-044",
+   "game": "connect-it",
+   "prompt": "ما المدينة اللبنانية ذات المعابد الرومانية الضخمة المسجّلة في التراث العالمي عام ١٩٨٤؟",
+   "answer": "بعلبك",
+   "source": "https://whc.unesco.org/en/list/294/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 294: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-045",
+   "game": "connect-it",
+   "prompt": "ما المدينة اللبنانية الفينيقية الجنوبية المسجّلة في التراث العالمي عام ١٩٨٤؟",
+   "answer": "صور",
+   "source": "https://whc.unesco.org/en/list/299/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 299: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-046",
+   "game": "connect-it",
+   "prompt": "ما الموقع الأموي اللبناني المسجّل في التراث العالمي عام ١٩٨٤؟",
+   "answer": "عنجر",
+   "source": "https://whc.unesco.org/en/list/293/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 293: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-047",
+   "game": "connect-it",
+   "prompt": "ما الموقع الأثري الروماني قرب مكناس في المغرب المسجّل في التراث العالمي عام ١٩٩٧؟",
+   "answer": "وليلي",
+   "source": "https://whc.unesco.org/en/list/836/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 836: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-048",
+   "game": "connect-it",
+   "prompt": "ما المدينة السورية الأثرية في البادية المسجّلة في التراث العالمي عام ١٩٨٠؟",
+   "answer": "تدمر",
+   "source": "https://whc.unesco.org/en/list/23/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 23: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-049",
+   "game": "connect-it",
+   "prompt": "ما المدينة المغربية على الأطلسي المسجّلة في التراث العالمي عام ٢٠٠١؟",
+   "answer": "الصويرة",
+   "source": "https://whc.unesco.org/en/list/753/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 753: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-050",
+   "game": "connect-it",
+   "prompt": "ما المدينة العراقية ذات المئذنة الملوية المسجّلة في التراث العالمي عام ٢٠٠٧؟",
+   "answer": "سامراء",
+   "source": "https://whc.unesco.org/en/list/276/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 276: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-051",
+   "game": "connect-it",
+   "prompt": "ما الموقع المصري لأحافير الحيتان المسجّل في التراث العالمي عام ٢٠٠٥؟",
+   "answer": "وادي الحيتان",
+   "source": "https://whc.unesco.org/en/list/1186/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 1186: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-052",
+   "game": "connect-it",
+   "prompt": "ما المنطقة الصحراوية الأردنية المسجّلة في التراث العالمي عام ٢٠١١؟",
+   "answer": "وادي رم",
+   "source": "https://whc.unesco.org/en/list/1377/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 1377: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-053",
+   "game": "connect-it",
+   "prompt": "ما المدينة اليمنية التاريخية المسجّلة في التراث العالمي عام ١٩٩٣؟",
+   "answer": "زبيد",
+   "source": "https://whc.unesco.org/en/list/611/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 611: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-054",
+   "game": "connect-it",
+   "prompt": "ما الهضبة الجزائرية المشهورة برسومها الصخرية والمسجّلة في التراث العالمي عام ١٩٨٢؟",
+   "answer": "طاسيلي ناجر",
+   "source": "https://whc.unesco.org/en/list/179/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 179: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-055",
+   "game": "connect-it",
+   "prompt": "ما موقع المعابد الهندي المسجّل في التراث العالمي عام ١٩٨٦؟",
+   "answer": "خاجوراهو",
+   "source": "https://whc.unesco.org/en/list/240/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 240: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-056",
+   "game": "connect-it",
+   "prompt": "ما المنتزه الوطني الأمريكي المسجّل في التراث العالمي عام ١٩٧٨ والمشهور بينابيعه الحارة؟",
+   "answer": "يلوستون",
+   "source": "https://whc.unesco.org/en/list/28/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 28: site, state and year"
+  },
+  {
+   "id": "2026-12-29-connect-it-057",
+   "game": "connect-it",
+   "prompt": "ما الخليج الفيتنامي المسجّل في التراث العالمي عام ١٩٩٤؟",
+   "answer": "خليج ها لونغ",
+   "source": "https://whc.unesco.org/en/list/672/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001, id_no 672: site, state and year"
+  },
+  {
+   "id": "2026-12-29-outsider-001",
+   "game": "outsider",
+   "prompt": "places",
+   "answer": "قصر",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-002",
+   "game": "outsider",
+   "prompt": "places",
+   "answer": "منجم",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-003",
+   "game": "outsider",
+   "prompt": "places",
+   "answer": "مختبر",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-004",
+   "game": "outsider",
+   "prompt": "places",
+   "answer": "سفارة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-005",
+   "game": "outsider",
+   "prompt": "places",
+   "answer": "كراج",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-006",
+   "game": "outsider",
+   "prompt": "places",
+   "answer": "نفق",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-007",
+   "game": "outsider",
+   "prompt": "places",
+   "answer": "منارة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-008",
+   "game": "outsider",
+   "prompt": "places",
+   "answer": "مزرعة نخيل",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-009",
+   "game": "outsider",
+   "prompt": "places",
+   "answer": "محطة إطفاء",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-010",
+   "game": "outsider",
+   "prompt": "places",
+   "answer": "بقالة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-011",
+   "game": "outsider",
+   "prompt": "food",
+   "answer": "لازانيا",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-012",
+   "game": "outsider",
+   "prompt": "food",
+   "answer": "ملوخية",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-013",
+   "game": "outsider",
+   "prompt": "food",
+   "answer": "ششبرك",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-014",
+   "game": "outsider",
+   "prompt": "food",
+   "answer": "هريس",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-015",
+   "game": "outsider",
+   "prompt": "food",
+   "answer": "بقلاوة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-016",
+   "game": "outsider",
+   "prompt": "food",
+   "answer": "غزل البنات",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-017",
+   "game": "outsider",
+   "prompt": "food",
+   "answer": "كرواسون",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-018",
+   "game": "outsider",
+   "prompt": "food",
+   "answer": "بابا غنوج",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-019",
+   "game": "outsider",
+   "prompt": "food",
+   "answer": "مقلقل",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-020",
+   "game": "outsider",
+   "prompt": "animals",
+   "answer": "لبؤة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-021",
+   "game": "outsider",
+   "prompt": "animals",
+   "answer": "بطة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-022",
+   "game": "outsider",
+   "prompt": "animals",
+   "answer": "ديك رومي",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-023",
+   "game": "outsider",
+   "prompt": "animals",
+   "answer": "سحلية",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-024",
+   "game": "outsider",
+   "prompt": "animals",
+   "answer": "روبيان",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-025",
+   "game": "outsider",
+   "prompt": "animals",
+   "answer": "محار",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-026",
+   "game": "outsider",
+   "prompt": "animals",
+   "answer": "فقمة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-027",
+   "game": "outsider",
+   "prompt": "animals",
+   "answer": "بعوضة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-028",
+   "game": "outsider",
+   "prompt": "animals",
+   "answer": "عنكبوت",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-029",
+   "game": "outsider",
+   "prompt": "animals",
+   "answer": "تنين كومودو",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-030",
+   "game": "outsider",
+   "prompt": "jobs",
+   "answer": "كاتب",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-031",
+   "game": "outsider",
+   "prompt": "jobs",
+   "answer": "شاعر",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-032",
+   "game": "outsider",
+   "prompt": "jobs",
+   "answer": "عازف",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-033",
+   "game": "outsider",
+   "prompt": "jobs",
+   "answer": "جيولوجي",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-034",
+   "game": "outsider",
+   "prompt": "jobs",
+   "answer": "مسعف",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-035",
+   "game": "outsider",
+   "prompt": "jobs",
+   "answer": "نادل",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-036",
+   "game": "outsider",
+   "prompt": "jobs",
+   "answer": "حداد",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-037",
+   "game": "outsider",
+   "prompt": "sports",
+   "answer": "نط الحبل",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-038",
+   "game": "outsider",
+   "prompt": "sports",
+   "answer": "غوص حر",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-039",
+   "game": "outsider",
+   "prompt": "sports",
+   "answer": "كيك بوكسينغ",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-040",
+   "game": "outsider",
+   "prompt": "sports",
+   "answer": "كرة الصالات",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-041",
+   "game": "outsider",
+   "prompt": "sports",
+   "answer": "تزلج على الماء",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-042",
+   "game": "outsider",
+   "prompt": "things",
+   "answer": "مغناطيس",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-043",
+   "game": "outsider",
+   "prompt": "things",
+   "answer": "دلو",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-044",
+   "game": "outsider",
+   "prompt": "things",
+   "answer": "إبرة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-045",
+   "game": "outsider",
+   "prompt": "things",
+   "answer": "مسمار",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-046",
+   "game": "outsider",
+   "prompt": "things",
+   "answer": "صمغ",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-047",
+   "game": "outsider",
+   "prompt": "things",
+   "answer": "عكاز",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-048",
+   "game": "outsider",
+   "prompt": "things",
+   "answer": "بوصلة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-049",
+   "game": "outsider",
+   "prompt": "transport",
+   "answer": "عربة حصان",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-050",
+   "game": "outsider",
+   "prompt": "transport",
+   "answer": "سيارة سباق",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-051",
+   "game": "outsider",
+   "prompt": "transport",
+   "answer": "مكوك فضائي",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-052",
+   "game": "outsider",
+   "prompt": "transport",
+   "answer": "قارب شراعي",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-053",
+   "game": "outsider",
+   "prompt": "clothes",
+   "answer": "كمامة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-054",
+   "game": "outsider",
+   "prompt": "clothes",
+   "answer": "نظارة شمسية",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-055",
+   "game": "outsider",
+   "prompt": "clothes",
+   "answer": "قفطان",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-056",
+   "game": "outsider",
+   "prompt": "clothes",
+   "answer": "عمامة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-057",
+   "game": "outsider",
+   "prompt": "clothes",
+   "answer": "جزمة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-058",
+   "game": "outsider",
+   "prompt": "nature",
+   "answer": "بركة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-059",
+   "game": "outsider",
+   "prompt": "nature",
+   "answer": "نيزك",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-060",
+   "game": "outsider",
+   "prompt": "nature",
+   "answer": "زلزال",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-061",
+   "game": "outsider",
+   "prompt": "nature",
+   "answer": "إعصار",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-062",
+   "game": "outsider",
+   "prompt": "nature",
+   "answer": "فيضان",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-063",
+   "game": "outsider",
+   "prompt": "nature",
+   "answer": "نسيم",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-064",
+   "game": "outsider",
+   "prompt": "school",
+   "answer": "سبورة ذكية",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-065",
+   "game": "outsider",
+   "prompt": "school",
+   "answer": "نشيد الصباح",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-066",
+   "game": "outsider",
+   "prompt": "school",
+   "answer": "غياب",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-067",
+   "game": "outsider",
+   "prompt": "tech",
+   "answer": "محرك بحث",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-068",
+   "game": "outsider",
+   "prompt": "tech",
+   "answer": "بريد إلكتروني",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-069",
+   "game": "outsider",
+   "prompt": "tech",
+   "answer": "خلفية شاشة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-070",
+   "game": "outsider",
+   "prompt": "tech",
+   "answer": "سماعة رأس",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-071",
+   "game": "outsider",
+   "prompt": "fun",
+   "answer": "كراسي موسيقية",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-072",
+   "game": "outsider",
+   "prompt": "fun",
+   "answer": "غميضة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-073",
+   "game": "outsider",
+   "prompt": "fun",
+   "answer": "شد الحبل",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-074",
+   "game": "outsider",
+   "prompt": "fun",
+   "answer": "كاريكاتير",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-075",
+   "game": "outsider",
+   "prompt": "home",
+   "answer": "مزهرية",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-076",
+   "game": "outsider",
+   "prompt": "home",
+   "answer": "نجفة",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-077",
+   "game": "outsider",
+   "prompt": "home",
+   "answer": "صندوق بريد",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-078",
+   "game": "outsider",
+   "prompt": "home",
+   "answer": "درج",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-079",
+   "game": "outsider",
+   "prompt": "gulf",
+   "answer": "هودج",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-outsider-080",
+   "game": "outsider",
+   "prompt": "gulf",
+   "answer": "غوص اللؤلؤ",
+   "source": "",
+   "license": "Original word list",
+   "verifiedDate": "2026-12-29",
+   "evidence": "Common noun; no factual claim"
+  },
+  {
+   "id": "2026-12-29-tartib-001",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: ليثيوم < ألمنيوم < نحاس < بلاتين",
+   "answer": "0.534 < 2.7 < 8.933 < 21.46",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-002",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: بوتاسيوم < تيتانيوم < فضة < ذهب",
+   "answer": "0.89 < 4.5 < 10.501 < 19.282",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-003",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: صوديوم < زنك < رصاص < بلاتين",
+   "answer": "0.97 < 7.134 < 11.342 < 21.46",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-004",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: ليثيوم < مغنيسيوم < حديد < زئبق",
+   "answer": "0.534 < 1.74 < 7.874 < 13.534",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-005",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: بوتاسيوم < ألمنيوم < نحاس < ذهب",
+   "answer": "0.89 < 2.7 < 8.933 < 19.282",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-006",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: صوديوم < تيتانيوم < فضة < بلاتين",
+   "answer": "0.97 < 4.5 < 10.501 < 21.46",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-007",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: ليثيوم < مغنيسيوم < زنك < رصاص",
+   "answer": "0.534 < 1.74 < 7.134 < 11.342",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-008",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: بوتاسيوم < حديد < زئبق < بلاتين",
+   "answer": "0.89 < 7.874 < 13.534 < 21.46",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-009",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: صوديوم < نحاس < ذهب < بلاتين",
+   "answer": "0.97 < 8.933 < 19.282 < 21.46",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-010",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: بوتاسيوم < مغنيسيوم < تيتانيوم < زئبق",
+   "answer": "0.89 < 1.74 < 4.5 < 13.534",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-011",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: ليثيوم < ألمنيوم < زنك < ذهب",
+   "answer": "0.534 < 2.7 < 7.134 < 19.282",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-012",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: صوديوم < حديد < فضة < زئبق",
+   "answer": "0.97 < 7.874 < 10.501 < 13.534",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-013",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: بوتاسيوم < مغنيسيوم < رصاص < بلاتين",
+   "answer": "0.89 < 1.74 < 11.342 < 21.46",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-014",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: ليثيوم < زنك < نحاس < زئبق",
+   "answer": "0.534 < 7.134 < 8.933 < 13.534",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-015",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: صوديوم < ألمنيوم < رصاص < ذهب",
+   "answer": "0.97 < 2.7 < 11.342 < 19.282",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-016",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب الكثافة: مغنيسيوم < تيتانيوم < حديد < بلاتين",
+   "answer": "1.74 < 4.5 < 7.874 < 21.46",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem density in g/cm3"
+  },
+  {
+   "id": "2026-12-29-tartib-017",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: هيليوم < كلور < كبريت < ذهب",
+   "answer": "4.22 < 239.11 < 717.75 < 3129",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-018",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: هيدروجين < بروم < صوديوم < فضة",
+   "answer": "20.28 < 331.95 < 1156 < 2435",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-019",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: نيتروجين < يود < مغنيسيوم < ذهب",
+   "answer": "77.36 < 457.55 < 1363 < 3129",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-020",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: هيليوم < أكسجين < زئبق < رصاص",
+   "answer": "4.22 < 90.2 < 629.88 < 2022",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-021",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: هيدروجين < كلور < كبريت < فضة",
+   "answer": "20.28 < 239.11 < 717.75 < 2435",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-022",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: نيتروجين < بروم < صوديوم < ذهب",
+   "answer": "77.36 < 331.95 < 1156 < 3129",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-023",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: هيليوم < أكسجين < يود < مغنيسيوم",
+   "answer": "4.22 < 90.2 < 457.55 < 1363",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-024",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: هيدروجين < زئبق < رصاص < ذهب",
+   "answer": "20.28 < 629.88 < 2022 < 3129",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-025",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: نيتروجين < كبريت < فضة < ذهب",
+   "answer": "77.36 < 717.75 < 2435 < 3129",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-026",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: هيدروجين < أكسجين < بروم < رصاص",
+   "answer": "20.28 < 90.2 < 331.95 < 2022",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-027",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: هيليوم < كلور < يود < فضة",
+   "answer": "4.22 < 239.11 < 457.55 < 2435",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-028",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: نيتروجين < زئبق < صوديوم < رصاص",
+   "answer": "77.36 < 629.88 < 1156 < 2022",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-029",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: هيدروجين < أكسجين < مغنيسيوم < ذهب",
+   "answer": "20.28 < 90.2 < 1363 < 3129",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-030",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: هيليوم < يود < كبريت < رصاص",
+   "answer": "4.22 < 457.55 < 717.75 < 2022",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-031",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: نيتروجين < كلور < مغنيسيوم < فضة",
+   "answer": "77.36 < 239.11 < 1363 < 2435",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-032",
+   "game": "tartib",
+   "prompt": "رتّبوا العناصر حسب درجة الغليان: أكسجين < بروم < زئبق < ذهب",
+   "answer": "90.2 < 331.95 < 629.88 < 3129",
+   "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+   "license": "Public domain / CC0 data",
+   "verifiedDate": "2026-12-29",
+   "evidence": "PubChem boiling point in kelvin"
+  },
+  {
+   "id": "2026-12-29-tartib-033",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: دمشق القديمة < بعلبك < القيروان < وادي رم",
+   "answer": "1979 < 1984 < 1988 < 2011",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-034",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: تدمر < مراكش < قصبة الجزائر < وادي الحيتان",
+   "answer": "1980 < 1985 < 1992 < 2005",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-035",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: فاس القديمة < صنعاء القديمة < زبيد < وادي رم",
+   "answer": "1981 < 1986 < 1993 < 2011",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-036",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: دمشق القديمة < شبام < قلعة بهلاء < وليلي",
+   "answer": "1979 < 1982 < 1987 < 1997",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-037",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: تدمر < بعلبك < القيروان < وادي الحيتان",
+   "answer": "1980 < 1984 < 1988 < 2005",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-038",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: فاس القديمة < مراكش < قصبة الجزائر < وادي رم",
+   "answer": "1981 < 1985 < 1992 < 2011",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-039",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: دمشق القديمة < شبام < صنعاء القديمة < زبيد",
+   "answer": "1979 < 1982 < 1986 < 1993",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-040",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: تدمر < قلعة بهلاء < وليلي < وادي رم",
+   "answer": "1980 < 1987 < 1997 < 2011",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-041",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: فاس القديمة < القيروان < وادي الحيتان < وادي رم",
+   "answer": "1981 < 1988 < 2005 < 2011",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-042",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: تدمر < شبام < مراكش < وليلي",
+   "answer": "1980 < 1982 < 1985 < 1997",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-043",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: دمشق القديمة < بعلبك < صنعاء القديمة < وادي الحيتان",
+   "answer": "1979 < 1984 < 1986 < 2005",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-044",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: فاس القديمة < قلعة بهلاء < قصبة الجزائر < وليلي",
+   "answer": "1981 < 1987 < 1992 < 1997",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-045",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: تدمر < شبام < زبيد < وادي رم",
+   "answer": "1980 < 1982 < 1993 < 2011",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-046",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: دمشق القديمة < صنعاء القديمة < القيروان < وليلي",
+   "answer": "1979 < 1986 < 1988 < 1997",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-047",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: فاس القديمة < بعلبك < زبيد < وادي الحيتان",
+   "answer": "1981 < 1984 < 1993 < 2005",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  },
+  {
+   "id": "2026-12-29-tartib-048",
+   "game": "tartib",
+   "prompt": "رتّبوا المواقع العربية حسب سنة تسجيلها في التراث العالمي: شبام < مراكش < قلعة بهلاء < وادي رم",
+   "answer": "1982 < 1985 < 1987 < 2011",
+   "source": "https://whc.unesco.org/en/list/",
+   "license": "UNESCO DataHub whc001, CC BY-SA 4.0",
+   "verifiedDate": "2026-12-29",
+   "evidence": "UNESCO dataset whc001: date_inscribed"
+  }
+ ]
+}

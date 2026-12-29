@@ -1,0 +1,239 @@
+/* Lamma identity: a modern Saudi majlis. Woven belts, stitched cloth, pieces with real thickness.
+   Loaded last. Presentation only; every rule can be removed by dropping the one <link>. */
+:root{
+ --lm-belt:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='16' viewBox='0 0 48 16'%3E%3Cpath fill='%2310261b' d='M0 0h48v16H0z'/%3E%3Cpath fill='%23f1c44f' d='M0 0h48v1.600H0zM0 14.400h48V16H0zM12 3l7 5-7 5-7-5z'/%3E%3Cpath fill='%2310261b' d='M12 5.600 15.400 8 12 10.400 8.600 8z'/%3E%3Cpath fill='%23c4b2ee' d='M28 3h16l-8 5zM28 13h16l-8-5z'/%3E%3Cpath fill='%23ef8f86' d='M24 5.500 26.500 8 24 10.500 21.500 8zM0 5.500 2.500 8 0 10.500zM48 5.500 45.500 8l2.500 2.500z'/%3E%3C/svg%3E");
+ --lm-weave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M28 6 50 28 28 50 6 28zM28 18l10 10-10 10-10-10zM0 22l6 6-6 6M56 22l-6 6 6 6' fill='none' stroke='%23e9dcb0' stroke-opacity='.055' stroke-width='1.500'/%3E%3C/svg%3E");
+ --lm-teeth:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7' viewBox='0 0 12 7'%3E%3Cpath d='M0 7 6 0l6 7z' fill='%2316301f' fill-opacity='.13'/%3E%3C/svg%3E");
+}
+.lm-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body{background:var(--lm-weave) center top/56px 56px,linear-gradient(170deg,#234a35 0%,#102f23 32%,#0c251c 80%)}
+body::before{height:14px;background:var(--lm-belt) repeat-x center/42px 14px}
+header .brand::before{width:31px;height:31px;border-radius:0;transform:none;box-shadow:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M7 8q13-5 26 0 4 13 1 25-14 4-28 0Q3 21 7 8z' fill='%238c71d2' stroke='%23f1c44f' stroke-width='3' stroke-linejoin='round'/%3E%3Cpath d='M6 25q14 4 28 0l-1 6q-13 3-26 0z' fill='%233b2a6e'/%3E%3Cpath d='m13 26 2.500 2.800L13 31.500l-2.500-2.700zM20 27l2.500 2.800-2.500 2.700-2.500-2.700zM27 26l2.500 2.800-2.500 2.700-2.500-2.700z' fill='%23f1c44f'/%3E%3Ccircle cx='14.500' cy='17' r='4' fill='%23fff6df'/%3E%3Ccircle cx='25.500' cy='17' r='4' fill='%23fff6df'/%3E%3Ccircle cx='15' cy='17.500' r='2.200' fill='%231d1433'/%3E%3Ccircle cx='25' cy='17.500' r='2.200' fill='%231d1433'/%3E%3Ccircle cx='4.500' cy='7' r='3' fill='%23f1c44f'/%3E%3Ccircle cx='35.500' cy='7' r='3' fill='%23f1c44f'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* ---------- Misnad ---------- */
+.ms-wrap{display:block;width:100%}
+.ms{display:block;width:100%;height:auto;overflow:visible}
+.ms :is(.ms-all,.ms-body,.ms-ear,.ms-arm,.ms-eyes,.ms-look,.ms-brow,.ms-smile){transform-box:view-box}
+.ms .ms-all{transform-origin:92px 134px}.ms .ms-body{transform-origin:92px 122px}
+.ms .ms-ear-l{transform-origin:48px 26px}.ms .ms-ear-r{transform-origin:136px 26px}
+.ms .ms-arm-l{transform-origin:43px 82px}.ms .ms-arm-r{transform-origin:141px 80px}
+.ms .ms-eyes{transform-origin:92px 59px}.ms .ms-smile{transform-origin:92px 78px}
+.ms .ms-brow-l{transform-origin:73px 44px}.ms .ms-brow-r{transform-origin:111px 44px}
+.ms .ms-look{translate:var(--lx,0) var(--ly,0);transition:translate .18s ease-out}
+.ms .ms-brow{transition:translate .2s,rotate .2s}
+.ms :is(.ms-prop,.ms-joy,.ms-frown,.ms-flat){display:none}
+[data-mode=local] .ms-prop-local,[data-mode=online] .ms-prop-online,[data-mode=ai] .ms-prop-ai{display:block}
+[data-mode=ai] .ms-brow-r{translate:0 -5px;rotate:7deg}
+/* Moods change the face shape too, so they still read without motion. */
+:is([data-mood=happy],[data-mood=cheer]) .ms-eyes{display:none}
+:is([data-mood=happy],[data-mood=cheer]) .ms-joy{display:block}
+:is([data-mood=happy],[data-mood=cheer]) .ms-brow{translate:0 -4px}
+:is([data-mood=sad],[data-mood=tie],[data-mood=think]) .ms-smile{display:none}
+[data-mood=sad] .ms-frown,:is([data-mood=tie],[data-mood=think]) .ms-flat{display:block}
+[data-mood=sad] .ms-brow-l{rotate:-22deg}[data-mood=sad] .ms-brow-r{rotate:22deg}
+[data-mood=sad] .ms-look{translate:0 4px}[data-mood=think] .ms-look{translate:-3px -5px}
+[data-mood=think] .ms-brow-l{translate:0 -5px}
+[data-mood=cheer] .ms-arm-r{rotate:-112deg}[data-mood=tie] .ms-arm-r{rotate:-62deg}
+[data-mode=""][data-mood=sad] .ms-arm-l{rotate:-76deg}[data-mode=""][data-mood=idle] .ms-arm-l{rotate:-76deg}
+@media(prefers-reduced-motion:no-preference){
+ #lm-misnad .ms-body{animation:ms-breathe 3.8s ease-in-out infinite}
+ .ms-eyes{animation:ms-blink 4.6s linear infinite}
+ [data-mood=hello] .ms-arm-r{animation:ms-wave 1.25s ease-in-out both}
+ [data-mood=hello] .ms-ear{animation:ms-ear .6s ease-in-out 2}
+ [data-mood=happy] .ms-all{animation:ms-hop .56s cubic-bezier(.3,.6,.3,1) 2}
+ [data-mood=happy] .ms-ear,[data-mood=cheer] .ms-ear{animation:ms-ear .28s ease-in-out 4}
+ [data-mood=cheer] .ms-all{animation:ms-hop .56s cubic-bezier(.3,.6,.3,1) 3}
+ [data-mood=think] .ms-all{animation:ms-ponder .44s ease-in-out infinite alternate}
+ [data-mood=sad] .ms-all{animation:ms-slump .5s cubic-bezier(.3,1.3,.5,1) both}
+ [data-mood=tie] .ms-all{animation:ms-shrug .7s ease-in-out both}
+ [data-mode=online] .ms-signal{animation:ms-signal 1.5s ease-in-out 3}
+ html[data-lm-hidden=true] .ms *{animation-play-state:paused!important}
+}
+@keyframes ms-breathe{50%{scale:1.012 .982}}
+@keyframes ms-blink{0%,94%,100%{scale:1 1}97%{scale:1 .08}}
+@keyframes ms-wave{0%,100%{rotate:0deg}22%{rotate:-118deg}40%{rotate:-88deg}58%{rotate:-122deg}76%{rotate:-92deg}}
+@keyframes ms-ear{50%{rotate:14deg}}
+@keyframes ms-hop{0%,100%{translate:0 0;scale:1 1}18%{scale:1.07 .9}52%{translate:0 -13px;scale:.96 1.05}84%{translate:0 0;scale:1.05 .94}}
+@keyframes ms-ponder{from{rotate:-4deg}to{rotate:4deg}}
+@keyframes ms-slump{from{scale:1 1}to{scale:1.04 .93}}
+@keyframes ms-shrug{40%{rotate:-6deg}70%{rotate:5deg}}
+@keyframes ms-signal{50%{opacity:.25}}
+
+/* ---------- Hub: the host on his seat ---------- */
+#app[data-view=hub] .lm-hero{padding:12px 14px 14px;border:1px solid #6b8f6f;border-radius:24px;margin-bottom:0;background:radial-gradient(ellipse at 18% 22%,#4b8059 0,transparent 52%),linear-gradient(160deg,#2a6146,#17392b 82%);box-shadow:0 6px 0 #081d15,0 12px 22px #04140d66}
+#app[data-view=hub] .lm-hero::after{content:none}
+.lm-hero .welcome-copy{gap:8px;align-items:flex-end}
+.lm-hero-text{flex:1;min-width:0;padding-bottom:12px;align-self:center}
+#app .lm-hero h1{font-size:clamp(26px,8vw,34px);line-height:1.15}
+#app .lm-say{position:relative;display:flex;align-items:center;min-height:54px;margin:9px 0 0;padding:7px 12px;border-radius:15px;background:#fff6df;color:#1d3a2b;font-size:14px;font-weight:700;line-height:1.45;transform-origin:0 60%}
+.lm-say::after{content:"";position:absolute;left:-8px;bottom:13px;border:7px solid transparent;border-right-color:#fff6df;border-left:0;border-right-width:9px}
+.lm-misnad{position:relative;z-index:2;flex:0 0 132px;width:132px;padding:0;margin-bottom:-10px;background:none;border-radius:26px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:scale .12s}
+.lm-seat{position:relative;z-index:1;height:16px;margin:0 -14px;background:var(--lm-belt) repeat-x center/48px 16px;box-shadow:0 5px 9px #04140d59}
+#app .lm-hero .hero-actions{margin-top:14px;align-items:stretch}
+#app .hero-random{border:1px solid #ffe9b5;box-shadow:0 5px 0 #8f6620,0 9px 14px #04140d59;font-size:15px;transition:transform .1s,box-shadow .1s}
+#app .hero-last{gap:9px;justify-content:flex-start;border:1px solid #7fa88a;background:#0f3022;box-shadow:0 5px 0 #071a12;transition:transform .1s,box-shadow .1s}
+.hlast-art{flex:0 0 42px;width:42px;height:32px;display:grid;place-items:center;border-radius:8px;background:#f1dfaf}
+.hlast-art svg{width:38px;height:24px;display:block}
+
+/* Mode tabs hand over to the line that explains them. */
+#app .hub-heading{margin:18px 0 8px}
+#app .game-filter{padding:5px;border-radius:18px;background:#0a2117;border-color:#2f5a43;box-shadow:inset 0 2px 5px #04140d99}
+#app .game-filter button{position:relative;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;transition:background .16s,color .16s,transform .1s}
+.lm-mode-icon{width:23px;height:20px;flex:none;color:#9fc4ab}
+#app .game-filter button[aria-pressed=true]{--mode:#d9c6fa;--mode-edge:#7d66bd;background:var(--mode);border-color:#fff8;color:#22183a;box-shadow:0 3px 0 var(--mode-edge)}
+#app .game-filter button[data-filter=local][aria-pressed=true]{--mode:#f6d272;--mode-edge:#a9781f}
+#app .game-filter button[data-filter=online][aria-pressed=true]{--mode:#9ad6ea;--mode-edge:#38788f}
+#app .game-filter button[aria-pressed=true] .lm-mode-icon{color:inherit}
+#app .game-filter button[aria-pressed=true]::after{content:"";position:absolute;top:calc(100% + 3px);left:50%;margin-left:-8px;border:8px solid transparent;border-top-color:var(--mode-edge);border-bottom:0}
+#app .hub-mode-note{margin:12px 3px 9px;font-size:13.500px}
+
+/* ---------- Game pieces: stitched cloth with a tabletop scene ---------- */
+#app .hg{gap:14px 10px;margin-top:0}
+#app .hg .gc{--edge:#8f6d1f;height:126px;min-height:126px;border-radius:18px;padding:9px 12px;border:0}
+#app .hg .c1{--edge:#a27a1c}#app .hg .c2{--edge:#a04d46}#app .hg .c3{--edge:#7b66b4}#app .hg .c4{--edge:#3b8a5d}#app .hg .c5{--edge:#a9642a}#app .hg .c6{--edge:#41849d}#app .hg .c7{--edge:#6f9736}#app .hg .c8{--edge:#a98650}#app .hg .c9{--edge:#ab7132}
+#app .hg a.gc{box-shadow:0 5px 0 var(--edge),0 10px 14px #04140d73;transition:transform .1s ease-out,box-shadow .1s ease-out;-webkit-tap-highlight-color:transparent;
+ background-image:repeating-linear-gradient(90deg,transparent 0 2px,#ffffff17 2px 3px),repeating-linear-gradient(0deg,transparent 0 2px,#1833200b 2px 3px),linear-gradient(160deg,#ffffff57,transparent 58%)}
+#app .hg a.gc::before{inset:4px;border:1.500px dashed #ffffffa6;border-radius:14px}
+#app .hg a.gc::after{inset:auto 0 0 0;width:auto;height:33px;border-radius:0;box-shadow:none;background:var(--lm-teeth) repeat-x center top/12px 7px,linear-gradient(transparent 7px,#16301f21 7px)}
+#app .hg .gc h2{font-size:19px}
+#app .hg .gc .gi{left:0;right:0;bottom:5px;margin:auto;width:calc(100% - 14px);height:74px;filter:none;transition:transform .18s cubic-bezier(.2,1.3,.4,1)}
+#app .hg .soon{border:1.500px dashed #779f7d;background:#143728}
+#app .hg .soon .gi{opacity:.8}
+/* Only animated wrappers: a fill-box on inner nodes would shift their transform attributes. */
+.hg .gi svg [class^="k-"]{transform-box:fill-box}
+#app .hg a.gc:focus-visible{outline:3px solid #fff5c9;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){
+ #app .hg a.gc:active{transform:translateY(5px);box-shadow:0 0 0 var(--edge),0 3px 5px #04140d73}
+ #app .hg a.gc:active .gi{transform:scale(1.05)}
+ #app :is(.hero-random,.hero-last):active{transform:translateY(5px);box-shadow:0 0 0 #04140d}
+ .lm-misnad:active{scale:.94}
+ #app .game-filter button:active{transform:translateY(2px)}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ #app .hg a.gc:hover:not(:active){transform:translateY(-3px);box-shadow:0 8px 0 var(--edge),0 15px 18px #04140d80}
+}
+/* Each scene performs its own mechanic once: on touch, on focus, or on its turn. */
+@media(prefers-reduced-motion:no-preference){
+ .gc:is(:hover,:focus-visible,.is-live) .k-flip{animation:k-flip .8s ease-in-out .1s both;transform-origin:center}
+ .gc:is(:hover,:focus-visible,.is-live) .k-rise{animation:k-hop .5s ease-out both}
+ .gc:is(:hover,:focus-visible,.is-live) .k-pick{animation:k-pick .95s cubic-bezier(.3,1.2,.4,1) both;transform-origin:center}
+ .gc:is(:hover,:focus-visible,.is-live) .k-gavel{animation:k-gavel 1s ease-in both}
+ .gc:is(:hover,:focus-visible,.is-live) .k-hit{animation:k-spark 1s linear both}
+ .gc:is(:hover,:focus-visible,.is-live) .k-bid{animation:k-bid .8s ease-out .3s both;transform-origin:50% 100%}
+ .gc:is(:hover,:focus-visible,.is-live) .k-pin{animation:k-drop .5s cubic-bezier(.4,0,.6,1.35) both}
+ .gc .k-pin2{animation-delay:.14s!important}.gc .k-pin3{animation-delay:.34s!important}
+ .gc:is(:hover,:focus-visible,.is-live) .k-out{animation:k-lean .95s ease-in-out both;transform-origin:50% 100%}
+ .gc:is(:hover,:focus-visible,.is-live) .k-whisper{animation:k-pop .6s ease-out both;transform-origin:50% 100%}
+ .gc:is(:hover,:focus-visible,.is-live) .k-lens{animation:k-search 1.3s ease-in-out both}
+ .gc:is(:hover,:focus-visible,.is-live) .k-clue{animation:k-clue .42s ease-out both}
+ .gc .k-clue2{animation-delay:.16s!important}.gc .k-clue3{animation-delay:.32s!important}
+ .gc:is(:hover,:focus-visible,.is-live) .k-tile{animation:k-tile .6s cubic-bezier(.3,.8,.4,1) both;transform-origin:50% 100%}
+ .gc .k-tile2{animation-delay:.09s!important}.gc .k-tile3{animation-delay:.18s!important}.gc .k-tile4{animation-delay:.27s!important}.gc .k-tile5{animation-delay:.36s!important}
+ .gc:is(:hover,:focus-visible,.is-live) .k-kick{animation:k-kick .9s ease-in-out both;transform-origin:0 0}
+ .gc:is(:hover,:focus-visible,.is-live) .k-ball{animation:k-ball .9s ease-out both;transform-origin:center}
+ .gc:is(:hover,:focus-visible,.is-live) .k-speed{animation:k-speed .9s linear both}
+ .gc:is(:hover,:focus-visible,.is-live) .k-hex{animation:k-hex .42s ease-out calc(var(--n)*.12s) both;transform-origin:center}
+}
+.hg .gi svg .k-gavel{transform-box:view-box;transform-origin:122px 52px}
+@keyframes k-flip{45%,55%{scale:1 0}100%{scale:1 1}}
+@keyframes k-hop{45%{translate:0 -4px}}
+@keyframes k-pick{40%{translate:0 -9px;rotate:14deg;scale:1.1}100%{translate:0 0;rotate:0deg;scale:1}}
+@keyframes k-gavel{0%{rotate:0deg}32%{rotate:9deg}48%{rotate:-18deg}58%{rotate:-11deg}68%{rotate:-18deg}100%{rotate:0deg}}
+@keyframes k-spark{0%,46%{opacity:0}50%,68%{opacity:1}82%,100%{opacity:0}}
+@keyframes k-bid{45%{translate:0 -4px;rotate:7deg}}
+@keyframes k-drop{0%{translate:0 0}30%{translate:0 -15px}100%{translate:0 0}}
+@keyframes k-lean{30%{rotate:9deg;translate:4px 0}60%{rotate:-5deg}}
+@keyframes k-pop{40%{scale:1.09}}
+@keyframes k-search{30%{translate:-26px -16px}65%{translate:-34px 8px}}
+@keyframes k-clue{0%{translate:14px 0;opacity:.2}100%{translate:0 0;opacity:1}}
+@keyframes k-tile{40%{translate:0 -10px;rotate:10deg}75%{translate:0 0;scale:1.05 .94}}
+@keyframes k-kick{25%{rotate:26deg}48%{rotate:-14deg}}
+@keyframes k-ball{0%,38%{translate:0 0;rotate:0deg}68%{translate:25px -30px;rotate:240deg}100%{translate:0 0;rotate:360deg}}
+@keyframes k-speed{0%,42%{opacity:0}52%{opacity:.9}72%,100%{opacity:0}}
+@keyframes k-hex{45%{translate:0 -4px;scale:1.1}}
+
+#app .hero-suggest{margin-top:18px;min-height:56px;border:1.500px dashed #b7a1ea99;background:#1b3a35}
+#app .hero-suggest-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:#d8c6ff;filter:none}
+#app .lbm{margin-top:10px;min-height:54px}
+
+/* ---------- Setup, room, table and results ---------- */
+#app:not([data-view=hub])>h1:first-child{border-bottom:0;padding:12px 0 23px;background:var(--lm-belt) repeat-x center bottom/36px 12px}
+#app .lm-heading-art{flex:0 0 112px;width:112px;height:62px;padding:4px;border-radius:14px;box-shadow:0 4px 0 #071e15;outline:1.500px dashed #ffffff8c;outline-offset:-5px}
+#app:not([data-view=hub])>h3{display:flex;align-items:center;gap:8px;margin-top:22px}
+#app:not([data-view=hub])>h3::before{content:"";flex:none;width:9px;height:9px;border-radius:2px;rotate:45deg;background:var(--game-accent);box-shadow:0 0 0 3px #0c251c,0 0 0 4.500px var(--game-accent)}
+#app .selected-mode:not(.ng2-mode){min-height:44px;padding:6px 12px;border-style:dashed}
+#app .selected-mode:not(.ng2-mode)>span{font-size:19px}
+#app .ch button:not(.fd):not(.ms){background:#1d4331;border:1px solid #5f8a71;border-radius:13px;box-shadow:0 3px 0 #0a2117;transition:transform .1s,box-shadow .1s}
+#app .ch button.on:not(.fd):not(.ms){background:var(--game-accent);border-color:#fff6;box-shadow:0 1px 0 #0a2117,inset 0 2px 3px #16301f38;transform:translateY(2px)}
+#app :is(.lm-quick-button,.big:not(.x):not(:disabled)){box-shadow:0 5px 0 #071e15,0 9px 14px #04140d59;transition:transform .1s,box-shadow .1s}
+#app :is(.qq,.au-q:not(.au-hidden-q),.dh-q){outline:1.500px dashed #16301f40;outline-offset:-7px}
+.lm-mis-lobby{width:118px;margin:10px auto -7px;position:relative;z-index:1}
+#app .lm-room-code{border-radius:20px;outline:1.500px dashed #16301f59;outline-offset:-7px}
+.lm-motion-rive-reaction .lm-motion-avatar{background:#f3dfa6;display:grid;place-items:center;padding:3px}
+
+#app .lm-victory.win{gap:6px;padding:16px 14px 32px;border-width:2px;background:var(--lm-belt) repeat-x center bottom/48px 16px,radial-gradient(ellipse at 50% 34%,#5c8a55,transparent 62%),linear-gradient(160deg,#2f6044,#15382a)}
+#app .lm-victory-tie.win{background:var(--lm-belt) repeat-x center bottom/48px 16px,radial-gradient(ellipse at 50% 34%,#6b5aa0,transparent 62%),#20392f}
+#app .lm-victory-neutral.win{background:var(--lm-belt) repeat-x center bottom/48px 16px,#223d31}
+.lm-mis-result{width:min(172px,52vw)}
+#app .lm-victory .lm-victory-art{position:absolute;top:16px;left:calc(50% + 62px);width:58px;height:58px;border:0;border-radius:0;background:none}
+#app .lm-victory .lm-victory-art svg{width:56px;height:56px}
+#app .score-final .score-leader{background:linear-gradient(100deg,#416f49,#28523a);box-shadow:0 4px 0 #071e15}
+
+#app .rank-head{position:relative;min-height:112px;display:flex;flex-direction:column;justify-content:center;padding:14px 16px 28px 128px;border-radius:20px;overflow:hidden;background:var(--lm-belt) repeat-x center bottom/48px 16px,radial-gradient(ellipse at 12% 40%,#4b8059,transparent 55%),#214735}
+#app .rank-head h1{font-size:clamp(23px,6.500vw,31px)}
+.lm-mis-rank{position:absolute;left:10px;bottom:9px;width:116px}
+#app .rank-podium{align-items:end;gap:6px;padding:0 6px;border-bottom:12px solid #3a2a6b;border-radius:0 0 8px 8px}
+#app .rank-podium article{border-radius:13px 13px 0 0;border-bottom:0;box-shadow:inset 0 5px 0 #ffffff24}
+#app .rank-podium article:first-child{min-height:168px}
+#app .rank-podium article:nth-child(2){min-height:134px}
+#app .rank-podium article:nth-child(3){min-height:112px}
+
+#sp .intro-misnad{width:118px;margin-bottom:-6px}
+#sp .intro-logo strong{font-size:clamp(82px,23vw,116px)}
+
+@media(prefers-reduced-motion:no-preference){
+ #app :is(.lm-quick-button,.big:not(.x):not(:disabled)):active{transform:translateY(4px);box-shadow:0 1px 0 #071e15}
+}
+
+/* ---------- Sizes ---------- */
+@media(max-width:380px){.lm-misnad{flex-basis:118px;width:118px}}
+@media(max-width:360px){
+ #app .lm-hero h1{font-size:25px}
+ .lm-misnad{flex-basis:106px;width:106px}
+ #app .lm-say{font-size:13px;padding:6px 9px;min-height:50px}
+ #app .lm-hero .hero-actions{gap:7px}#app .hero-random{font-size:13px}
+ .hlast-art{display:none}
+ #app .game-filter button{gap:4px;font-size:12.500px}.lm-mode-icon{width:19px;height:17px}
+ #app .hg{gap:13px 9px}#app .hg .gc{height:116px;min-height:116px;padding:8px 10px}
+ #app .hg .gc h2{font-size:16.500px}#app .hg .gc .gi{height:66px}
+}
+@media(max-width:380px){
+ #app .lm-heading-art{flex-basis:92px;width:92px;height:52px}
+ #app .rank-head{padding-left:104px}.lm-mis-rank{width:94px}
+}
+@media(min-width:700px){
+ #app[data-view=hub] .lm-hero{padding:18px 22px 20px}
+ #app .lm-hero h1{font-size:44px}#app .lm-say{font-size:16px;max-width:400px}
+ .lm-misnad{flex-basis:176px;width:176px}.lm-seat{margin-inline:-22px}
+ #app .hg{gap:18px 14px}#app .hg .gc{height:152px;min-height:152px;padding:12px 15px}
+ #app .hg .gc h2{font-size:22px}#app .hg .gc .gi{height:92px;bottom:7px}
+}
+@media(min-width:980px){
+ #app[data-view=hub],header{max-width:1040px}
+ #app[data-view=hub] .lm-hero{display:grid;grid-template-columns:minmax(0,1fr) 400px;column-gap:32px;padding-bottom:14px}
+ .lm-hero .welcome-copy{grid-area:1/1}.lm-hero .lm-seat{grid-area:2/1/3/3}
+ #app .lm-hero .hero-actions{grid-area:1/2;align-self:center;margin:0}#app .lm-hero .hero-actions>*{min-height:58px}
+ #app .hg{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #app .hg:has(.soon){grid-template-columns:repeat(5,minmax(0,1fr))}
+ #app .hg:has(.soon) .gc{height:138px;min-height:138px;padding:10px 13px}
+ #app .hg:has(.soon) .gc h2{font-size:20px}#app .hg:has(.soon) .gc .gi{height:82px}
+}
+@media(max-height:540px){#sp .intro-misnad{width:72px}#sp .intro-logo strong{font-size:70px}}
+@media(prefers-reduced-motion:reduce){#app .ch button.on:not(.fd):not(.ms){transform:none}}
+
+/* Keep the suggestion directly below the two quick actions, as requested, without a tall card. */
+#app .lm-hero .hero-suggest{margin-top:10px;min-height:44px;padding:5px 10px;border-radius:12px}
+#app .lm-hero .hero-suggest-icon{width:30px;height:30px;font-size:18px;border-radius:9px}
+#app .lm-hero .hero-suggest small{display:none}
+#app .lm-hero .hero-suggest-arrow{font-size:23px}
+@media(min-width:980px){#app .lm-hero .hero-suggest{grid-area:3/1/4/3;max-width:100%}}

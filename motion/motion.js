@@ -49,26 +49,28 @@ async function ensureMascot(){
 }
 function home(){
  // Warm the Rive runtime while the main menu is idle; the avatar only appears when it reacts.
- if(!mascotInit&&!heroTimer){heroTimer=setTimeout(()=>{heroTimer=0;if(stage()==='hub'&&allowed())ensureMascot()},1250)}
+ if(!window.Misnad&&!mascotInit&&!heroTimer){heroTimer=setTimeout(()=>{heroTimer=0;if(stage()==='hub'&&allowed())ensureMascot()},1250)}
  const icon=app.querySelector('#hub-random i');if(icon&&!icon.closest('.lm-motion-dice')){
    const holder=document.createElement('span');holder.className='lm-motion-dice';holder.setAttribute('aria-hidden','true');icon.replaceWith(holder);holder.append(icon);lottieHost(holder,'dice',{loop:true,original:icon});
  }
 }
 function mood(cue,cur){
  if(!allowed()||!['correct','wrong','win','tie','timeout','bell'].includes(cue))return;
+ if(window.Misnad?.reacts&&['correct','win'].includes(cue))return; // Misnad owns celebrations: one per event.
  if(cue==='bell')return; // leave the bell itself visually quiet while timing matters.
  if(cur.phase==='end'&&cue==='win')return; // the result artwork and confetti take priority.
  const moodName=cue==='correct'?'happy':cue==='wrong'||cue==='timeout'?'sad':'idle';
  const text=cue==='correct'?'إجابة صحيحة!':cue==='wrong'?'حاولوا مرة ثانية':cue==='timeout'?'انتهى الوقت':'جولة جديدة';
- const myStage=stage();ensureMascot().then(ok=>{
+ // Misnad is inline SVG; the Rive runtime is only fetched if his script is missing.
+ const host=window.Misnad,myStage=stage();(host?Promise.resolve(true):ensureMascot()).then(ok=>{
   if(!ok||!allowed()||stage()!==myStage||!snapshot())return;
   clearTimeout(reactTimer);toaster?.remove();
   const box=document.createElement('div');box.className='lm-motion-rive-reaction';box.setAttribute('aria-hidden','true');
-  const face=document.createElement('div');face.className='lm-motion-avatar';face.append(canvas());const copy=document.createElement('span');copy.textContent=text;const small=document.createElement('small');small.textContent='لمّة الربع';copy.append(small);box.append(copy,face);
+  const face=document.createElement('div');face.className='lm-motion-avatar';face.append(host?host.element(moodName):canvas());const copy=document.createElement('span');copy.textContent=text;const small=document.createElement('small');small.textContent='لمّة الربع';copy.append(small);box.append(copy,face);
   // Anchor reactions to existing feedback where possible, not on top of the scores or timers.
   const feedback=[...app.querySelectorAll('.sh-result,.sh-note,.vd,.au-box,.dh-status')].filter(e=>live(e)&&!e.querySelector('button,input')&&/إجابة|أجاب|خطأ|صحيح|يحصل|نقطة|انتهى الوقت|غلط|الوقت/.test(e.textContent)).at(-1);
   if(feedback){box.classList.add('lm-motion-inline');copy.remove();feedback.prepend(box)}else{document.body.append(box);box.classList.add('lm-motion-fallback')}toaster=box;
-  mascot.resizeDrawingSurfaceToCanvas();setMood(moodName);app.dataset.motionReaction=moodName;
+  if(!host){mascot.resizeDrawingSurfaceToCanvas();setMood(moodName)}app.dataset.motionReaction=moodName;
   gsap().then(g=>{if(!box.isConnected)return;if(!g){box.style.opacity='1';return}g.fromTo(box,{opacity:0,y:-8,scale:.94},{opacity:1,y:0,scale:1,duration:.21,ease:'power2.out'})});
   reactTimer=setTimeout(()=>{if(box!==toaster)return;park()},1450)
  })
@@ -83,7 +85,7 @@ function update(){
    if(k&&k!==lastGrid){lastGrid=k;sequence([...grid.querySelectorAll('.gc')],'grid')}
    if(changed)sequence([...app.querySelectorAll('.welcome,.hub-heading')])
  }else if(/lobby/.test(currStage)){
-   const heading=app.querySelector('h1');if(heading&&!app.querySelector('.lm-motion-lobby')){const n=document.createElement('span');n.className='lm-motion-lobby';heading.after(n);lottieHost(n,'lobby',{loop:true})}
+   const heading=app.querySelector('h1');if(heading&&!window.Misnad&&!app.querySelector('.lm-motion-lobby')){const n=document.createElement('span');n.className='lm-motion-lobby';heading.after(n);lottieHost(n,'lobby',{loop:true})}
    if(changed)sequence([...app.querySelectorAll('h1,h3,.ol-card,.room-card')])
  }else if(cur?.phase==='end'||app.querySelector('.lm-victory')){
    const end=app.querySelector('.lm-victory'),art=end?.querySelector('.lm-victory-art');

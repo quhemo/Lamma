@@ -5,10 +5,21 @@ let LM4_VIEW={key:''},LM4_HOST_T=0;
 const lm4Still=()=>document.hidden||!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
 const lm4Move=(el,frames,ms,easing='cubic-bezier(.2,.9,.25,1)',more={})=>!el||!el.animate||lm4Still()?null:el.animate(frames,{duration:ms,easing,...more});
 const lm4Buzz=p=>{try{if(!lm4Still())navigator.vibrate?.(p)}catch(e){}};
-const lm4Total=g=>g.id==='ikshifha'?30:g.id==='qaloo'?15:25;
+const lm4Total=g=>g.id==='ikshifha'?30:g.id==='qaloo'?(g.faceStage==='choose'?10:15):25;
 const lm4Won=g=>g.winner>=0&&g.earned>0;
 const lm4Times=g=>g.i===g.deck.length-1?2:1;
 const lm4Can=g=>g.id!=='qaloo'||!g.online&&!g.ai||lm4Mine(g)===g.turn;
+const lm4ActiveTeam=g=>g.id==='qaloo'?(g.faceStage==='buzz'?-1:g.turn):lm4Mine(g);
+const lm4ControlKey=g=>[lm4Can(g),g.turn,g.faceStage||'',g.faceTries||0].join('|');
+function lm4FaceControls(g,q){
+ if(!g.faceStage||g.phase!=='play')return '';
+ if(g.faceStage==='buzz'){
+  const ps=!g.online&&!g.ai?[0,1]:[lm4Mine(g)];
+  return '<div class="lm4-duel" role="group" aria-label="مواجهة الجرس"><p>مين أسرع؟ اضغط الجرس قبل الخصم!</p><div class="lm4-bells">'+ps.map(p=>'<button type="button" class="dh-bell lm4-bell" style="--team:'+COL[p%5]+';--dark:#1b362c" onclick="lm4FacePress('+p+')"><span aria-hidden="true">🔔</span><b>'+esc(g.names[p])+'</b><small>اضغط الجرس</small></button>').join('')+'</div></div>';
+ }
+ if(g.faceStage==='choose')return '<div class="lm4-duel"><p>'+esc(g.names[g.turn])+' فاز بالمواجهة.</p>'+(lm4Can(g)?'<div class="lm4-bells"><button type="button" class="big" onclick="lm4Send(\'play\')">نكمل الجولة</button><button type="button" class="big x" onclick="lm4Send(\'pass\')">نمرّرها</button></div>':'<p class="msg">بانتظار اختيار الفريق…</p>')+'</div>';
+ return '<div class="lm4-duel"><p>'+esc(g.faceStage==='first'?'الإجابة الأولى لـ '+g.names[g.turn]:'فرصة '+g.names[g.turn]+' يجيب أعلى')+'</p>'+lm4Controls(g,q)+'</div>';
+}
 const lm4Gaps=q=>Math.max(1,(q.prompt.match(/…/g)||[]).length);
 /* Two blanks: the last word fills the second one unless the entry says otherwise. */
 const lm4Pieces=q=>{if(lm4Gaps(q)<2)return [q.answers[0]];if(q.fill)return q.fill;const w=q.answers[0].split(' ');return [w.slice(0,-1).join(' '),w.at(-1)]};
@@ -20,7 +31,7 @@ const LM4_SAY={
  qaloo:{play:'فكّر باللي يقوله أغلب الناس.',steal:'الرصيد كله على إجابة وحدة!',hit:'موجودة على اللوحة!'},
  wrong:['قريبة؟ لا والله بعيدة.','مو هي، خذ نفس.','المجلس ساكت… مو هي.'],late:'باقي خمس ثواني!',type:'أسمعك، كمّل…'
 };
-const lm4Line=(g,q)=>g.id==='kamilha'?LM4_SAY.kamilha[q.kind]:g.id==='ikshifha'?LM4_SAY.ikshifha[q.category]:g.steal?LM4_SAY.qaloo.steal:LM4_SAY.qaloo.play;
+const lm4Line=(g,q)=>g.id==='kamilha'?LM4_SAY.kamilha[q.kind]:g.id==='ikshifha'?LM4_SAY.ikshifha[q.category]:g.faceStage==='buzz'?'استعدوا للجرس!':g.faceStage==='choose'?'اختاروا تكملون أو تمررون!':g.faceStage?'نبغى الإجابة الأعلى!':g.steal?LM4_SAY.qaloo.steal:LM4_SAY.qaloo.play;
 /* Misnad sits beside the answer box, listens while you type and reacts to the real verdict. */
 function lm4Host(mood,line,ms=1500){
  const box=$('#lm4-host');if(!box)return;const face=box.querySelector('.ms-wrap'),say=$('#lm4-say');clearTimeout(LM4_HOST_T);
@@ -56,7 +67,7 @@ function lm4Snap(){
 
 /* ---------- Markup ---------- */
 function lm4Score(g){
- const pick=!g.online&&!g.ai&&g.id!=='qaloo'&&g.phase==='play',on=g.phase==='play'?(g.id==='qaloo'?g.turn:lm4Mine(g)):g.phase==='reveal'&&lm4Won(g)?g.winner:-1,tag=pick?'button':'div';
+ const pick=!g.online&&!g.ai&&g.id!=='qaloo'&&g.phase==='play',on=g.phase==='play'?(lm4ActiveTeam(g)):g.phase==='reveal'&&lm4Won(g)?g.winner:-1,tag=pick?'button':'div';
  return '<div class="sb lm4-sb">'+g.names.map((n,i)=>'<'+tag+(pick?' type="button" aria-pressed="'+(on===i)+'" onclick="lm4Select('+i+')"':'')+' class="tm'+(on===i?' on':'')+'" style="--c:'+COL[i%5]+'"><span>'+esc(n)+'</span><b>'+num(g.score[i])+'</b></'+tag+'>').join('')+'</div>';
 }
 function lm4Prompt(q,g){
@@ -74,7 +85,7 @@ const lm4Face=(g,a)=>'<em>'+esc(a.text)+'</em><b>'+num(a.points*lm4Times(g))+'</
 /* An unopened card carries no answer text at all, so nothing leaks to the page source or a screen reader. */
 const lm4Slot=(g,q,i,open)=>'<li class="lm4-slot'+(open?' open':'')+(g.opened.includes(i)?'':' is-late')+'" data-slot="'+i+'"><div class="lm4-flip"><span class="lm4-front"><i><u>'+num(i+1)+'</u></i></span><span class="lm4-back">'+(open?lm4Face(g,q.answers[i]):'')+'</span></div></li>';
 const lm4Strikes=g=>[0,1,2].map(i=>'<i class="'+(i<g.strikes?'hit':'')+'">✕</i>').join('');
-const lm4TurnText=g=>(g.steal?'فرصة السرقة لـ ':'الدور على ')+g.names[g.turn];
+const lm4TurnText=g=>g.faceStage==='buzz'?'مواجهة الجرس':g.faceStage==='choose'?'الاختيار لـ '+g.names[g.turn]:g.faceStage?'المواجهة · '+g.names[g.turn]:(g.steal?'فرصة السرقة لـ ':'الدور على ')+g.names[g.turn];
 const lm4Ladder=n=>Array.from({length:11},(_,i)=>'<i class="'+(i>=12-n?'off':'')+'"></i>').join('');
 function lm4Board(g,q){
  const reveal=g.phase==='reveal';
@@ -83,7 +94,7 @@ function lm4Board(g,q){
   const n=reveal?LM4_VIEW.shown||12:lm4Shown(g),open=reveal&&lm4Still()?g.tile:g.tile.slice(0,n);
   return '<div class="lm4-tag"><span>'+LM4_CATS[q.category]+'</span><span class="lm4-ladder" aria-hidden="true">'+lm4Ladder(n)+'</span><b class="lm4-src" id="lm4-value">'+num(reveal?g.earned:lm4Pts(g))+'</b></div><h2>'+(reveal?esc(q.name):{people:'مين في الصورة؟',flags:'علم أي دولة؟'}[q.category]||'وش هالشعار؟')+'</h2><div class="lm4-picture"><img draggable="false" alt="'+(reveal?esc(q.name):'صورة التحدي تنكشف بالتدريج')+'" src="'+esc(q.image)+'"><div class="lm4-tiles">'+lm4Tiles(open)+'</div></div>';
  }
- return '<h2>'+esc(q.prompt)+'</h2><div class="lm4-pot"><small>رصيد الجولة'+(lm4Times(g)>1?' · دبل':'')+'</small><b class="lm4-src" id="lm4-pot">'+num(g.pot)+'</b><span id="lm4-strikes" role="img" aria-label="الأخطاء '+num(g.strikes)+' من ٣">'+lm4Strikes(g)+'</span></div><ol class="lm4-board">'+q.answers.map((_,i)=>lm4Slot(g,q,i,(LM4_VIEW.opened||g.opened).includes(i)||reveal&&lm4Still())).join('')+'</ol>'+(reveal?'':'<p class="lm4-turn" id="lm4-turn">'+esc(lm4TurnText(g))+'</p>');
+ return '<h2>'+esc(q.prompt)+'</h2>'+(!reveal?'<div id="lm4-face-controls" data-k="'+lm4ControlKey(g)+'">'+lm4FaceControls(g,q)+'</div>':'')+'<div class="lm4-pot"><small>رصيد الجولة'+(lm4Times(g)>1?' · دبل':'')+'</small><b class="lm4-src" id="lm4-pot">'+num(g.pot)+'</b><span id="lm4-strikes" role="img" aria-label="الأخطاء '+num(g.strikes)+' من ٣">'+lm4Strikes(g)+'</span></div><ol class="lm4-board">'+q.answers.map((_,i)=>lm4Slot(g,q,i,(LM4_VIEW.opened||g.opened).includes(i)||reveal&&lm4Still())).join('')+'</ol>'+(reveal?'':'<p class="lm4-turn" id="lm4-turn">'+esc(lm4TurnText(g))+'</p>');
 }
 function lm4Controls(g,q){
  const can=lm4Can(g),control=!g.online||OL.host,two=g.id==='kamilha'&&lm4Gaps(q)>1;
@@ -94,7 +105,7 @@ function lm4Controls(g,q){
 }
 
 /* ---------- Drawing ---------- */
-const lm4Seen=g=>({opened:g.opened.slice(),strikes:g.strikes,miss:(g.miss||[]).slice(),steal:g.steal,shown:g.id==='ikshifha'?lm4Shown(g):0,late:false});
+const lm4Seen=g=>({opened:g.opened.slice(),strikes:g.strikes,miss:(g.miss||[]).slice(),steal:g.steal,faceStage:g.faceStage,shown:g.id==='ikshifha'?lm4Shown(g):0,late:false});
 const lm4ViewKey=(g,phase=g.phase)=>[g.id,g.mid,g.i,phase].join('|');
 function lm4Draw(){
  const g=LM4;if(!lm4Active(g))return;const key=lm4ViewKey(g),panel=$('#lm4-panel');
@@ -117,12 +128,12 @@ function lm4Draw(){
   app.innerHTML=top+'<section class="lm4-verdict'+(won?' is-won':'')+'" role="status"><div class="lm4-face" aria-hidden="true">'+face(won?rival?'idle':'happy':'sad')+'</div><div><h2>'+esc(g.note)+'</h2>'+(won?'<p>'+esc(g.names[g.winner])+' <strong>+'+num(g.earned)+'</strong></p>':'<p>بدون نقاط هالجولة</p>')+'</div></section>'+(control?'<button class="big" onclick="lm4Send(\'next\')">'+(g.i+1===g.deck.length?'النتيجة النهائية':'الجولة التالية')+'</button>':'<p class="msg">بانتظار المضيف</p>');
   lm4Ending(g,q);return;
  }
- app.innerHTML=top+'<div class="lm4-host" id="lm4-host"><div class="lm4-face" aria-hidden="true">'+face(g.steal?'think':'idle')+'</div><p id="lm4-say">'+lm4Line(g,q)+'</p></div><p id="lm4-feedback" role="status">'+esc(g.note||(!g.online&&!g.ai&&g.id!=='qaloo'?'اضغط اسم فريقك فوق، ثم جاوب':''))+'</p><div id="lm4-controls" data-k="'+lm4Can(g)+'|'+g.turn+'">'+lm4Controls(g,q)+'</div>';
+ app.innerHTML=top+'<div class="lm4-host" id="lm4-host"><div class="lm4-face" aria-hidden="true">'+face(g.steal?'think':'idle')+'</div><p id="lm4-say">'+lm4Line(g,q)+'</p></div><p id="lm4-feedback" role="status">'+esc(g.note||(!g.online&&!g.ai&&g.id!=='qaloo'?'اضغط اسم فريقك فوق، ثم جاوب':''))+'</p><div id="lm4-controls" data-k="'+lm4ControlKey(g)+'">'+(g.id==='qaloo'&&g.faceStage?'':lm4Controls(g,q))+'</div>';
  const next=g.id==='ikshifha'&&LM4_REVEAL[g.deck[g.i+1]];if(next&&typeof Image==='function')new Image().src=next.image;
 }
 /* Compares the drawn round with the new state: works the same for the host, a guest and the AI's move. */
 function lm4Patch(g){
- const was=LM4_VIEW,q=lm4Q(g),panel=$('#lm4-panel'),mine=lm4Mine(g),active=g.id==='qaloo'?g.turn:mine,rows=app.querySelectorAll('.lm4-sb>.tm');
+ const was=LM4_VIEW,q=lm4Q(g),panel=$('#lm4-panel'),mine=lm4Mine(g),active=lm4ActiveTeam(g),rows=app.querySelectorAll('.lm4-sb>.tm');
  rows.forEach((e,i)=>{e.classList.toggle('on',i===active);if(e.hasAttribute('aria-pressed'))e.setAttribute('aria-pressed',String(i===active))});
  const ban=$('#lm4-ban'),html=g.online?ng2Banner(g):'';if(ban&&g.online&&ban.dataset.html!==html){ban.dataset.html=html;ban.innerHTML=html}
  const fb=$('#lm4-feedback');if(fb&&g.note&&fb.textContent!==g.note)fb.textContent=g.note;
@@ -133,8 +144,11 @@ function lm4Patch(g){
   if(missed===mine){lm4Buzz(35);if(g.online&&!OL.host)lm4Snap()}
  }
  if(g.id==='qaloo'){
-  const box=$('#lm4-controls'),ck=lm4Can(g)+'|'+g.turn,shared=!g.online&&!g.ai;
-  if(box&&box.dataset.k!==ck){box.dataset.k=ck;if(!shared)box.innerHTML=lm4Controls(g,q)}
+  const box=$('#lm4-controls'),faceBox=$('#lm4-face-controls'),ck=lm4ControlKey(g),shared=!g.online&&!g.ai;
+  if(faceBox&&faceBox.dataset.k!==ck){faceBox.dataset.k=ck;faceBox.innerHTML=lm4FaceControls(g,q)}
+  if(box&&box.dataset.k!==ck){box.dataset.k=ck;if(g.faceStage||was.faceStage||!shared)box.innerHTML=g.faceStage?'':lm4Controls(g,q)}
+  if(was.faceStage==='buzz'&&g.faceStage==='first'){lm4Buzz([25,40,25]);if(typeof lmSfxPlay==='function')lmSfxPlay('bell');lm4Host('think',lm4Line(g,q),0)}
+  if(was.faceStage!==g.faceStage&&!(was.faceStage==='buzz'&&g.faceStage==='first'))lm4Host('idle',lm4Line(g,q),0);
   const turn=$('#lm4-turn');if(turn)turn.textContent=lm4TurnText(g);
   g.opened.filter(i=>!was.opened?.includes(i)).forEach(i=>{lm4Flip(g,q,i,0);lm4Host('happy',LM4_SAY.qaloo.hit);lm4Buzz(18)});
   const pot=$('#lm4-pot');if(pot&&pot.textContent!==num(g.pot)){pot.textContent=num(g.pot);lm4Move(pot,[{transform:'scale(1)'},{transform:'scale(1.32)'},{transform:'scale(1)'}],340,'cubic-bezier(.2,1.4,.4,1)',{delay:260})}
@@ -174,6 +188,7 @@ function lm4Paint(g){
   if(value&&value.textContent!==pts){value.textContent=pts;app.querySelectorAll('.lm4-ladder i').forEach((e,i)=>e.classList.toggle('off',i>=12-n));lm4Move(value,[{transform:'translateY(-7px)',opacity:.3},{transform:'none',opacity:1}],220)}
   LM4_VIEW.shown=n;
  }
+ app.querySelectorAll('.lm4-bell').forEach(b=>{b.disabled=!left});
  const b=$('#lm4-submit');if(b){const busy=now<g.cool[lm4Mine(g)],off=busy||!left,label=busy?'مقفول':'تأكيد';if(b.disabled!==off)b.disabled=off;if(b.textContent!==label){b.textContent=label;if(!busy)$('#lm4-feedback')?.classList.remove('is-wrong')}}
  if(g.id!=='qaloo')app.querySelectorAll('.lm4-sb>.tm').forEach((e,i)=>{const lock=now<g.cool[i];if(e.classList.contains('is-locked')!==lock)e.classList.toggle('is-locked',lock)});
  return left;

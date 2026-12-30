@@ -241,3 +241,7 @@ The exact file pages below state the listed public domain or open-license status
 - **أحمد زويل** — [Ahmed Zewail (2010) (cropped).jpg](https://commons.wikimedia.org/wiki/File:Ahmed_Zewail_%282010%29_%28cropped%29.jpg); CC BY 2.0; SFU – University Communications; resized to maximum 480 px; no changes to content.
 - **ألبرت أينشتاين** — [Albert Einstein (LOC).jpg](https://commons.wikimedia.org/wiki/File:Albert_Einstein_%28LOC%29.jpg); Public Domain Mark; Orren Jack Turner / Library of Congress; resized to maximum 480 px; no changes to content.
 - **إسحاق نيوتن** — [Sir Isaac Newton (1643-1727).jpg](https://commons.wikimedia.org/wiki/File:Sir_Isaac_Newton_%281643-1727%29.jpg); Public domain; Godfrey Kneller; resized to maximum 480 px; no changes to content.
+
+
+## 30 December 2026: 20 additional flags
+Added standard country flags from [flag-icons v7.5.0](https://github.com/lipis/flag-icons/tree/v7.5.0/flags/4x3); MIT notice retained in `lm4-reveal/FLAG-ICONS-LICENSE.txt`. No additional logos or portraits.

@@ -3705,4 +3705,25 @@ const LM4_REVEAL = [
     "category": "people",
     "image": "assets/lm4-reveal/people-newton.jpg"
   }
+,
+{"name":"ألبانيا","answers":["ألبانيا","Albania"],"category":"flags","image":"assets/lm4-reveal/flag-al.svg"},
+{"name":"أرمينيا","answers":["أرمينيا","Armenia"],"category":"flags","image":"assets/lm4-reveal/flag-am.svg"},
+{"name":"أذربيجان","answers":["أذربيجان","Azerbaijan"],"category":"flags","image":"assets/lm4-reveal/flag-az.svg"},
+{"name":"جورجيا","answers":["جورجيا","Georgia"],"category":"flags","image":"assets/lm4-reveal/flag-ge.svg"},
+{"name":"قيرغيزستان","answers":["قيرغيزستان","Kyrgyzstan","قرغيزستان","كيرغيزستان"],"category":"flags","image":"assets/lm4-reveal/flag-kg.svg"},
+{"name":"طاجيكستان","answers":["طاجيكستان","Tajikistan"],"category":"flags","image":"assets/lm4-reveal/flag-tj.svg"},
+{"name":"تركمانستان","answers":["تركمانستان","Turkmenistan"],"category":"flags","image":"assets/lm4-reveal/flag-tm.svg"},
+{"name":"لاوس","answers":["لاوس","Laos"],"category":"flags","image":"assets/lm4-reveal/flag-la.svg"},
+{"name":"كمبوديا","answers":["كمبوديا","Cambodia"],"category":"flags","image":"assets/lm4-reveal/flag-kh.svg"},
+{"name":"ميانمار","answers":["ميانمار","Myanmar","بورما"],"category":"flags","image":"assets/lm4-reveal/flag-mm.svg"},
+{"name":"بروناي","answers":["بروناي","Brunei"],"category":"flags","image":"assets/lm4-reveal/flag-bn.svg"},
+{"name":"تيمور الشرقية","answers":["تيمور الشرقية","Timor-Leste","تيمور-ليشتي"],"category":"flags","image":"assets/lm4-reveal/flag-tl.svg"},
+{"name":"قبرص","answers":["قبرص","Cyprus"],"category":"flags","image":"assets/lm4-reveal/flag-cy.svg"},
+{"name":"مالطا","answers":["مالطا","Malta"],"category":"flags","image":"assets/lm4-reveal/flag-mt.svg"},
+{"name":"لوكسمبورغ","answers":["لوكسمبورغ","Luxembourg"],"category":"flags","image":"assets/lm4-reveal/flag-lu.svg"},
+{"name":"مولدوفا","answers":["مولدوفا","Moldova"],"category":"flags","image":"assets/lm4-reveal/flag-md.svg"},
+{"name":"الجبل الأسود","answers":["الجبل الأسود","Montenegro"],"category":"flags","image":"assets/lm4-reveal/flag-me.svg"},
+{"name":"مقدونيا الشمالية","answers":["مقدونيا الشمالية","North Macedonia","مقدونيا"],"category":"flags","image":"assets/lm4-reveal/flag-mk.svg"},
+{"name":"أندورا","answers":["أندورا","Andorra"],"category":"flags","image":"assets/lm4-reveal/flag-ad.svg"},
+{"name":"سان مارينو","answers":["سان مارينو","San Marino"],"category":"flags","image":"assets/lm4-reveal/flag-sm.svg"}
 ];

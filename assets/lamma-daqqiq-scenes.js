@@ -96,6 +96,7 @@ const DQ_PLACES={
   bg:t=>dqWall(['#efe0b9','#cadfe6','#e6cfd6'][t],'#a98258')+dqR(20,18,228,50,'#285843',4)+dqL('M40 36h70M40 50h44M150 34l16 18 16-18Z',DQ_CREAM,2.6)+dqR(16,112,238,8,'#7a4a20',3)+dqR(258,172,94,11,'#c98b45',3)+dqR(266,183,78,48,'#8a5a2b')+dqR(14,204,222,11,'#4aa3e0',3)+dqL('M28 215v34M222 215v34',DQ_INK,5)+dqL('M0 262h360','#ffffff60',2)}
 };
 const DQ_IDS=Object.keys(DQ_PLACES).flatMap(p=>Array.from({length:DQ_PER},(_,i)=>'dq-'+p+'-'+String(i+1).padStart(2,'0')));
+DQ_IDS.push(...["dq-majlis-25","dq-majlis-26","dq-majlis-27","dq-majlis-28","dq-majlis-29","dq-majlis-30","dq-majlis-31","dq-majlis-32","dq-desk-25","dq-desk-26","dq-desk-27","dq-desk-28","dq-desk-29","dq-desk-30","dq-desk-31","dq-desk-32","dq-market-25","dq-market-26","dq-market-27","dq-market-28","dq-market-29","dq-market-30","dq-market-31","dq-market-32","dq-picnic-25","dq-picnic-26","dq-picnic-27","dq-picnic-28","dq-picnic-29","dq-picnic-30","dq-picnic-31","dq-picnic-32","dq-stadium-25","dq-stadium-26","dq-stadium-27","dq-stadium-28","dq-stadium-29","dq-stadium-30","dq-stadium-31","dq-stadium-32","dq-garden-25","dq-garden-26","dq-garden-27","dq-garden-28","dq-garden-29","dq-garden-30","dq-garden-31","dq-garden-32","dq-beach-25","dq-beach-26"]);
 const DQ_KNOWN=new Set(DQ_IDS),dqCache=new Map();
 
 function dqRandom(id){

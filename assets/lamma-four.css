@@ -120,3 +120,12 @@
 @keyframes lm4-drop{from{opacity:1;rotate:0deg;translate:0 0}}
 @keyframes lm4-half{to{transform:translate(var(--hx),44px) rotate(var(--hr));opacity:0}}
 @keyframes lm4-rise{from{transform:translateY(12px);opacity:0}}
+
+/* Qaloo face-off, kept directly under the question rather than below the board. */
+#app .lm4-duel{margin:10px 0 14px;padding:10px;border:1px solid #b1a16a;border-radius:14px;background:#173a2e}
+#app .lm4-duel p{margin:0 0 8px;text-align:center;font-weight:700;color:#f8e7b4;overflow-wrap:anywhere}
+#app .lm4-bells{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:9px}
+#app .lm4-bell{min-width:0;width:100%;min-height:74px;gap:3px;overflow-wrap:anywhere;margin:0;padding:8px;touch-action:manipulation}
+#app .lm4-bell span{font-size:25px;line-height:1.1}#app .lm4-bell b{font-size:15px;max-width:100%}#app .lm4-bell small{font-size:12px}
+#app .lm4-bell:active:not(:disabled){transform:translateY(4px);box-shadow:0 2px 0 var(--dark)}
+#app .lm4-duel .big{margin:4px 0 0;min-height:44px;padding:8px;font-size:15px}

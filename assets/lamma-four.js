@@ -3,7 +3,7 @@ const LM4_IDS=['kamilha','ikshifha','qaloo'];
 const LM4_META={
   kamilha:{name:'كملها',desc:'كمّل المثل أو صحّح الكلمة الغلط. أسرع إجابة صحيحة تكسب النقاط.'},
   ikshifha:{name:'اكشفها',desc:'الصورة تنكشف مربعًا بعد مربع. جاوب بدري واكسب نقاط أكثر!'},
-  qaloo:{name:'وش قالوا؟',desc:'فريقان يتوقعان الإجابات الشائعة في لوحة لمّة. ثلاث أخطاء وتعطي الخصم فرصة السرقة.'}
+  qaloo:{name:'وش قالوا؟',desc:'اضغطوا الجرس أول! الإجابة الأعلى ترتيبًا تحسم المواجهة، ثم ثلاث أخطاء تعطي الخصم فرصة السرقة.'}
 };
 const LM4_KINDS={all:'متنوعة',easy:'سهل',medium:'متوسط',hard:'صعب',meaning:'من المعنى',trap:'مثل ملغوم'};
 const LM4_CATS={all:'الكل',flags:'أعلام',brands:'شركات',clubs:'أندية',people:'شخصيات'};
@@ -56,12 +56,12 @@ function lm4Setup(id,keep=false){
   const chips=(k,opts)=>'<div class="ch">'+opts.map(([v,l])=>'<button class="'+(s[k]==v?'on':'')+'" onclick="lm4SaveNames();lm4Set(\''+k+'\','+JSON.stringify(v).replace(/"/g,'&quot;')+')">'+l+'</button>').join('')+'</div>';
   app.innerHTML='<h1 class="lm-game-heading" data-lm-done="1"><span class="lm-heading-art" aria-hidden="true">'+(ART[id]||'')+'</span>'+LM4_META[id].name+'</h1><p>'+LM4_META[id].desc+'</p>'+ng2SetupMode()+
     '<h3>عدد الجولات</h3>'+chips('rounds',[[3,'٣'],[5,'٥'],[8,'٨']])+
-    (id!=='qaloo'?'<h3>نوع التحدي</h3>'+chips('cat',Object.entries(lm4Choices(id))):'<p class="msg">إجابات لمّة مرتبة تحريريًا، وليست نتائج استطلاع حقيقي. الجولة الأخيرة دبل.</p>')+
+    (id!=='qaloo'?'<h3>نوع التحدي</h3>'+chips('cat',Object.entries(lm4Choices(id))):'<p class="msg">إجابات لمّة مرتبة تحريريًا، وليست نتائج استطلاع حقيقي. اضغط الجرس ثم حاول تجيب الأعلى ترتيبًا. الجولة الأخيرة دبل.</p>')+
     (!two?'<h3>عدد الفرق</h3>'+chips('teams',[[2,'٢'],[3,'٣'],[4,'٤']]):'')+
     '<h3>'+ (ai?'اسمك':'أسماء الفرق')+'</h3>'+Array.from({length:ai?1:two?2:s.teams},(_,i)=>'<input id="lm4-name-'+i+'" maxlength="20" value="'+esc(s.names[i])+'" aria-label="اسم الفريق '+num(i+1)+'">').join('')+'<button class="big" onclick="lm4Start()">ابدأوا</button>'+(id==='ikshifha'?'<p class="lm4-credit"><a href="assets/lamma-four-reveal-sources.md" target="_blank" rel="noopener">مصادر الصور والتراخيص</a></p>':'');
 }
 function lm4SaveNames(){for(let i=0;i<4;i++){let e=$('#lm4-name-'+i);if(e)LM4_SET.names[i]=e.value.trim().slice(0,20)||'فريق '+num(i+1)}}
-function lm4Cfg(id){return '<h3>عدد الجولات</h3>'+olCh('rounds',[[3,'٣'],[5,'٥'],[8,'٨']])+(id==='qaloo'?'<p class="msg">ترتيب تحريري لإجابات لمّة · آخر جولة دبل</p>':'<h3>نوع التحدي</h3>'+olCh('cat',Object.entries(lm4Choices(id))))}
+function lm4Cfg(id){return '<h3>عدد الجولات</h3>'+olCh('rounds',[[3,'٣'],[5,'٥'],[8,'٨']])+(id==='qaloo'?'<p class="msg">ترتيب تحريري لإجابات لمّة · مواجهة الجرس · آخر جولة دبل</p>':'<h3>نوع التحدي</h3>'+olCh('cat',Object.entries(lm4Choices(id))))}
 function lm4Start(){lm4SaveNames();let s=LM4_SET,ai=hubFilter==='ai';lm4New(s.id,ai?[s.names[0],'الذكاء الاصطناعي']:s.names.slice(0,s.id==='qaloo'?2:s.teams),s,false,ai)}
 function lm4NetGo(id){if(!OL.host||!OL.on)return;let ps=Object.values(OL.room?.pl||{}).sort((a,b)=>a.i-b.i);if(ps.length<2||ps.some((p,i)=>p.i!==i))return;lm4New(id,ps.map(p=>String(p.n).slice(0,20)),OL.cfg,true,false)}
 function lm4New(id,names,cfg,online,ai){
@@ -70,12 +70,61 @@ function lm4New(id,names,cfg,online,ai){
   LM4={id,online,ai,level:ng2Level,names,score:names.map(()=>0),i:0,deck:lm4Deck(id,b,pool,limitRounds(cfg.rounds,5),cat),mid:online?OL.mid:Date.now(),rev:0,phase:'play',selected:0};
   app.dataset.view=id;lm4Round();
 }
-function lm4Round(){const g=LM4;Object.assign(g,{phase:'play',rev:g.rev+1,started:Date.now(),deadline:Date.now()+(g.id==='ikshifha'?30000:g.id==='qaloo'?15000:25000),tile:lm4Shuffle(Array.from({length:12},(_,i)=>i)),cool:g.names.map(()=>0),turn:g.i%2,opened:[],strikes:0,pot:0,steal:false,winner:-1,earned:0,note:'',seq:g.names.map(()=>-1),miss:g.names.map(()=>0),tried:null,how:'',selected:0,aiDue:0});lm4Commit()}
+function lm4Round(){const g=LM4;Object.assign(g,{phase:'play',rev:g.rev+1,started:Date.now(),deadline:Date.now()+(g.id==='ikshifha'?30000:g.id==='qaloo'?15000:25000),tile:lm4Shuffle(Array.from({length:12},(_,i)=>i)),cool:g.names.map(()=>0),turn:g.i%2,opened:[],strikes:0,pot:0,steal:false,winner:-1,earned:0,note:'',seq:g.names.map(()=>-1),miss:g.names.map(()=>0),tried:null,how:'',selected:0,aiDue:0,faceStage:g.id==='qaloo'?'buzz':'',faceFirst:-1,faceRank:-1,faceTries:0});if(g.id==='qaloo')g.deadline=Date.now()+15000;lm4Commit()}
 function lm4Commit(){const g=LM4;if(!lm4Active(g))return;if(g.online&&OL.host&&OL.ref){OL.ref.update({ph:'play',mid:g.mid,st:JSON.stringify(g)}).catch(()=>{const e=$('#lm4-feedback');if(e)e.textContent='تعذر مزامنة الجولة، تحقق من الاتصال'})}lm4Draw();lm4Schedule()}
-function lm4Valid(g,id){return g&&g.id===id&&g.online===true&&Array.isArray(g.names)&&g.names.length>=2&&g.names.length<=(id==='qaloo'?2:4)&&g.names.every(x=>typeof x==='string'&&x.length<=20)&&Array.isArray(g.score)&&g.score.length===g.names.length&&g.score.every(Number.isFinite)&&Array.isArray(g.deck)&&g.deck.length>=1&&g.deck.length<=8&&g.deck.every(i=>Number.isInteger(i)&&lm4Bank(id)[i])&&Number.isInteger(g.i)&&g.i>=0&&g.i<g.deck.length&&['play','reveal','end'].includes(g.phase)&&Array.isArray(g.tile)&&g.tile.length===12&&new Set(g.tile).size===12&&g.tile.every(i=>Number.isInteger(i)&&i>=0&&i<12)&&Number.isFinite(g.deadline)&&Number.isFinite(g.started)&&Array.isArray(g.cool)&&g.cool.length===g.names.length&&Array.isArray(g.opened)&&g.opened.every(i=>Number.isInteger(i)&&i>=0&&i<8)&&Number.isInteger(g.turn)&&g.turn>=0&&g.turn<g.names.length}
+function lm4Valid(g,id){return g&&g.id===id&&g.online===true&&Array.isArray(g.names)&&g.names.length>=2&&g.names.length<=(id==='qaloo'?2:4)&&g.names.every(x=>typeof x==='string'&&x.length<=20)&&Array.isArray(g.score)&&g.score.length===g.names.length&&g.score.every(Number.isFinite)&&Array.isArray(g.deck)&&g.deck.length>=1&&g.deck.length<=8&&g.deck.every(i=>Number.isInteger(i)&&lm4Bank(id)[i])&&Number.isInteger(g.i)&&g.i>=0&&g.i<g.deck.length&&['play','reveal','end'].includes(g.phase)&&Array.isArray(g.tile)&&g.tile.length===12&&new Set(g.tile).size===12&&g.tile.every(i=>Number.isInteger(i)&&i>=0&&i<12)&&Number.isFinite(g.deadline)&&Number.isFinite(g.started)&&Array.isArray(g.cool)&&g.cool.length===g.names.length&&Array.isArray(g.opened)&&g.opened.every(i=>Number.isInteger(i)&&i>=0&&i<8)&&Number.isInteger(g.turn)&&g.turn>=0&&g.turn<g.names.length&&(id!=='qaloo'||g.faceStage===undefined||['','buzz','first','second','choose'].includes(g.faceStage)&&Number.isInteger(g.faceFirst)&&g.faceFirst>=-1&&g.faceFirst<2&&Number.isInteger(g.faceRank)&&g.faceRank>=-1&&g.faceRank<8&&Number.isInteger(g.faceTries)&&g.faceTries>=0&&g.faceTries<=2)}
 function lm4NetView(id,raw){try{const g=JSON.parse(raw);if(!lm4Valid(g,id)||g.mid!==Number(OL.room?.mid))throw Error('state');LM4=g;app.dataset.view=id;lm4Draw();lm4Schedule()}catch(e){app.innerHTML='<p class="er">تعذر مزامنة اللعبة. تأكدوا من استخدام نفس الإصدار.</p><button class="big x" onclick="olLeave()">رجوع</button>'}}
 function lm4Send(a,v=''){let g=LM4;if(!lm4Active(g))return;let p=lm4Mine(g);if(g.online){let data=JSON.stringify({m:g.mid,r:g.rev,i:g.i,v:String(v).slice(0,100),s:Date.now()*1000+(LM4_SEQ++%1000)});if(OL.host)lm4NetHost(p,a,data);else OL.ref.child('acts').push({p,a,v:data}).catch(()=>{})}else lm4Action(g,p,a,v)}
 function lm4NetHost(p,a,raw){const g=LM4;if(!OL.host||!lm4Active(g)||!g.online||!Number.isInteger(p)||p<0||p>=g.names.length)return;let x;try{x=JSON.parse(raw)}catch(e){return}if(x.m!==g.mid||x.i!==g.i||x.r!==g.rev||typeof x.v!=='string'||x.v.length>100||!Number.isSafeInteger(x.s)||x.s<=(g.seq[p]??-1))return;g.seq[p]=x.s;lm4Action(g,p,a,x.v)}
+/* Qaloo face-off: only the host resolves the first bell. A phase revision
+   invalidates any late/duplicate action from a prior buzz, answer or choice. */
+const lm4FaceTime=g=>g.faceStage==='choose'?10:15;
+function lm4FaceStage(g,stage,turn,note){
+ g.faceStage=stage;g.turn=turn;g.note=note;g.rev++;g.aiDue=0;g.deadline=Date.now()+lm4FaceTime(g)*1000;g.tried=null;lm4Commit();
+}
+function lm4FacePress(p){
+ const g=LM4;if(!lm4Active(g)||g.id!=='qaloo'||g.phase!=='play'||g.faceStage!=='buzz')return;
+ if(g.online||g.ai){if(p===lm4Mine(g))lm4Send('buzz')}else lm4Action(g,p,'buzz','');
+}
+function lm4FaceAward(g,p){
+ lm4FaceStage(g,'choose',p,g.names[p]+' فاز بالمواجهة! يختار يلعب أو يمرّر.');
+}
+function lm4FaceRetry(g){
+ if(++g.faceTries>=2){lm4Finish(g,-1,0,'ما انكشفت أي إجابة في المواجهة','skip');return}
+ g.faceFirst=-1;g.faceRank=-1;
+ lm4FaceStage(g,'buzz',g.i%2,'ولا إجابة على اللوحة! جولة جرس جديدة.');
+}
+function lm4FaceGuess(g,p,ix){
+ const q=lm4Q(g);
+ if(ix>=0&&!g.opened.includes(ix)){g.opened.push(ix);g.pot+=q.answers[ix].points*(g.i===g.deck.length-1?2:1)}
+ if(g.faceStage==='first'){
+  g.faceRank=ix;
+  if(ix===0){lm4FaceAward(g,p);return}
+  lm4FaceStage(g,'second',1-p,ix>=0?'إجابة موجودة! هل يجيب الخصم أعلى؟':'الإجابة غير موجودة؛ فرصة للفريق الثاني');
+ }else{
+  if(ix<0&&g.faceRank<0){lm4FaceRetry(g);return}
+  // Lower index = a higher-ranked answer. Identical answers are rejected before here.
+  lm4FaceAward(g,ix>=0&&(g.faceRank<0||ix<g.faceRank)?p:g.faceFirst);
+ }
+}
+function lm4FaceAction(g,p,a,v){
+ if(g.faceStage==='buzz'){
+  if(a!=='buzz')return;
+  g.faceFirst=p;g.faceRank=-1;
+  lm4FaceStage(g,'first',p,g.names[p]+' ضغط الجرس أول!');
+  return;
+ }
+ if(p!==g.turn)return;
+ if(g.faceStage==='choose'){
+  if(a==='play'||a==='pass')lm4FaceStage(g,'',a==='play'?p:1-p,a==='play'?'كمّلوا باقي الإجابات!':'تم تمرير الجولة للفريق الثاني');
+  return;
+ }
+ if(!['first','second'].includes(g.faceStage)||!['guess','pass'].includes(a))return;
+ const q=lm4Q(g),k=lm4Key(v);if(a==='guess'&&!k)return;
+ let ix=a==='pass'?-1:lm4Find(q.answers.map(x=>[x.text,...(x.aliases||[])]),v);
+ if(ix>=0&&g.opened.includes(ix)){g.note='الإجابة مفتوحة من قبل، جرّب غيرها';lm4Commit();return}
+ lm4FaceGuess(g,p,ix);
+}
 function lm4Action(g,p,a,v){
   if(!lm4Active(g)||!Number.isInteger(p)||p<0||p>=g.names.length)return;
   if(g.phase==='end'){if(a==='restart'&&(!g.online||p===0)){if(g.online)lm4NetGo(g.id);else lm4Setup(g.id,LM4_SET.id===g.id)}return}
@@ -83,6 +132,7 @@ function lm4Action(g,p,a,v){
   if(Date.now()>=g.deadline){lm4Timeout(g);return}
   if(g.ai&&p===1)g.aiDue=0;
   if(g.id==='qaloo'){
+    if(g.faceStage){lm4FaceAction(g,p,a,v);return}
     if(p!==g.turn||!['guess','pass'].includes(a))return;const q=lm4Q(g),k=lm4Key(v);if(a==='guess'&&!k)return;
     const ix=a==='pass'?-1:lm4Find(q.answers.map(x=>[x.text,...(x.aliases||[])]),v);g.tried=a==='pass'?null:{p,t:String(v).trim().slice(0,40)};
     if(ix>=0&&g.opened.includes(ix)){g.note='الإجابة مفتوحة من قبل، جرّب غيرها';lm4Commit();return}
@@ -96,9 +146,12 @@ function lm4Action(g,p,a,v){
   if(lm4Right(g,q,v)){lm4Finish(g,p,g.id==='kamilha'?q.points:lm4Pts(g),'✓ إجابة صحيحة!','solve');return}
   g.cool[p]=Date.now()+3000;(g.miss??=g.names.map(()=>0))[p]++;g.note='✗ '+g.names[p]+': مو هي، قفل ثلاث ثوانٍ';lm4Commit()
 }
-function lm4Timeout(g){if(g.phase!=='play')return;if(g.id!=='qaloo'){lm4Finish(g,-1,0,'انتهى الوقت','time');return}g.tried=null;if(g.steal){lm4Finish(g,1-g.turn,g.pot,'انتهت فرصة السرقة','held');return}g.strikes++;if(g.strikes===3){g.steal=true;g.turn=1-g.turn;g.note='فرصة السرقة!'}else g.note='انتهى الوقت · محاولة خاطئة';g.deadline=Date.now()+15000;lm4Commit()}
-function lm4Finish(g,p,pts,note,how=''){if(g.phase!=='play')return;g.phase='reveal';g.how=how;g.winner=p;g.earned=pts;g.note=note;g.rev++;if(p>=0)g.score[p]+=pts;lm4Commit()}
+function lm4Timeout(g){if(g.phase!=='play')return;if(g.id!=='qaloo'){lm4Finish(g,-1,0,'انتهى الوقت','time');return}if(g.faceStage==='buzz'){lm4Finish(g,-1,0,'انتهى وقت الجرس','time');return}
+ if(g.faceStage==='choose'){lm4FaceStage(g,'',g.turn,'انتهى وقت الاختيار، الفريق الفائز يكمل الجولة');return}
+ if(g.faceStage){lm4FaceGuess(g,g.turn,-1);return}
+ g.tried=null;if(g.steal){lm4Finish(g,1-g.turn,g.pot,'انتهت فرصة السرقة','held');return}g.strikes++;if(g.strikes===3){g.steal=true;g.turn=1-g.turn;g.note='فرصة السرقة!'}else g.note='انتهى الوقت · محاولة خاطئة';g.deadline=Date.now()+15000;lm4Commit()}
+function lm4Finish(g,p,pts,note,how=''){if(g.phase!=='play')return;g.phase='reveal';g.faceStage='';g.how=how;g.winner=p;g.earned=pts;g.note=note;g.rev++;if(p>=0)g.score[p]+=pts;lm4Commit()}
 function lm4Schedule(){lm4Stop();let g=LM4;if(!lm4Active(g)||g.phase!=='play')return;lm4Paint(g);LM4_TICK=setInterval(()=>{if(!lm4Active(g)||LM4!==g){lm4Stop();return}if(!lm4Paint(g)&&(!g.online||OL.host))lm4Timeout(g)},150);
- if(g.ai&&(g.id!=='qaloo'||g.turn===1)){if(!g.aiDue)g.aiDue=Date.now()+[8500,5500,3200][g.level]+Math.random()*2200;let delay=Math.max(50,g.aiDue-Date.now());LM4_AI=setTimeout(()=>{if(LM4!==g||!lm4Active(g)||g.phase!=='play')return;let q=lm4Q(g),correct=Math.random()<[.42,.67,.87][g.level],v='تخمين غير صحيح';if(correct){if(g.id==='qaloo'){let opts=q.answers.filter((_,i)=>!g.opened.includes(i));v=opts[Math.floor(Math.random()*opts.length)]?.text||'غير معروف'}else v=q.answers[0]}lm4Action(g,1,'guess',v)},delay)}
+ if(g.ai&&(g.id!=='qaloo'||g.faceStage==='buzz'||g.turn===1)){if(!g.aiDue)g.aiDue=Date.now()+(g.id==='qaloo'&&g.faceStage==='buzz'?[2400,1500,700][g.level]+Math.random()*900:g.id==='qaloo'&&g.faceStage==='choose'?900:[8500,5500,3200][g.level]+Math.random()*2200);let delay=Math.max(50,g.aiDue-Date.now());LM4_AI=setTimeout(()=>{if(LM4!==g||!lm4Active(g)||g.phase!=='play')return;if(g.id==='qaloo'&&g.faceStage==='buzz'){lm4Action(g,1,'buzz','');return}if(g.id==='qaloo'&&g.faceStage==='choose'){lm4Action(g,1,'play','');return}let q=lm4Q(g),correct=Math.random()<[.42,.67,.87][g.level],v='تخمين غير صحيح';if(correct){if(g.id==='qaloo'){let opts=q.answers.filter((_,i)=>!g.opened.includes(i));v=opts[Math.floor(Math.random()*opts.length)]?.text||'غير معروف'}else v=q.answers[0]}lm4Action(g,1,'guess',v)},delay)}
 }
 addEventListener('hashchange',()=>{if(LM4&&!lm4Active(LM4))lm4Stop()});

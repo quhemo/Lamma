@@ -165,3 +165,6 @@ const LM4_PROVERBS = [
  ]};
  for(const [kind,rows] of Object.entries(more))for(const [prompt,answers] of rows)LM4_PROVERBS.push({prompt:kind==='trap'?'بدّل الكلمة الغلط: '+prompt:prompt,answers:answers.split('|'),kind,points:points[kind]});
 })();
+
+/* Reviewed 2026-12-30: append only, after earlier expansion */
+LM4_PROVERBS.push(...[{"prompt":"ترك الذنب أيسر من طلب …","answers":["التوبة","التوبه"],"kind":"medium","points":200},{"prompt":"تعجيل العقاب …","answers":["سفه","السفه"],"kind":"medium","points":200},{"prompt":"تشددي … (يقال حين تشتد الأمور)","answers":["تنفرجي"],"kind":"medium","points":200},{"prompt":"تمرد مارد وعز … (يُقال لما يصعب الوصول إليه)","answers":["الأبلق","الابلق"],"kind":"medium","points":200},{"prompt":"تلدغ العقرب و… (يقال للظالم الذي يظهر أنه مظلوم)","answers":["تصيء","تصيئ","تصي"],"kind":"medium","points":200},{"prompt":"تعلمني بضب أنا … (يقال لمن يخبرك بأمر أنت أعلم به)","answers":["حرشته"],"kind":"medium","points":200},{"prompt":"تخبر عن مجهوله … (أي إن المظهر قد يدل على المخبر)","answers":["مرآته","مراته"],"kind":"medium","points":200},{"prompt":"تحمدي يا نفس لا … لك","answers":["حامد"],"kind":"medium","points":200},{"prompt":"تجشأ لقمان من غير …","answers":["شبع"],"kind":"medium","points":200}]);

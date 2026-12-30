@@ -1,0 +1,4356 @@
+{
+  "date": "2026-12-30",
+  "baseline": "9ea85555e5e506fec3a67e5d1fa66d9c72debf71",
+  "counts": {
+    "reverse": 72,
+    "feud": 22,
+    "proverbs": 9,
+    "reveal": 20,
+    "QB": 12,
+    "NRQ": 16,
+    "DH_BANK": 2,
+    "WQ": 5,
+    "CAREER_BANK": 3,
+    "T": 2,
+    "AUQ": 1,
+    "TB": 32,
+    "DQ": 150
+  },
+  "total": 346,
+  "items": [
+    {
+      "id": "2026-12-30-reverse-001",
+      "game": "reverse",
+      "prompt": "يثبت الأوراق من غير دباسة",
+      "answer": "مشبك ورق",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-002",
+      "game": "reverse",
+      "prompt": "نقطع الخضار فوقه",
+      "answer": "لوح تقطيع",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-003",
+      "game": "reverse",
+      "prompt": "نسحب منها المنديل",
+      "answer": "علبة مناديل",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-004",
+      "game": "reverse",
+      "prompt": "تحجز أوراق الشاي عن الكوب",
+      "answer": "مصفاة شاي",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-005",
+      "game": "reverse",
+      "prompt": "نلون بها الجدار",
+      "answer": "فرشاة دهان",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-006",
+      "game": "reverse",
+      "prompt": "نجمع فيها الملابس المتسخة",
+      "answer": "سلة غسيل",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-007",
+      "game": "reverse",
+      "prompt": "نجلس عليه ومصنوع من الخشب",
+      "answer": "مقعد خشبي",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-008",
+      "game": "reverse",
+      "prompt": "يضوي من فوق الرأس",
+      "answer": "مصباح سقف",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-009",
+      "game": "reverse",
+      "prompt": "تدخل فيه الخطابات",
+      "answer": "صندوق بريد",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-010",
+      "game": "reverse",
+      "prompt": "نجمع فيه النفايات",
+      "answer": "كيس قمامة",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-011",
+      "game": "reverse",
+      "prompt": "تحفظ الأقلام في مكان واحد",
+      "answer": "حافظة أقلام",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-012",
+      "game": "reverse",
+      "prompt": "يوصل الكهرباء إلى مكان بعيد",
+      "answer": "سلك تمديد",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-013",
+      "game": "reverse",
+      "prompt": "نسقي به الحديقة",
+      "answer": "خرطوم مياه",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-014",
+      "game": "reverse",
+      "prompt": "يسجل استهلاك الطاقة في البيت",
+      "answer": "عداد كهرباء",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-015",
+      "game": "reverse",
+      "prompt": "نمّسكه لفتح الباب",
+      "answer": "مقبض باب",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-016",
+      "game": "reverse",
+      "prompt": "يقفل فتحة القارورة",
+      "answer": "غطاء قارورة",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-017",
+      "game": "reverse",
+      "prompt": "نقلب بها الأكل من دون خدش القدر",
+      "answer": "ملعقة خشب",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-018",
+      "game": "reverse",
+      "prompt": "نشده على الصامولة",
+      "answer": "مفتاح ربط",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-019",
+      "game": "reverse",
+      "prompt": "منخفض طويل بين المرتفعات",
+      "answer": "وادي عميق",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-020",
+      "game": "reverse",
+      "prompt": "ماء يسقط من ارتفاع",
+      "answer": "شلال صغير",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-021",
+      "game": "reverse",
+      "prompt": "تلال من الرمل تحركها الرياح",
+      "answer": "كثبان رملية",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-022",
+      "game": "reverse",
+      "prompt": "حجر سطحه ناعم",
+      "answer": "صخرة ملساء",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-023",
+      "game": "reverse",
+      "prompt": "هواء لطيف يجي من الساحل",
+      "answer": "نسيم البحر",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-024",
+      "game": "reverse",
+      "prompt": "ماء صغير على الورق في الصباح",
+      "answer": "قطرة ندى",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-025",
+      "game": "reverse",
+      "prompt": "ماء متجمد في مناطق القطب",
+      "answer": "جليد قطبي",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-026",
+      "game": "reverse",
+      "prompt": "أرض مزروعة بمحاصيل",
+      "answer": "حقل زراعي",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-027",
+      "game": "reverse",
+      "prompt": "منطقة تحمى فيها الكائنات والبيئة",
+      "answer": "محمية طبيعية",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-028",
+      "game": "reverse",
+      "prompt": "يعبر الناس فوقه وتدعمه كابلات",
+      "answer": "جسر معلق",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-029",
+      "game": "reverse",
+      "prompt": "مكان قرب الماء ترسو عنده القوارب",
+      "answer": "رصيف بحري",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-030",
+      "game": "reverse",
+      "prompt": "ماء ينبع من الأرض",
+      "answer": "عين ماء",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-031",
+      "game": "reverse",
+      "prompt": "مشروب حليب مخمر",
+      "answer": "كوب لبن",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-032",
+      "game": "reverse",
+      "prompt": "وجبة سائلة أساسها العدس",
+      "answer": "شوربة عدس",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-033",
+      "game": "reverse",
+      "prompt": "طبق من الحمص المطحون والطحينة",
+      "answer": "حمص بالطحينة",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-034",
+      "game": "reverse",
+      "prompt": "مشروب من حبوب الرمان",
+      "answer": "عصير رمان",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-035",
+      "game": "reverse",
+      "prompt": "حلوى محشوة بتفاح",
+      "answer": "فطيرة تفاح",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-036",
+      "game": "reverse",
+      "prompt": "وجبة سائلة من الخضار",
+      "answer": "حساء خضار",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-037",
+      "game": "reverse",
+      "prompt": "أرز يطبخ مع خيوط المعكرونة الصغيرة",
+      "answer": "رز بالشعيرية",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-038",
+      "game": "reverse",
+      "prompt": "جبن يتعرض للشواء",
+      "answer": "جبن مشوي",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-039",
+      "game": "reverse",
+      "prompt": "تمر نضع حشوة داخل حباته",
+      "answer": "تمر محشي",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-040",
+      "game": "reverse",
+      "prompt": "حلوى تحفظ فيها ثمار المشمش بالسكر",
+      "answer": "مربى مشمش",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-041",
+      "game": "reverse",
+      "prompt": "مقرمشات صغيرة بطعم مالح",
+      "answer": "بسكويت مالح",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-042",
+      "game": "reverse",
+      "prompt": "حبوب على كوز تسوى على النار",
+      "answer": "ذرة مشوية",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-043",
+      "game": "reverse",
+      "prompt": "خضار تقدم مع بعضها في طبق",
+      "answer": "صحن سلطة",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-044",
+      "game": "reverse",
+      "prompt": "حلوى تقليدية محشوة بالتمر",
+      "answer": "معمول تمر",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-045",
+      "game": "reverse",
+      "prompt": "خبز يتكون من دقيق الشعير",
+      "answer": "خبز شعير",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-046",
+      "game": "reverse",
+      "prompt": "يبتكر أشكال الملابس",
+      "answer": "مصمم أزياء",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-047",
+      "game": "reverse",
+      "prompt": "يصلح أجهزة التبريد",
+      "answer": "فني تكييف",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-048",
+      "game": "reverse",
+      "prompt": "يقيس الأراضي والحدود",
+      "answer": "مهندس مساحة",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-049",
+      "game": "reverse",
+      "prompt": "يعرف الزوار بالأماكن",
+      "answer": "مرشد سياحي",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-050",
+      "game": "reverse",
+      "prompt": "يفحص السجلات المالية",
+      "answer": "مراجع حسابات",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-051",
+      "game": "reverse",
+      "prompt": "يصف أحداث المباراة للجمهور",
+      "answer": "معلق رياضي",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-052",
+      "game": "reverse",
+      "prompt": "يرتب المعارض والاحتفالات",
+      "answer": "منظم فعاليات",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-053",
+      "game": "reverse",
+      "prompt": "يضبط التسجيل والمزج",
+      "answer": "مهندس صوت",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-054",
+      "game": "reverse",
+      "prompt": "يرتب الكتب ويساعد المستعيرين",
+      "answer": "أمين مكتبة",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-055",
+      "game": "reverse",
+      "prompt": "يعلم الناس السباحة",
+      "answer": "مدرب سباحة",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-056",
+      "game": "reverse",
+      "prompt": "يجري فحوصًا داخل المختبر",
+      "answer": "فني مختبر",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-057",
+      "game": "reverse",
+      "prompt": "يوصل الرسائل والشحنات",
+      "answer": "عامل بريد",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-058",
+      "game": "reverse",
+      "prompt": "يرسم تمثيلاً للمواقع والطرق",
+      "answer": "رسام خرائط",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-059",
+      "game": "reverse",
+      "prompt": "يشكل الطين ويحرقه لصنع الأواني",
+      "answer": "صانع خزف",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-060",
+      "game": "reverse",
+      "prompt": "يرتب الورود في باقات",
+      "answer": "منسق زهور",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-061",
+      "game": "reverse",
+      "prompt": "آخر مباراة تحدد البطل",
+      "answer": "نهائي البطولة",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-062",
+      "game": "reverse",
+      "prompt": "محاولة تسجيل بلا تمريرة إضافية",
+      "answer": "تسديد مباشر",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-063",
+      "game": "reverse",
+      "prompt": "حارس وفريق لم يستقبلا هدفًا",
+      "answer": "شباك نظيفة",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-064",
+      "game": "reverse",
+      "prompt": "تغيير لاعب بسبب ظروف مفاجئة",
+      "answer": "تبديل اضطراري",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-065",
+      "game": "reverse",
+      "prompt": "الإشارة الصوتية التي تبدأ المباراة",
+      "answer": "صافرة البداية",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-066",
+      "game": "reverse",
+      "prompt": "وقت قصير للاسترجاع بين الأشواط",
+      "answer": "فترة الراحة",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-067",
+      "game": "reverse",
+      "prompt": "مكان الاجتماعات الكبيرة",
+      "answer": "قاعة مؤتمرات",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-068",
+      "game": "reverse",
+      "prompt": "فحص أخير قبل التسليم",
+      "answer": "مراجعة نهائية",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-069",
+      "game": "reverse",
+      "prompt": "علامة فريدة لتمييز منتج",
+      "answer": "رقم تسلسلي",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-070",
+      "game": "reverse",
+      "prompt": "مبلغ يدفع قبل اكتمال البيع",
+      "answer": "دفعة مقدمة",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-071",
+      "game": "reverse",
+      "prompt": "كلام يعبّر عن الامتنان",
+      "answer": "رسالة شكر",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reverse-072",
+      "game": "reverse",
+      "prompt": "الوقت المحدد لبدء الرحلة",
+      "answer": "موعد مغادرة",
+      "source": "Original Lamma vocabulary",
+      "license": "Original editorial wording",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-feud-001",
+      "game": "feud",
+      "prompt": "شيء تبحث عنه قبل حجز فندق",
+      "answer": [
+        "السعر",
+        "الموقع",
+        "التقييمات",
+        "النظافة",
+        "المواقف",
+        "الإفطار"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-002",
+      "game": "feud",
+      "prompt": "شيء يخرب عليك صورة حلوة",
+      "answer": [
+        "الإضاءة",
+        "اهتزاز اليد",
+        "غمضة عين",
+        "خلفية سيئة",
+        "اتساخ العدسة",
+        "شخص مر من قدامك"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-003",
+      "game": "feud",
+      "prompt": "شيء ممكن تتعلمه من جدك أو جدتك",
+      "answer": [
+        "طبخ",
+        "قصص زمان",
+        "أمثال",
+        "حرفة يدوية",
+        "زراعة",
+        "عادات"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-004",
+      "game": "feud",
+      "prompt": "شيء تتفاوض عليه قبل استئجار شقة",
+      "answer": [
+        "الإيجار",
+        "مدة العقد",
+        "التأمين",
+        "موعد الدفع",
+        "الصيانة",
+        "الأثاث"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-005",
+      "game": "feud",
+      "prompt": "سبب يجعل فريقًا يطلب وقتًا مستقطعًا",
+      "answer": [
+        "تعديل الخطة",
+        "تعب اللاعبين",
+        "تهدئة اللاعبين",
+        "وقف تقدم الخصم",
+        "شرح خطأ",
+        "تبديل لاعب"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-006",
+      "game": "feud",
+      "prompt": "شيء يصلح هدية لمولود جديد",
+      "answer": [
+        "ملابس",
+        "بطانية",
+        "حفاضات",
+        "لعبة",
+        "عربة أطفال",
+        "طقم رضاعة"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-007",
+      "game": "feud",
+      "prompt": "شيء ينقص قيمة سيارة مستعملة",
+      "answer": [
+        "حادث",
+        "عداد مرتفع",
+        "عطل المحرك",
+        "سوء الصيانة",
+        "خدوش",
+        "صدأ"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-008",
+      "game": "feud",
+      "prompt": "شيء يأخذ وقتًا في الانتقال لبيت جديد",
+      "answer": [
+        "تغليف الأغراض",
+        "نقل الأثاث",
+        "تنظيف البيت",
+        "فك وتركيب الأثاث",
+        "ترتيب الغرف",
+        "نقل الخدمات"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-009",
+      "game": "feud",
+      "prompt": "شيء ممكن يسويه شخص توه تعلم السواقة",
+      "answer": [
+        "يمشي ببطء",
+        "يوقف غلط",
+        "يتردد",
+        "ينسى الإشارة",
+        "يضبط المرايات",
+        "يراقب العداد"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-010",
+      "game": "feud",
+      "prompt": "شيء تشتريه لمن بدأ يطبخ بنفسه",
+      "answer": [
+        "قدر",
+        "مقلاة",
+        "سكين",
+        "لوح تقطيع",
+        "ملاعق",
+        "ميزان مطبخ"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-011",
+      "game": "feud",
+      "prompt": "شيء يختاره الناس عند تفصيل ثوب",
+      "answer": [
+        "القماش",
+        "اللون",
+        "المقاس",
+        "نوع الياقة",
+        "الأزرار",
+        "شكل الأكمام"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-012",
+      "game": "feud",
+      "prompt": "شيء قد تحتاجه عند ضياع مفتاح سيارتك",
+      "answer": [
+        "مفتاح احتياطي",
+        "فني مفاتيح",
+        "رقم الهيكل",
+        "إثبات الملكية",
+        "وكيل السيارة",
+        "سطحة"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-013",
+      "game": "feud",
+      "prompt": "سبب يخلّي الحديقة العامة فاضية",
+      "answer": [
+        "الحر",
+        "المطر",
+        "وقت متأخر",
+        "الغبار",
+        "الصيانة",
+        "البرد"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-014",
+      "game": "feud",
+      "prompt": "شيء تتعلمه من لعب الشطرنج",
+      "answer": [
+        "التخطيط",
+        "الصبر",
+        "التركيز",
+        "توقع الخصم",
+        "اتخاذ القرار",
+        "عدم الاستعجال"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-015",
+      "game": "feud",
+      "prompt": "شيء يستخدمه الناس لتمييز أغراضهم عن بعض",
+      "answer": [
+        "ملصق اسم",
+        "لون مختلف",
+        "علامة خاصة",
+        "رقم",
+        "حافظة مختلفة",
+        "شريط ملون"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-016",
+      "game": "feud",
+      "prompt": "شيء يدل إن الشارع تحت الصيانة",
+      "answer": [
+        "حواجز",
+        "مخاريط",
+        "معدات",
+        "لوحات تحذير",
+        "عمال",
+        "تحويلة"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-017",
+      "game": "feud",
+      "prompt": "شيء يجهزه المصور قبل تصوير مناسبة",
+      "answer": [
+        "بطاريات",
+        "ذاكرة",
+        "كاميرا",
+        "عدسات",
+        "إضاءة",
+        "حامل كاميرا"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-018",
+      "game": "feud",
+      "prompt": "شيء يصعب سماعه وسط الزحمة",
+      "answer": [
+        "رنّة الجوال",
+        "اسمك",
+        "المذيع",
+        "الهمس",
+        "جرس الباب",
+        "صوت خطوات"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-019",
+      "game": "feud",
+      "prompt": "شيء يحوله الناس إلى ذكرى بعد السفر",
+      "answer": [
+        "صورة",
+        "تذكرة",
+        "مغناطيس",
+        "بطاقة بريدية",
+        "فيديو",
+        "هدية تذكارية"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-020",
+      "game": "feud",
+      "prompt": "شيء يغيّر طعم الخبز بدون الحشوة",
+      "answer": [
+        "نوع الدقيق",
+        "الخميرة",
+        "الملح",
+        "الزيت",
+        "السمسم",
+        "طريقة الخَبز"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-021",
+      "game": "feud",
+      "prompt": "شيء يجيك في كشف حساب البنك",
+      "answer": [
+        "الرصيد",
+        "المشتريات",
+        "التحويلات",
+        "الرسوم",
+        "الإيداعات",
+        "السحوبات"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-feud-022",
+      "game": "feud",
+      "prompt": "شيء ممكن يزيد جودة مكالمة الفيديو",
+      "answer": [
+        "إضاءة جيدة",
+        "إنترنت سريع",
+        "مايكروفون",
+        "خلفية مرتبة",
+        "كاميرا جيدة",
+        "مكان هادئ"
+      ],
+      "source": "Original Lamma editorial board",
+      "license": "Original editorial — not a real survey",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Six deliberately different plausible answers; fixed existing points total 100"
+    },
+    {
+      "id": "2026-12-30-proverbs-001",
+      "game": "proverbs",
+      "prompt": "ترك الذنب أيسر من طلب …",
+      "answer": [
+        "التوبة",
+        "التوبه"
+      ],
+      "source": "https://dhadproject.org/books/ibn-muhammad-maydani-naysaburi-majma-amthal/11",
+      "license": "Public-domain traditional proverb / original quiz prompt",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-proverbs-002",
+      "game": "proverbs",
+      "prompt": "تعجيل العقاب …",
+      "answer": [
+        "سفه",
+        "السفه"
+      ],
+      "source": "https://dhadproject.org/books/ibn-muhammad-maydani-naysaburi-majma-amthal/11",
+      "license": "Public-domain traditional proverb / original quiz prompt",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-proverbs-003",
+      "game": "proverbs",
+      "prompt": "تشددي … (يقال حين تشتد الأمور)",
+      "answer": [
+        "تنفرجي"
+      ],
+      "source": "https://dhadproject.org/books/ibn-muhammad-maydani-naysaburi-majma-amthal/11",
+      "license": "Public-domain traditional proverb / original quiz prompt",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-proverbs-004",
+      "game": "proverbs",
+      "prompt": "تمرد مارد وعز … (يُقال لما يصعب الوصول إليه)",
+      "answer": [
+        "الأبلق",
+        "الابلق"
+      ],
+      "source": "https://dhadproject.org/books/ibn-muhammad-maydani-naysaburi-majma-amthal/11",
+      "license": "Public-domain traditional proverb / original quiz prompt",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-proverbs-005",
+      "game": "proverbs",
+      "prompt": "تلدغ العقرب و… (يقال للظالم الذي يظهر أنه مظلوم)",
+      "answer": [
+        "تصيء",
+        "تصيئ",
+        "تصي"
+      ],
+      "source": "https://dhadproject.org/books/ibn-muhammad-maydani-naysaburi-majma-amthal/11",
+      "license": "Public-domain traditional proverb / original quiz prompt",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-proverbs-006",
+      "game": "proverbs",
+      "prompt": "تعلمني بضب أنا … (يقال لمن يخبرك بأمر أنت أعلم به)",
+      "answer": [
+        "حرشته"
+      ],
+      "source": "https://dhadproject.org/books/ibn-muhammad-maydani-naysaburi-majma-amthal/11",
+      "license": "Public-domain traditional proverb / original quiz prompt",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-proverbs-007",
+      "game": "proverbs",
+      "prompt": "تخبر عن مجهوله … (أي إن المظهر قد يدل على المخبر)",
+      "answer": [
+        "مرآته",
+        "مراته"
+      ],
+      "source": "https://dhadproject.org/books/ibn-muhammad-maydani-naysaburi-majma-amthal/11",
+      "license": "Public-domain traditional proverb / original quiz prompt",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-proverbs-008",
+      "game": "proverbs",
+      "prompt": "تحمدي يا نفس لا … لك",
+      "answer": [
+        "حامد"
+      ],
+      "source": "https://dhadproject.org/books/ibn-muhammad-maydani-naysaburi-majma-amthal/11",
+      "license": "Public-domain traditional proverb / original quiz prompt",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-proverbs-009",
+      "game": "proverbs",
+      "prompt": "تجشأ لقمان من غير …",
+      "answer": [
+        "شبع"
+      ],
+      "source": "https://dhadproject.org/books/ibn-muhammad-maydani-naysaburi-majma-amthal/11",
+      "license": "Public-domain traditional proverb / original quiz prompt",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-001",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "ألبانيا",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/al.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-002",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "أرمينيا",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/am.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-003",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "أذربيجان",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/az.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-004",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "جورجيا",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/ge.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-005",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "قيرغيزستان",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/kg.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-006",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "طاجيكستان",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/tj.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-007",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "تركمانستان",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/tm.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-008",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "لاوس",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/la.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-009",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "كمبوديا",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/kh.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-010",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "ميانمار",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/mm.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-011",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "بروناي",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/bn.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-012",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "تيمور الشرقية",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/tl.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-013",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "قبرص",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/cy.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-014",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "مالطا",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/mt.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-015",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "لوكسمبورغ",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/lu.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-016",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "مولدوفا",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/md.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-017",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "الجبل الأسود",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/me.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-018",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "مقدونيا الشمالية",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/mk.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-019",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "أندورا",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/ad.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-reveal-020",
+      "game": "reveal",
+      "prompt": "ما الدولة صاحبة هذا العلم؟",
+      "answer": "سان مارينو",
+      "source": "https://github.com/lipis/flag-icons/blob/v7.5.0/flags/4x3/sm.svg",
+      "license": "MIT; copyright notice retained",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-qb-001",
+      "game": "QB",
+      "prompt": "ما المادة ثنائية الأبعاد التي ارتبطت بجائزة نوبل للفيزياء عام 2010؟",
+      "answer": "الغرافين",
+      "source": "https://www.nobelprize.org/prizes/physics/2010/summary/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Cross-checked prize subject in official 2026-12-30 Nobel API archive (1901–2025); original Arabic wording"
+    },
+    {
+      "id": "2026-12-30-qb-002",
+      "game": "QB",
+      "prompt": "ما نوع البلورات الذي اكتشفه دان شيختمان ونال عنه نوبل الكيمياء 2011؟",
+      "answer": "أشباه البلورات",
+      "source": "https://www.nobelprize.org/prizes/chemistry/2011/summary/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Cross-checked prize subject in official 2026-12-30 Nobel API archive (1901–2025); original Arabic wording"
+    },
+    {
+      "id": "2026-12-30-qb-003",
+      "game": "QB",
+      "prompt": "أي جسيمات أثبتت تذبذباتها أن لها كتلة، وفق اكتشاف نوبل الفيزياء 2015؟",
+      "answer": "النيوترينوات",
+      "source": "https://www.nobelprize.org/prizes/physics/2015/summary/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Cross-checked prize subject in official 2026-12-30 Nobel API archive (1901–2025); original Arabic wording"
+    },
+    {
+      "id": "2026-12-30-qb-004",
+      "game": "QB",
+      "prompt": "أي عملية خلوية درسها يوشينوري أوسومي، ففاز بنوبل الطب 2016؟",
+      "answer": "الالتهام الذاتي",
+      "source": "https://www.nobelprize.org/prizes/medicine/2016/summary/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Cross-checked prize subject in official 2026-12-30 Nobel API archive (1901–2025); original Arabic wording"
+    },
+    {
+      "id": "2026-12-30-qb-005",
+      "game": "QB",
+      "prompt": "ما التقنية المجهرية التي نالت نوبل الكيمياء عام 2017 لدراسة البنى الجزيئية بالتبريد؟",
+      "answer": "المجهر الإلكتروني بالتبريد",
+      "source": "https://www.nobelprize.org/prizes/chemistry/2017/summary/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Cross-checked prize subject in official 2026-12-30 Nobel API archive (1901–2025); original Arabic wording"
+    },
+    {
+      "id": "2026-12-30-qb-006",
+      "game": "QB",
+      "prompt": "ما اسم الفرع الاقتصادي الذي نال ريتشارد ثيلر نوبل 2017 لإسهاماته فيه؟",
+      "answer": "الاقتصاد السلوكي",
+      "source": "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Cross-checked prize subject in official 2026-12-30 Nobel API archive (1901–2025); original Arabic wording"
+    },
+    {
+      "id": "2026-12-30-qb-007",
+      "game": "QB",
+      "prompt": "أي نوع من البطاريات كان موضوع جائزة نوبل للكيمياء 2019؟",
+      "answer": "بطارية أيون الليثيوم",
+      "source": "https://www.nobelprize.org/prizes/chemistry/2019/summary/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Cross-checked prize subject in official 2026-12-30 Nobel API archive (1901–2025); original Arabic wording"
+    },
+    {
+      "id": "2026-12-30-qb-008",
+      "game": "QB",
+      "prompt": "ما فيروس التهاب الكبد الذي نال اكتشافه نوبل الطب عام 2020؟",
+      "answer": "فيروس التهاب الكبد سي",
+      "source": "https://www.nobelprize.org/prizes/medicine/2020/summary/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Cross-checked prize subject in official 2026-12-30 Nobel API archive (1901–2025); original Arabic wording"
+    },
+    {
+      "id": "2026-12-30-qb-009",
+      "game": "QB",
+      "prompt": "ما المجال الذي حصل بول ميلغروم وروبرت ويلسون على نوبل الاقتصاد 2020 لتحسين نظرياته؟",
+      "answer": "نظرية المزادات",
+      "source": "https://www.nobelprize.org/prizes/economic-sciences/2020/summary/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Cross-checked prize subject in official 2026-12-30 Nobel API archive (1901–2025); original Arabic wording"
+    },
+    {
+      "id": "2026-12-30-qb-010",
+      "game": "QB",
+      "prompt": "ما التراكيب النانوية التي ارتبط اكتشافها وتصنيعها بجائزة نوبل للكيمياء عام 2023؟",
+      "answer": "النقاط الكمومية",
+      "source": "https://www.nobelprize.org/prizes/chemistry/2023/summary/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Cross-checked prize subject in official 2026-12-30 Nobel API archive (1901–2025); original Arabic wording"
+    },
+    {
+      "id": "2026-12-30-qb-011",
+      "game": "QB",
+      "prompt": "أي تقنية حسابية ارتبطت باكتشافات هوبفيلد وهينتون الفائزة بنوبل الفيزياء 2024؟",
+      "answer": "الشبكات العصبية الاصطناعية",
+      "source": "https://www.nobelprize.org/prizes/physics/2024/summary/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Cross-checked prize subject in official 2026-12-30 Nobel API archive (1901–2025); original Arabic wording"
+    },
+    {
+      "id": "2026-12-30-qb-012",
+      "game": "QB",
+      "prompt": "ما الجزيئات الصغيرة التي نال أمبروس وروفكون نوبل الطب 2024 لاكتشافها ودورها في تنظيم الجينات؟",
+      "answer": "الرنا الميكروي",
+      "source": "https://www.nobelprize.org/prizes/medicine/2024/summary/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Cross-checked prize subject in official 2026-12-30 Nobel API archive (1901–2025); original Arabic wording"
+    },
+    {
+      "id": "2026-12-30-nrq-001",
+      "game": "NRQ",
+      "prompt": "في لعبة، يحصل الفريق الأول على 3 نقاط لكل فوز ونقطة لكل تعادل. فاز 7 مرات وتعادل 4 مرات وخسر مرتين، كم جمع من النقاط؟",
+      "answer": 25,
+      "source": "Original calculation: 7*3+4",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 25"
+    },
+    {
+      "id": "2026-12-30-nrq-002",
+      "game": "NRQ",
+      "prompt": "خزان سعته 240 لترًا، امتلأ ثلاثة أرباعه ثم سُحب منه 35 لترًا. كم لترًا بقي فيه؟",
+      "answer": 145,
+      "source": "Original calculation: 240*3//4-35",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 145"
+    },
+    {
+      "id": "2026-12-30-nrq-003",
+      "game": "NRQ",
+      "prompt": "لديك 6 صناديق؛ في كل صندوق 8 عبوات. إذا تبرعت بربع العبوات فكم بقي؟",
+      "answer": 36,
+      "source": "Original calculation: 6*8*3//4",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 36"
+    },
+    {
+      "id": "2026-12-30-nrq-004",
+      "game": "NRQ",
+      "prompt": "إذا كان قطر عجلة 70 سم، فكم نصف قطرها؟",
+      "answer": 35,
+      "source": "Original calculation: 70//2",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 35"
+    },
+    {
+      "id": "2026-12-30-nrq-005",
+      "game": "NRQ",
+      "prompt": "كم عدد مباريات دوري من 8 فرق إذا واجه كل فريق كل فريق آخر مرة واحدة؟",
+      "answer": 28,
+      "source": "Original calculation: 8*7//2",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 28"
+    },
+    {
+      "id": "2026-12-30-nrq-006",
+      "game": "NRQ",
+      "prompt": "صف من 15 مقعدًا؛ بين كل مقعدين متجاورين فاصل واحد. كم فاصلًا في الصف؟",
+      "answer": 14,
+      "source": "Original calculation: 15-1",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 14"
+    },
+    {
+      "id": "2026-12-30-nrq-007",
+      "game": "NRQ",
+      "prompt": "رمز مكون من أربعة أرقام، لكل موضع 10 اختيارات مستقلة من 0 إلى 9. كم رمزًا ممكنًا مع السماح بالتكرار؟",
+      "answer": 10000,
+      "source": "Original calculation: 10**4",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 10000"
+    },
+    {
+      "id": "2026-12-30-nrq-008",
+      "game": "NRQ",
+      "prompt": "سلم طوله 5 أمتار؛ إذا كان أسفله يبعد 3 أمتار عن الحائط، فكم مترًا يبلغ ارتفاع أعلاه؟",
+      "answer": 4,
+      "source": "Original calculation: (5**2-3**2)**0.5",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 4"
+    },
+    {
+      "id": "2026-12-30-nrq-009",
+      "game": "NRQ",
+      "prompt": "اشتركت خمس فرق في 4 جولات، ولكل فريق إجابة واحدة في كل جولة. كم إجابة تلقاها المقدم؟",
+      "answer": 20,
+      "source": "Original calculation: 5*4",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 20"
+    },
+    {
+      "id": "2026-12-30-nrq-010",
+      "game": "NRQ",
+      "prompt": "مربع مساحته 196 مترًا مربعًا. كم يبلغ طول ضلعه؟",
+      "answer": 14,
+      "source": "Original calculation: 196**0.5",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 14"
+    },
+    {
+      "id": "2026-12-30-nrq-011",
+      "game": "NRQ",
+      "prompt": "مضمار دائري طوله 400 متر؛ عدّاء قطع 6 لفات ونصف. كم مترًا قطع؟",
+      "answer": 2600,
+      "source": "Original calculation: 400*6.5",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 2600"
+    },
+    {
+      "id": "2026-12-30-nrq-012",
+      "game": "NRQ",
+      "prompt": "اقترض شخص كتابًا يوم الاثنين وأعاده بعد 17 يومًا. إذا لم نحسب يوم الاستعارة، فكم أسبوعًا كاملًا مضى؟",
+      "answer": 2,
+      "source": "Original calculation: 17//7",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 2"
+    },
+    {
+      "id": "2026-12-30-nrq-013",
+      "game": "NRQ",
+      "prompt": "كم دقيقة يحتاج فيلم طوله ساعة و47 دقيقة؟",
+      "answer": 107,
+      "source": "Original calculation: 60+47",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 107"
+    },
+    {
+      "id": "2026-12-30-nrq-014",
+      "game": "NRQ",
+      "prompt": "في صندوق كرات 12 حمراء و8 زرقاء و5 خضراء. ما عدد الكرات غير الزرقاء؟",
+      "answer": 17,
+      "source": "Original calculation: 12+5",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 17"
+    },
+    {
+      "id": "2026-12-30-nrq-015",
+      "game": "NRQ",
+      "prompt": "رقم إذا ضربته في نفسه ثم طرحت 9 كان الناتج 40. ما الرقم الموجب؟",
+      "answer": 7,
+      "source": "Original calculation: (40+9)**0.5",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 7"
+    },
+    {
+      "id": "2026-12-30-nrq-016",
+      "game": "NRQ",
+      "prompt": "لوحة مستطيلة مقاسها 12 في 9 سنتيمترات. ما طول قطرها؟",
+      "answer": 15,
+      "source": "Original calculation: (12**2+9**2)**0.5",
+      "license": "Original math problem",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Verified exact result: 15"
+    },
+    {
+      "id": "2026-12-30-dh_bank-001",
+      "game": "DH_BANK",
+      "prompt": "أي كوكب بدأت المركبة جونو الدوران حوله عام 2016؟",
+      "answer": [
+        "مشتري",
+        "المشتري"
+      ],
+      "source": "https://science.nasa.gov/mission/juno/",
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-dh_bank-002",
+      "game": "DH_BANK",
+      "prompt": "ما اسم المادة التي يتكون منها قرن وحيد القرن أساسًا؟",
+      "answer": [
+        "كيراتين",
+        "الكيراتين"
+      ],
+      "source": [
+        "https://www.wwf.org.uk/learn/fascinating-facts/rhinos",
+        "https://www.savetherhino.org/rhino-info/rhino-horn/"
+      ],
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-wq-001",
+      "game": "WQ",
+      "prompt": "من أنا؟ غابرييل غارثيا ماركيث",
+      "answer": "غابرييل غارثيا ماركيث",
+      "source": [
+        "https://www.nobelprize.org/prizes/literature/1982/summary/",
+        "https://www.wikidata.org/entity/Q5878"
+      ],
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-wq-002",
+      "game": "WQ",
+      "prompt": "من أنا؟ ويليام غولدنغ",
+      "answer": "ويليام غولدنغ",
+      "source": [
+        "https://www.nobelprize.org/prizes/literature/1983/summary/",
+        "https://www.wikidata.org/entity/Q44183"
+      ],
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-wq-003",
+      "game": "WQ",
+      "prompt": "من أنا؟ وولي سوينكا",
+      "answer": "وولي سوينكا",
+      "source": [
+        "https://www.nobelprize.org/prizes/literature/1986/summary/",
+        "https://www.wikidata.org/entity/Q41488"
+      ],
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-wq-004",
+      "game": "WQ",
+      "prompt": "من أنا؟ هيرتا مولر",
+      "answer": "هيرتا مولر",
+      "source": [
+        "https://www.nobelprize.org/prizes/literature/2009/summary/",
+        "https://www.wikidata.org/entity/Q38049"
+      ],
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-wq-005",
+      "game": "WQ",
+      "prompt": "من أنا؟ هان كانغ",
+      "answer": "هان كانغ",
+      "source": [
+        "https://www.nobelprize.org/prizes/literature/2024/summary/",
+        "https://www.wikidata.org/entity/Q5646626"
+      ],
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-career_bank-001",
+      "game": "CAREER_BANK",
+      "prompt": "مسيرة عدنان فلاتة",
+      "answer": "عدنان فلاتة",
+      "source": [
+        "https://www.wikidata.org/wiki/Q12224523",
+        "https://www.alriyadh.com/1694567"
+      ],
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Selected chronological stations cross-checked; source explicitly lists clubs"
+    },
+    {
+      "id": "2026-12-30-career_bank-002",
+      "game": "CAREER_BANK",
+      "prompt": "مسيرة عبد الله الجدعاني",
+      "answer": "عبد الله الجدعاني",
+      "source": [
+        "https://www.wikidata.org/wiki/Q23304192",
+        "https://arriyadiyah.com/896782/"
+      ],
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Selected chronological stations cross-checked; source explicitly lists clubs"
+    },
+    {
+      "id": "2026-12-30-career_bank-003",
+      "game": "CAREER_BANK",
+      "prompt": "مسيرة عبد الإله المالكي",
+      "answer": "عبد الإله المالكي",
+      "source": [
+        "https://www.wikidata.org/wiki/Q22947419",
+        "https://sports.asharq.com/football/97415/"
+      ],
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "Selected chronological stations cross-checked; source explicitly lists clubs"
+    },
+    {
+      "id": "2026-12-30-t-001",
+      "game": "T",
+      "prompt": "أول عشرة سائقين في الترتيب النهائي لبطولة السائقين في الفورمولا ١ موسم 2005",
+      "answer": [
+        "فرناندو ألونسو",
+        "كيمي رايكونن",
+        "مايكل شوماخر",
+        "خوان بابلو مونتويا",
+        "جيانكارلو فيزيكيلا",
+        "رالف شوماخر",
+        "يارنو ترولي",
+        "روبنز باريكيلو",
+        "جنسون باتون",
+        "مارك ويبر"
+      ],
+      "source": [
+        "https://www.formula1.com/en/results/2005/drivers",
+        "https://api.jolpi.ca/ergast/f1/2005/driverstandings.json"
+      ],
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-t-002",
+      "game": "T",
+      "prompt": "الفائزون بجائزة نوبل للأدب بالترتيب من سنة 1990 إلى سنة 1999",
+      "answer": [
+        "أكتافيو باث",
+        "نادين غورديمير",
+        "ديريك والكوت",
+        "توني موريسون",
+        "كنزابورو أوي",
+        "شيموس هيني",
+        "فيسوافا شيمبورسكا",
+        "داريو فو",
+        "جوزيه ساراماغو",
+        "غونتر غراس"
+      ],
+      "source": [
+        "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-literature/",
+        "https://api.nobelprize.org/2.1/nobelPrizes"
+      ],
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "2026-12-30-auq-001",
+      "game": "AUQ",
+      "prompt": "منظمات أو مؤسسات حصلت على جائزة نوبل للسلام من 1965 إلى 2024 (لا أفراد)",
+      "answer": [
+        "اليونيسف|منظمة الأمم المتحدة للطفولة|UNICEF",
+        "منظمة العمل الدولية|ILO",
+        "منظمة العفو الدولية|Amnesty International",
+        "المفوضية السامية للأمم المتحدة لشؤون اللاجئين|مفوضية اللاجئين|UNHCR",
+        "الأطباء الدوليون لمنع الحرب النووية|IPPNW",
+        "قوات حفظ السلام التابعة للأمم المتحدة|United Nations Peacekeeping Forces",
+        "مؤتمرات بوغواش للعلوم والشؤون الدولية|Pugwash",
+        "الحملة الدولية لحظر الألغام الأرضية|ICBL",
+        "أطباء بلا حدود|Doctors Without Borders|MSF",
+        "الأمم المتحدة|United Nations|UN",
+        "الوكالة الدولية للطاقة الذرية|IAEA",
+        "بنك غرامين|Grameen Bank",
+        "الهيئة الحكومية الدولية المعنية بتغير المناخ|IPCC",
+        "الاتحاد الأوروبي|EU",
+        "منظمة حظر الأسلحة الكيميائية|OPCW",
+        "الرباعي الراعي للحوار الوطني التونسي|رباعي الحوار الوطني",
+        "الحملة الدولية لإلغاء الأسلحة النووية|ICAN",
+        "برنامج الأغذية العالمي|WFP",
+        "ميموريال|Memorial",
+        "مركز الحريات المدنية|Center for Civil Liberties",
+        "نيهون هيدانكيو|Nihon Hidankyo"
+      ],
+      "source": [
+        "https://www.nobelprize.org/prizes/lists/all-nobel-peace-prizes/",
+        "https://api.nobelprize.org/2.1/nobelPrizes"
+      ],
+      "license": "Original wording / cited factual data",
+      "verifiedDate": "2026-12-30",
+      "evidence": "checked against cited source / original challenge"
+    },
+    {
+      "id": "tb-oscarsclassic-01",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "لورنس العرب",
+          1963
+        ],
+        [
+          "العراب",
+          1973
+        ],
+        [
+          "عربات النار",
+          1982
+        ],
+        [
+          "صمت الحملان",
+          1992
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-02",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "صوت الموسيقى",
+          1966
+        ],
+        [
+          "روكي",
+          1977
+        ],
+        [
+          "أماديوس",
+          1985
+        ],
+        [
+          "تايتانيك",
+          1998
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-03",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "لورنس العرب",
+          1963
+        ],
+        [
+          "صوت الموسيقى",
+          1966
+        ],
+        [
+          "عربات النار",
+          1982
+        ],
+        [
+          "أماديوس",
+          1985
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-04",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "العراب",
+          1973
+        ],
+        [
+          "روكي",
+          1977
+        ],
+        [
+          "صمت الحملان",
+          1992
+        ],
+        [
+          "تايتانيك",
+          1998
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-05",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "لورنس العرب",
+          1963
+        ],
+        [
+          "العراب",
+          1973
+        ],
+        [
+          "أماديوس",
+          1985
+        ],
+        [
+          "تايتانيك",
+          1998
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-06",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "صوت الموسيقى",
+          1966
+        ],
+        [
+          "روكي",
+          1977
+        ],
+        [
+          "عربات النار",
+          1982
+        ],
+        [
+          "صمت الحملان",
+          1992
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-07",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "لورنس العرب",
+          1963
+        ],
+        [
+          "روكي",
+          1977
+        ],
+        [
+          "عربات النار",
+          1982
+        ],
+        [
+          "تايتانيك",
+          1998
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-08",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "صوت الموسيقى",
+          1966
+        ],
+        [
+          "العراب",
+          1973
+        ],
+        [
+          "أماديوس",
+          1985
+        ],
+        [
+          "صمت الحملان",
+          1992
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-09",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "لورنس العرب",
+          1963
+        ],
+        [
+          "صوت الموسيقى",
+          1966
+        ],
+        [
+          "روكي",
+          1977
+        ],
+        [
+          "صمت الحملان",
+          1992
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-10",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "العراب",
+          1973
+        ],
+        [
+          "عربات النار",
+          1982
+        ],
+        [
+          "أماديوس",
+          1985
+        ],
+        [
+          "تايتانيك",
+          1998
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-11",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "لورنس العرب",
+          1963
+        ],
+        [
+          "العراب",
+          1973
+        ],
+        [
+          "روكي",
+          1977
+        ],
+        [
+          "أماديوس",
+          1985
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-12",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "صوت الموسيقى",
+          1966
+        ],
+        [
+          "عربات النار",
+          1982
+        ],
+        [
+          "صمت الحملان",
+          1992
+        ],
+        [
+          "تايتانيك",
+          1998
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-13",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "لورنس العرب",
+          1963
+        ],
+        [
+          "صوت الموسيقى",
+          1966
+        ],
+        [
+          "العراب",
+          1973
+        ],
+        [
+          "تايتانيك",
+          1998
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-14",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "روكي",
+          1977
+        ],
+        [
+          "عربات النار",
+          1982
+        ],
+        [
+          "أماديوس",
+          1985
+        ],
+        [
+          "صمت الحملان",
+          1992
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-15",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "لورنس العرب",
+          1963
+        ],
+        [
+          "صوت الموسيقى",
+          1966
+        ],
+        [
+          "صمت الحملان",
+          1992
+        ],
+        [
+          "تايتانيك",
+          1998
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-oscarsclassic-16",
+      "game": "TB",
+      "prompt": "رتّبوا الأفلام حسب سنة حفل الأوسكار الذي فازت فيه بأفضل فيلم",
+      "answer": [
+        [
+          "العراب",
+          1973
+        ],
+        [
+          "روكي",
+          1977
+        ],
+        [
+          "عربات النار",
+          1982
+        ],
+        [
+          "أماديوس",
+          1985
+        ]
+      ],
+      "source": "https://awardsdatabase.oscars.org/",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-01",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "إيمرسون فيتيبالدي",
+          1972
+        ],
+        [
+          "جيمس هانت",
+          1976
+        ],
+        [
+          "آلان جونز",
+          1980
+        ],
+        [
+          "كيكي روزبرغ",
+          1982
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-02",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "نيكي لاودا",
+          1975
+        ],
+        [
+          "ماريو أندريتي",
+          1978
+        ],
+        [
+          "نيلسون بيكيه",
+          1981
+        ],
+        [
+          "آلان بروست",
+          1985
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-03",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "إيمرسون فيتيبالدي",
+          1972
+        ],
+        [
+          "نيكي لاودا",
+          1975
+        ],
+        [
+          "آلان جونز",
+          1980
+        ],
+        [
+          "نيلسون بيكيه",
+          1981
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-04",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "جيمس هانت",
+          1976
+        ],
+        [
+          "ماريو أندريتي",
+          1978
+        ],
+        [
+          "كيكي روزبرغ",
+          1982
+        ],
+        [
+          "آلان بروست",
+          1985
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-05",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "إيمرسون فيتيبالدي",
+          1972
+        ],
+        [
+          "جيمس هانت",
+          1976
+        ],
+        [
+          "نيلسون بيكيه",
+          1981
+        ],
+        [
+          "آلان بروست",
+          1985
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-06",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "نيكي لاودا",
+          1975
+        ],
+        [
+          "ماريو أندريتي",
+          1978
+        ],
+        [
+          "آلان جونز",
+          1980
+        ],
+        [
+          "كيكي روزبرغ",
+          1982
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-07",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "إيمرسون فيتيبالدي",
+          1972
+        ],
+        [
+          "ماريو أندريتي",
+          1978
+        ],
+        [
+          "آلان جونز",
+          1980
+        ],
+        [
+          "آلان بروست",
+          1985
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-08",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "نيكي لاودا",
+          1975
+        ],
+        [
+          "جيمس هانت",
+          1976
+        ],
+        [
+          "نيلسون بيكيه",
+          1981
+        ],
+        [
+          "كيكي روزبرغ",
+          1982
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-09",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "إيمرسون فيتيبالدي",
+          1972
+        ],
+        [
+          "نيكي لاودا",
+          1975
+        ],
+        [
+          "ماريو أندريتي",
+          1978
+        ],
+        [
+          "كيكي روزبرغ",
+          1982
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-10",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "جيمس هانت",
+          1976
+        ],
+        [
+          "آلان جونز",
+          1980
+        ],
+        [
+          "نيلسون بيكيه",
+          1981
+        ],
+        [
+          "آلان بروست",
+          1985
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-11",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "إيمرسون فيتيبالدي",
+          1972
+        ],
+        [
+          "جيمس هانت",
+          1976
+        ],
+        [
+          "ماريو أندريتي",
+          1978
+        ],
+        [
+          "نيلسون بيكيه",
+          1981
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-12",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "نيكي لاودا",
+          1975
+        ],
+        [
+          "آلان جونز",
+          1980
+        ],
+        [
+          "كيكي روزبرغ",
+          1982
+        ],
+        [
+          "آلان بروست",
+          1985
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-13",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "إيمرسون فيتيبالدي",
+          1972
+        ],
+        [
+          "نيكي لاودا",
+          1975
+        ],
+        [
+          "جيمس هانت",
+          1976
+        ],
+        [
+          "آلان بروست",
+          1985
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-14",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "ماريو أندريتي",
+          1978
+        ],
+        [
+          "آلان جونز",
+          1980
+        ],
+        [
+          "نيلسون بيكيه",
+          1981
+        ],
+        [
+          "كيكي روزبرغ",
+          1982
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-15",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "إيمرسون فيتيبالدي",
+          1972
+        ],
+        [
+          "نيكي لاودا",
+          1975
+        ],
+        [
+          "كيكي روزبرغ",
+          1982
+        ],
+        [
+          "آلان بروست",
+          1985
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "tb-f1first-16",
+      "game": "TB",
+      "prompt": "رتّبوا سائقي الفورمولا ١ حسب سنة أول لقب عالمي للسائقين",
+      "answer": [
+        [
+          "جيمس هانت",
+          1976
+        ],
+        [
+          "ماريو أندريتي",
+          1978
+        ],
+        [
+          "آلان جونز",
+          1980
+        ],
+        [
+          "نيلسون بيكيه",
+          1981
+        ]
+      ],
+      "source": "https://www.fia.com/sites/default/files/imola_-_media_kit_-_2025.pdf",
+      "verifiedDate": "2026-12-30",
+      "license": "Original sorting challenge using official historical data"
+    },
+    {
+      "id": "dq-majlis-25-q1",
+      "game": "DQ",
+      "prompt": "أي شيء كان على الجلسة؟",
+      "answer": "مفتاح",
+      "scene": "dq-majlis-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-25-q2",
+      "game": "DQ",
+      "prompt": "وين مكان الكتاب؟",
+      "answer": "عند الشباك",
+      "scene": "dq-majlis-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-25-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "فانوس",
+      "scene": "dq-majlis-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-26-q1",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "مفتاح",
+      "scene": "dq-majlis-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-26-q2",
+      "game": "DQ",
+      "prompt": "كم تفاحة في المشهد؟",
+      "answer": "2",
+      "scene": "dq-majlis-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-26-q3",
+      "game": "DQ",
+      "prompt": "وش لون ساعة المنبّه؟",
+      "answer": "أزرق",
+      "scene": "dq-majlis-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-27-q1",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "دلة",
+      "scene": "dq-majlis-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-27-q2",
+      "game": "DQ",
+      "prompt": "كم قبعة في المشهد؟",
+      "answer": "2",
+      "scene": "dq-majlis-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-27-q3",
+      "game": "DQ",
+      "prompt": "وين مكان مجسّم الجمل؟",
+      "answer": "على السجادة",
+      "scene": "dq-majlis-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-28-q1",
+      "game": "DQ",
+      "prompt": "وش لون ساعة المنبّه؟",
+      "answer": "بنفسجي",
+      "scene": "dq-majlis-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-28-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "مخدة",
+      "scene": "dq-majlis-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-28-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "كتاب",
+      "scene": "dq-majlis-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-29-q1",
+      "game": "DQ",
+      "prompt": "وش لون الفانوس؟",
+      "answer": "بنفسجي",
+      "scene": "dq-majlis-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-29-q2",
+      "game": "DQ",
+      "prompt": "وين مكان الكتاب؟",
+      "answer": "على الجلسة",
+      "scene": "dq-majlis-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-29-q3",
+      "game": "DQ",
+      "prompt": "أي شيء كان عند الشباك؟",
+      "answer": "جوال",
+      "scene": "dq-majlis-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-30-q1",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "كتاب",
+      "scene": "dq-majlis-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-30-q2",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "فانوس",
+      "scene": "dq-majlis-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-30-q3",
+      "game": "DQ",
+      "prompt": "أي شيء كان على الرف؟",
+      "answer": "مخدة",
+      "scene": "dq-majlis-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-31-q1",
+      "game": "DQ",
+      "prompt": "أي شيء كان عند الشباك؟",
+      "answer": "مفتاح",
+      "scene": "dq-majlis-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-31-q2",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "قبعة",
+      "scene": "dq-majlis-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-31-q3",
+      "game": "DQ",
+      "prompt": "وين مكان مجسّم الجمل؟",
+      "answer": "على السجادة",
+      "scene": "dq-majlis-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-32-q1",
+      "game": "DQ",
+      "prompt": "أي شيء كان على الرف؟",
+      "answer": "قبعة",
+      "scene": "dq-majlis-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-32-q2",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "فانوس",
+      "scene": "dq-majlis-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-majlis-32-q3",
+      "game": "DQ",
+      "prompt": "وين مكان المخدة؟",
+      "answer": "عند الشباك",
+      "scene": "dq-majlis-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-25-q1",
+      "game": "DQ",
+      "prompt": "وين مكان الكاميرا؟",
+      "answer": "على الرف العلوي",
+      "scene": "dq-desk-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-25-q2",
+      "game": "DQ",
+      "prompt": "أي شيء كان فوق الأدراج؟",
+      "answer": "ساعة منبّه",
+      "scene": "dq-desk-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-25-q3",
+      "game": "DQ",
+      "prompt": "كم سيارة لعبة في المشهد؟",
+      "answer": "4",
+      "scene": "dq-desk-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-26-q1",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "كوب",
+      "scene": "dq-desk-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-26-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "لابتوب",
+      "scene": "dq-desk-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-26-q3",
+      "game": "DQ",
+      "prompt": "كم ساعة منبّه في المشهد؟",
+      "answer": "3",
+      "scene": "dq-desk-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-27-q1",
+      "game": "DQ",
+      "prompt": "أي شيء كان على الرف العلوي؟",
+      "answer": "سماعة",
+      "scene": "dq-desk-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-27-q2",
+      "game": "DQ",
+      "prompt": "وين مكان النظارة؟",
+      "answer": "على الرف العلوي",
+      "scene": "dq-desk-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-27-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "كوب",
+      "scene": "dq-desk-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-28-q1",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "جوال",
+      "scene": "dq-desk-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-28-q2",
+      "game": "DQ",
+      "prompt": "كم مفتاح في المشهد؟",
+      "answer": "2",
+      "scene": "dq-desk-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-28-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "كاميرا",
+      "scene": "dq-desk-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-29-q1",
+      "game": "DQ",
+      "prompt": "كم سماعة في المشهد؟",
+      "answer": "4",
+      "scene": "dq-desk-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-29-q2",
+      "game": "DQ",
+      "prompt": "وش لون الكتاب؟",
+      "answer": "أخضر",
+      "scene": "dq-desk-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-29-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "لابتوب",
+      "scene": "dq-desk-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-30-q1",
+      "game": "DQ",
+      "prompt": "وش لون الكتاب؟",
+      "answer": "أخضر",
+      "scene": "dq-desk-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-30-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "زرعة",
+      "scene": "dq-desk-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-30-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "قطة",
+      "scene": "dq-desk-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-31-q1",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "فانوس",
+      "scene": "dq-desk-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-31-q2",
+      "game": "DQ",
+      "prompt": "وش لون ساعة المنبّه؟",
+      "answer": "أحمر",
+      "scene": "dq-desk-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-31-q3",
+      "game": "DQ",
+      "prompt": "أي شيء كان على الرف العلوي؟",
+      "answer": "كأس بطولة",
+      "scene": "dq-desk-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-32-q1",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "نظارة",
+      "scene": "dq-desk-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-32-q2",
+      "game": "DQ",
+      "prompt": "وين مكان القطة؟",
+      "answer": "على الأرض",
+      "scene": "dq-desk-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-desk-32-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "مفتاح",
+      "scene": "dq-desk-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-25-q1",
+      "game": "DQ",
+      "prompt": "وين مكان المبخرة؟",
+      "answer": "على العربة",
+      "scene": "dq-market-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-25-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "بالون",
+      "scene": "dq-market-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-25-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "جزمة",
+      "scene": "dq-market-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-26-q1",
+      "game": "DQ",
+      "prompt": "كم جزمة في المشهد؟",
+      "answer": "4",
+      "scene": "dq-market-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-26-q2",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "سمكة",
+      "scene": "dq-market-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-26-q3",
+      "game": "DQ",
+      "prompt": "وين مكان التفاحة؟",
+      "answer": "على الأرض",
+      "scene": "dq-market-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-27-q1",
+      "game": "DQ",
+      "prompt": "وين مكان المفتاح؟",
+      "answer": "على الأرض",
+      "scene": "dq-market-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-27-q2",
+      "game": "DQ",
+      "prompt": "كم شنطة في المشهد؟",
+      "answer": "3",
+      "scene": "dq-market-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-27-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "بطيخة",
+      "scene": "dq-market-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-28-q1",
+      "game": "DQ",
+      "prompt": "كم تفاحة في المشهد؟",
+      "answer": "4",
+      "scene": "dq-market-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-28-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "مخدة",
+      "scene": "dq-market-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-28-q3",
+      "game": "DQ",
+      "prompt": "أي شيء كان على البسطة؟",
+      "answer": "مبخرة",
+      "scene": "dq-market-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-29-q1",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "مبخرة",
+      "scene": "dq-market-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-29-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "قبعة",
+      "scene": "dq-market-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-29-q3",
+      "game": "DQ",
+      "prompt": "وين مكان الدلة؟",
+      "answer": "على العربة",
+      "scene": "dq-market-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-30-q1",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "دلة",
+      "scene": "dq-market-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-30-q2",
+      "game": "DQ",
+      "prompt": "وين مكان البطيخة؟",
+      "answer": "على الأرض",
+      "scene": "dq-market-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-30-q3",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "قطة",
+      "scene": "dq-market-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-31-q1",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "بالون",
+      "scene": "dq-market-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-31-q2",
+      "game": "DQ",
+      "prompt": "أي شيء كان على الرف المعلّق؟",
+      "answer": "جزمة",
+      "scene": "dq-market-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-31-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "مخدة",
+      "scene": "dq-market-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-32-q1",
+      "game": "DQ",
+      "prompt": "أي شيء كان على العربة؟",
+      "answer": "فانوس",
+      "scene": "dq-market-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-32-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "قطة",
+      "scene": "dq-market-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-market-32-q3",
+      "game": "DQ",
+      "prompt": "وين مكان التفاحة؟",
+      "answer": "على الأرض",
+      "scene": "dq-market-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-25-q1",
+      "game": "DQ",
+      "prompt": "وين مكان الطيارة الورقية؟",
+      "answer": "على الفرشة",
+      "scene": "dq-picnic-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-25-q2",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "قطة",
+      "scene": "dq-picnic-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-25-q3",
+      "game": "DQ",
+      "prompt": "أي شيء كان عند الشبّة؟",
+      "answer": "مجسّم جمل",
+      "scene": "dq-picnic-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-26-q1",
+      "game": "DQ",
+      "prompt": "كم قبعة في المشهد؟",
+      "answer": "2",
+      "scene": "dq-picnic-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-26-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "كاميرا",
+      "scene": "dq-picnic-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-26-q3",
+      "game": "DQ",
+      "prompt": "وين مكان العصفور؟",
+      "answer": "على الفرشة",
+      "scene": "dq-picnic-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-27-q1",
+      "game": "DQ",
+      "prompt": "أي شيء كان على الفرشة؟",
+      "answer": "طيارة ورقية",
+      "scene": "dq-picnic-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-27-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "ترمس",
+      "scene": "dq-picnic-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-27-q3",
+      "game": "DQ",
+      "prompt": "وين مكان النظارة؟",
+      "answer": "عند الخيمة",
+      "scene": "dq-picnic-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-28-q1",
+      "game": "DQ",
+      "prompt": "أي شيء كان على الفرشة؟",
+      "answer": "نظارة",
+      "scene": "dq-picnic-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-28-q2",
+      "game": "DQ",
+      "prompt": "وين مكان كرة القدم؟",
+      "answer": "على الفرشة",
+      "scene": "dq-picnic-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-28-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "سلة",
+      "scene": "dq-picnic-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-29-q1",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "مخدة",
+      "scene": "dq-picnic-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-29-q2",
+      "game": "DQ",
+      "prompt": "كم مجسّم جمل في المشهد؟",
+      "answer": "3",
+      "scene": "dq-picnic-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-29-q3",
+      "game": "DQ",
+      "prompt": "وين مكان كرة القدم؟",
+      "answer": "على الصخرة",
+      "scene": "dq-picnic-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-30-q1",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "قبعة",
+      "scene": "dq-picnic-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-30-q2",
+      "game": "DQ",
+      "prompt": "وين مكان كرة القدم؟",
+      "answer": "على الصخرة",
+      "scene": "dq-picnic-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-30-q3",
+      "game": "DQ",
+      "prompt": "وش لون الترمس؟",
+      "answer": "بنفسجي",
+      "scene": "dq-picnic-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-31-q1",
+      "game": "DQ",
+      "prompt": "وش لون العصفور؟",
+      "answer": "أصفر",
+      "scene": "dq-picnic-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-31-q2",
+      "game": "DQ",
+      "prompt": "وين مكان السلة؟",
+      "answer": "عند الخيمة",
+      "scene": "dq-picnic-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-31-q3",
+      "game": "DQ",
+      "prompt": "أي شيء كان عند الخيمة؟",
+      "answer": "بطيخة",
+      "scene": "dq-picnic-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-32-q1",
+      "game": "DQ",
+      "prompt": "وش لون الكاميرا؟",
+      "answer": "أزرق",
+      "scene": "dq-picnic-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-32-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "بطيخة",
+      "scene": "dq-picnic-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-picnic-32-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "مجسّم جمل",
+      "scene": "dq-picnic-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-25-q1",
+      "game": "DQ",
+      "prompt": "أي شيء كان على العشب؟",
+      "answer": "ساعة منبّه",
+      "scene": "dq-stadium-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-25-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "كأس بطولة",
+      "scene": "dq-stadium-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-25-q3",
+      "game": "DQ",
+      "prompt": "وش لون الترمس؟",
+      "answer": "أخضر",
+      "scene": "dq-stadium-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-26-q1",
+      "game": "DQ",
+      "prompt": "وين مكان الراية؟",
+      "answer": "على المدرج",
+      "scene": "dq-stadium-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-26-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "ساعة منبّه",
+      "scene": "dq-stadium-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-26-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "شنطة",
+      "scene": "dq-stadium-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-27-q1",
+      "game": "DQ",
+      "prompt": "كم كأس بطولة في المشهد؟",
+      "answer": "3",
+      "scene": "dq-stadium-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-27-q2",
+      "game": "DQ",
+      "prompt": "وش لون الراية؟",
+      "answer": "بنفسجي",
+      "scene": "dq-stadium-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-27-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "كاميرا",
+      "scene": "dq-stadium-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-28-q1",
+      "game": "DQ",
+      "prompt": "أي شيء كان على العشب؟",
+      "answer": "سماعة",
+      "scene": "dq-stadium-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-28-q2",
+      "game": "DQ",
+      "prompt": "كم كرة قدم في المشهد؟",
+      "answer": "2",
+      "scene": "dq-stadium-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-28-q3",
+      "game": "DQ",
+      "prompt": "وين مكان الجوال؟",
+      "answer": "على العشب",
+      "scene": "dq-stadium-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-29-q1",
+      "game": "DQ",
+      "prompt": "أي شيء كان داخل المرمى؟",
+      "answer": "جزمة",
+      "scene": "dq-stadium-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-29-q2",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "قفاز",
+      "scene": "dq-stadium-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-29-q3",
+      "game": "DQ",
+      "prompt": "كم كرة قدم في المشهد؟",
+      "answer": "3",
+      "scene": "dq-stadium-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-30-q1",
+      "game": "DQ",
+      "prompt": "كم طبل في المشهد؟",
+      "answer": "2",
+      "scene": "dq-stadium-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-30-q2",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "شنطة",
+      "scene": "dq-stadium-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-30-q3",
+      "game": "DQ",
+      "prompt": "وش لون القبعة؟",
+      "answer": "أصفر",
+      "scene": "dq-stadium-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-31-q1",
+      "game": "DQ",
+      "prompt": "كم بالون في المشهد؟",
+      "answer": "3",
+      "scene": "dq-stadium-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-31-q2",
+      "game": "DQ",
+      "prompt": "وين مكان الصافرة؟",
+      "answer": "على دكّة البدلاء",
+      "scene": "dq-stadium-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-31-q3",
+      "game": "DQ",
+      "prompt": "أي شيء كان داخل المرمى؟",
+      "answer": "كرة قدم",
+      "scene": "dq-stadium-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-32-q1",
+      "game": "DQ",
+      "prompt": "أي شيء كان على المدرج؟",
+      "answer": "بالون",
+      "scene": "dq-stadium-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-32-q2",
+      "game": "DQ",
+      "prompt": "وش لون الجزمة؟",
+      "answer": "بنفسجي",
+      "scene": "dq-stadium-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-stadium-32-q3",
+      "game": "DQ",
+      "prompt": "وين مكان كأس البطولة؟",
+      "answer": "على المدرج",
+      "scene": "dq-stadium-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-25-q1",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "فراشة",
+      "scene": "dq-garden-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-25-q2",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "مرشّ ماء",
+      "scene": "dq-garden-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-25-q3",
+      "game": "DQ",
+      "prompt": "وش لون القبعة؟",
+      "answer": "أحمر",
+      "scene": "dq-garden-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-26-q1",
+      "game": "DQ",
+      "prompt": "وين مكان القبعة؟",
+      "answer": "على الكرسي",
+      "scene": "dq-garden-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-26-q2",
+      "game": "DQ",
+      "prompt": "وش لون الوردة؟",
+      "answer": "بنفسجي",
+      "scene": "dq-garden-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-26-q3",
+      "game": "DQ",
+      "prompt": "كم بالون في المشهد؟",
+      "answer": "2",
+      "scene": "dq-garden-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-27-q1",
+      "game": "DQ",
+      "prompt": "كم عصفور في المشهد؟",
+      "answer": "3",
+      "scene": "dq-garden-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-27-q2",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "قبعة",
+      "scene": "dq-garden-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-27-q3",
+      "game": "DQ",
+      "prompt": "وين مكان الحلزون؟",
+      "answer": "على السور",
+      "scene": "dq-garden-27",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-28-q1",
+      "game": "DQ",
+      "prompt": "كم فانوس في المشهد؟",
+      "answer": "3",
+      "scene": "dq-garden-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-28-q2",
+      "game": "DQ",
+      "prompt": "وين مكان الوردة؟",
+      "answer": "عند النافورة",
+      "scene": "dq-garden-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-28-q3",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "عصفور",
+      "scene": "dq-garden-28",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-29-q1",
+      "game": "DQ",
+      "prompt": "وش لون القبعة؟",
+      "answer": "أحمر",
+      "scene": "dq-garden-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-29-q2",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "وردة",
+      "scene": "dq-garden-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-29-q3",
+      "game": "DQ",
+      "prompt": "وين مكان الحلزون؟",
+      "answer": "على السور",
+      "scene": "dq-garden-29",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-30-q1",
+      "game": "DQ",
+      "prompt": "كم حلزون في المشهد؟",
+      "answer": "3",
+      "scene": "dq-garden-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-30-q2",
+      "game": "DQ",
+      "prompt": "وين مكان الفراشة؟",
+      "answer": "على الكرسي",
+      "scene": "dq-garden-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-30-q3",
+      "game": "DQ",
+      "prompt": "وش لون القبعة؟",
+      "answer": "أخضر",
+      "scene": "dq-garden-30",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-31-q1",
+      "game": "DQ",
+      "prompt": "وين مكان الوردة؟",
+      "answer": "على السور",
+      "scene": "dq-garden-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-31-q2",
+      "game": "DQ",
+      "prompt": "أي شيء ما كان في المشهد؟",
+      "answer": "كتاب",
+      "scene": "dq-garden-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-31-q3",
+      "game": "DQ",
+      "prompt": "أي شيء كان على العشب؟",
+      "answer": "كرة قدم",
+      "scene": "dq-garden-31",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-32-q1",
+      "game": "DQ",
+      "prompt": "كم سطل في المشهد؟",
+      "answer": "2",
+      "scene": "dq-garden-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-32-q2",
+      "game": "DQ",
+      "prompt": "أي شيء كان عند النافورة؟",
+      "answer": "عصفور",
+      "scene": "dq-garden-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-garden-32-q3",
+      "game": "DQ",
+      "prompt": "وش لون الوردة؟",
+      "answer": "أخضر",
+      "scene": "dq-garden-32",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-beach-25-q1",
+      "game": "DQ",
+      "prompt": "وين مكان الطيارة الورقية؟",
+      "answer": "على الرمل",
+      "scene": "dq-beach-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-beach-25-q2",
+      "game": "DQ",
+      "prompt": "وش لون البالون؟",
+      "answer": "أزرق",
+      "scene": "dq-beach-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-beach-25-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "كاميرا",
+      "scene": "dq-beach-25",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-beach-26-q1",
+      "game": "DQ",
+      "prompt": "أي شيء كان على الفرشة؟",
+      "answer": "قبعة",
+      "scene": "dq-beach-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-beach-26-q2",
+      "game": "DQ",
+      "prompt": "وش لون السطل؟",
+      "answer": "أزرق",
+      "scene": "dq-beach-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "dq-beach-26-q3",
+      "game": "DQ",
+      "prompt": "أي شيء من هذي كان في المشهد؟",
+      "answer": "جزمة",
+      "scene": "dq-beach-26",
+      "source": "Original deterministic Lamma scene; item data",
+      "license": "Original game-generated question",
+      "verifiedDate": "2026-12-30"
+    }
+  ],
+  "rejected": [
+    {
+      "game": "reverse",
+      "prompt": "جرس الباب",
+      "reason": "existing/ambiguous/length"
+    },
+    {
+      "game": "reverse",
+      "prompt": "حقيبة ظهر",
+      "reason": "existing/ambiguous/length"
+    },
+    {
+      "game": "reverse",
+      "prompt": "قوس قزح",
+      "reason": "existing/ambiguous/length"
+    },
+    {
+      "game": "reverse",
+      "prompt": "جبل بركاني",
+      "reason": "existing/ambiguous/length"
+    },
+    {
+      "game": "reverse",
+      "prompt": "نفق جبلي",
+      "reason": "existing/ambiguous/length"
+    },
+    {
+      "game": "reverse",
+      "prompt": "تذكرة مرور",
+      "reason": "existing/ambiguous/length"
+    },
+    {
+      "game": "reverse",
+      "prompt": "رقصة الفوز",
+      "reason": "existing/ambiguous/length"
+    },
+    {
+      "game": "reverse",
+      "prompt": "ساعة رملية",
+      "reason": "existing/ambiguous/length"
+    },
+    {
+      "game": "feud",
+      "prompt": "شيء تحطه في السيارة عشان العطر",
+      "reason": "overlap or ambiguous answers"
+    },
+    {
+      "game": "feud",
+      "prompt": "شيء يجبرك تقصر شعرك",
+      "reason": "overlap or ambiguous answers"
+    },
+    {
+      "game": "feud",
+      "prompt": "شيء تحطه على المكتب عشان يخف الاجهاد",
+      "reason": "overlap or ambiguous answers"
+    },
+    {
+      "game": "feud",
+      "prompt": "شيء تستعد به إذا بتسافر بالقطار",
+      "reason": "overlap or ambiguous answers"
+    },
+    {
+      "game": "feud",
+      "prompt": "شيء يلفت نظرك أول ما تدخل معرض سيارات",
+      "reason": "overlap or ambiguous answers"
+    },
+    {
+      "game": "feud",
+      "prompt": "شيء تشوفه في معرض كتاب غير الكتب",
+      "reason": "overlap or ambiguous answers"
+    },
+    {
+      "game": "QB",
+      "prompt": "أي لون من الثنائيات الباعثة للضوء ارتبط بنوبل الفيزياء عام 2014؟",
+      "reason": "normalized prompt/answer match"
+    },
+    {
+      "game": "DH_BANK",
+      "prompt": "ما اسم مدينة الميناء السعودي التي تقع فيها جزيرة فرسان ضمن المنطقة الإدارية نفسها؟",
+      "reason": "normalized prompt/answer match"
+    },
+    {
+      "game": "DH_BANK",
+      "prompt": "ما الاسم العربي للعملة المتداولة في الكويت؟",
+      "reason": "normalized prompt/answer match"
+    },
+    {
+      "game": "DH_BANK",
+      "prompt": "ما الاسم الذي يطلق على الغاز النبيل الذي تستخدمه بعض لافتات الإضاءة ولونه البرتقالي المحمر؟",
+      "reason": "normalized prompt/answer match"
+    },
+    {
+      "game": "DH_BANK",
+      "prompt": "ما اسم العنصر الكيميائي صاحب الرمز He؟",
+      "reason": "normalized prompt/answer match"
+    }
+  ],
+  "sceneRejected": []
+}

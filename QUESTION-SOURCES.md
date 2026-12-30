@@ -45,3 +45,7 @@ Only content covered by a stated source license is subject to that source licens
 
 ### رتّبها ordering sets (29 December 2026, private review)
 - 80 original four-card sets (5 series of 16) in [assets/lamma-tartib.js](./assets/lamma-tartib.js), built from the owner's pre-verified fact list. Official references: [NASA](https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/) (planet order, diameters), [FIFA archive](https://www.archives.fifa.com/fifa_world_cup) (first year hosting the men's World Cup), [UNESCO](https://whc.unesco.org/en/statesparties/SA) (Saudi inscription years), [IUPAC](https://iupac.org/what-we-do/periodic-table-of-elements/) (atomic numbers).
+
+
+## 30 December 2026 (private review)
+See [per-item provenance](question-batches/2026-12-30-sources.json). Nobel Prize API and official prize records, Wikidata CC0 biographical/football data, Saudi football reporting (career stations), official Formula 1/FIA records, Academy Awards Database, NASA, WWF, public-domain Arabic proverbs, MIT flag-icons, and original challenge material. The `وش قالوا؟` boards are editorial, not survey statistics. The 50 new deterministic scenes each have 3 independently answered questions. No audio, music, or broadcast materials added. No changes to برا السالفة.

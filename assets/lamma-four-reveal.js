@@ -3725,5 +3725,26 @@ const LM4_REVEAL = [
 {"name":"الجبل الأسود","answers":["الجبل الأسود","Montenegro"],"category":"flags","image":"assets/lm4-reveal/flag-me.svg"},
 {"name":"مقدونيا الشمالية","answers":["مقدونيا الشمالية","North Macedonia","مقدونيا"],"category":"flags","image":"assets/lm4-reveal/flag-mk.svg"},
 {"name":"أندورا","answers":["أندورا","Andorra"],"category":"flags","image":"assets/lm4-reveal/flag-ad.svg"},
-{"name":"سان مارينو","answers":["سان مارينو","San Marino"],"category":"flags","image":"assets/lm4-reveal/flag-sm.svg"}
+{"name":"سان مارينو","answers":["سان مارينو","San Marino"],"category":"flags","image":"assets/lm4-reveal/flag-sm.svg"},
+{"name":"بليز","answers":["بليز","Belize"],"category":"flags","image":"assets/lm4-reveal/flag-bz.svg"},
+{"name":"باهاماس","answers":["باهاماس","Bahamas","جزر البهاما","البهاما"],"category":"flags","image":"assets/lm4-reveal/flag-bs.svg"},
+{"name":"باربادوس","answers":["باربادوس","Barbados","بربادوس"],"category":"flags","image":"assets/lm4-reveal/flag-bb.svg"},
+{"name":"أنتيغوا وبربودا","answers":["أنتيغوا وبربودا","Antigua and Barbuda","أنتيغوا وباربودا"],"category":"flags","image":"assets/lm4-reveal/flag-ag.svg"},
+{"name":"دومينيكا","answers":["دومينيكا","Dominica"],"category":"flags","image":"assets/lm4-reveal/flag-dm.svg"},
+{"name":"السلفادور","answers":["السلفادور","El Salvador"],"category":"flags","image":"assets/lm4-reveal/flag-sv.svg"},
+{"name":"غواتيمالا","answers":["غواتيمالا","Guatemala","جواتيمالا"],"category":"flags","image":"assets/lm4-reveal/flag-gt.svg"},
+{"name":"هندوراس","answers":["هندوراس","Honduras"],"category":"flags","image":"assets/lm4-reveal/flag-hn.svg"},
+{"name":"نيكاراغوا","answers":["نيكاراغوا","Nicaragua","نيكاراجوا"],"category":"flags","image":"assets/lm4-reveal/flag-ni.svg"},
+{"name":"غيانا","answers":["غيانا","Guyana","جويانا"],"category":"flags","image":"assets/lm4-reveal/flag-gy.svg"},
+{"name":"سورينام","answers":["سورينام","Suriname","سورينامي"],"category":"flags","image":"assets/lm4-reveal/flag-sr.svg"}
+,
+{"name":"بنين","answers":["بنين","Benin"],"category":"flags","image":"assets/lm4-reveal/flag-bj.svg"},
+{"name":"بوركينا فاسو","answers":["بوركينا فاسو","Burkina Faso"],"category":"flags","image":"assets/lm4-reveal/flag-bf.svg"},
+{"name":"بوروندي","answers":["بوروندي","Burundi"],"category":"flags","image":"assets/lm4-reveal/flag-bi.svg"},
+{"name":"جمهورية أفريقيا الوسطى","answers":["جمهورية أفريقيا الوسطى","Central African Republic"],"category":"flags","image":"assets/lm4-reveal/flag-cf.svg"},
+{"name":"جمهورية الكونغو","answers":["جمهورية الكونغو","Republic of the Congo"],"category":"flags","image":"assets/lm4-reveal/flag-cg.svg"},
+{"name":"جمهورية الكونغو الديمقراطية","answers":["جمهورية الكونغو الديمقراطية","Democratic Republic of the Congo"],"category":"flags","image":"assets/lm4-reveal/flag-cd.svg"},
+{"name":"غينيا الاستوائية","answers":["غينيا الاستوائية","Equatorial Guinea"],"category":"flags","image":"assets/lm4-reveal/flag-gq.svg"},
+{"name":"إريتريا","answers":["إريتريا","Eritrea"],"category":"flags","image":"assets/lm4-reveal/flag-er.svg"},
+{"name":"الغابون","answers":["الغابون","Gabon"],"category":"flags","image":"assets/lm4-reveal/flag-ga.svg"}
 ];

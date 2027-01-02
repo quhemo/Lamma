@@ -49,3 +49,7 @@ Only content covered by a stated source license is subject to that source licens
 
 ## 30 December 2026 (private review)
 See [per-item provenance](question-batches/2026-12-30-sources.json). Nobel Prize API and official prize records, Wikidata CC0 biographical/football data, Saudi football reporting (career stations), official Formula 1/FIA records, Academy Awards Database, NASA, WWF, public-domain Arabic proverbs, MIT flag-icons, and original challenge material. The `وش قالوا؟` boards are editorial, not survey statistics. The 50 new deterministic scenes each have 3 independently answered questions. No audio, music, or broadcast materials added. No changes to برا السالفة.
+
+### Verified daily batch — 1 January 2027
+- 316 new playable questions/challenges (180 questions across 60 original visual scenes, 16 four-card ordering rounds, 120 other entries); all pre-existing question IDs retained, no changes to game or storage logic or the برا السالفة bank.
+- Sources: NASA Deep Space Robotic Firsts with JAXA and ESA corroboration; Saudi Pro League / AFC / Opta; official Formula 1 standings; FIFA club champions; IOC Olympiad factsheet; Nobel biobibliographies and UN country profiles; al-Maydani and Ibn Rifa’a public-domain proverbs. Flag assets from flag-icons v7.9.0 under the existing MIT license. All editorial survey-style prompts are original, not real survey statistics. See question-batches/2027-01-01-sources.json for each addition and source.
